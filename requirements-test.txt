@@ -1,0 +1,4 @@
+-r requirements-build.txt
+playwright==1.62.0
+jsonschema==4.26.0
+openapi-spec-validator==0.9.0

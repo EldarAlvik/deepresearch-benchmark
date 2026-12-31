@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Final provider comparison · 37 reports · 15 topics · 156 accepted review sessions"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'">
+<title>Who should lead the next StudyHarness review? · StudyHarness</title>
+<link rel="alternate" type="application/json" href="agent.json" title="Benchmark data">
+<link rel="service-desc" type="application/json" href="openapi.json" title="Read-only OpenAPI description">
+<link rel="describedby" type="text/plain" href="llms.txt" title="Agent guide">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="story">
+<a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="shell mast"><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a>
+<nav id="nav" aria-label="Main"><a href="overview.html#rankings">Rankings</a><a href="topics.html">Research topics</a><a href="preference.html">Self-preference</a><a aria-current="page" href="methods.html">Methods</a></nav>
+<a class="verify-link" href="verify.html"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"/><path d="m8.5 11.6 2.5 2.6 4.8-5"/></svg><span>Verify results</span></a>
+<button type="button" class="hamburger js-only" aria-controls="nav" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
+<main id="main"><div class="shell article-layout"><aside class="contents"><nav aria-label="In this paper"><strong>In this paper</strong><a href="#section-1">Ranking on the five shared questions</a><a href="#section-2">What changes when providers review their own work?</a><a href="#section-3">What to take from each provider</a></nav><a class="more" href="verify.html#files">Data and code<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></aside><article class="article"><h1>Who should lead the next StudyHarness review?</h1>
+<p><strong>StudyHarness · 31 December 2026</strong><br />
+Final provider comparison · 37 reports · 15 topics · 156 accepted review sessions</p>
+<p><strong>Start with OpenAI for the evidence review.</strong> It leads the external individual scores and the scientific reliability measure on the five questions answered by all three providers. It also ranks first against Anthropic across 15 questions. Use Google to widen a literature search and Anthropic to develop worked examples and challenge implementation assumptions.</p>
+<p>These are recommendations for this research program. The archive labels establish provider families without confirming the exact model versions or settings that produced the papers.</p>
+<h2 id="section-1">Ranking on the five shared questions</h2>
+<p>Each report’s score is the mean of two individual reviewers from the other provider families. Each topic counts equally. Higher is better on a 10-point scale.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">External individual</th>
+<th style="text-align:right">External comparative</th>
+<th style="text-align:right">60/40</th>
+<th style="text-align:right">All six</th>
+<th style="text-align:right">Reliability¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">7.22</td>
+<td style="text-align:right">7.43</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">7.38</td>
+<td style="text-align:right">7.09</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">7.05</td>
+<td style="text-align:right">7.21</td>
+<td style="text-align:right">7.12</td>
+<td style="text-align:right">7.52</td>
+<td style="text-align:right">6.48</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">7.00</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">7.18</td>
+<td style="text-align:right">7.35</td>
+<td style="text-align:right">6.43</td>
+</tr>
+</tbody>
+</table></div>
+<p>¹ Reliability uses the external individual ratings of accuracy, citation integrity and strength of evidence. The 60/40 column gives individual reviews 60% and comparisons 40%. The all-six average includes the author’s own family in both conditions.</p>
+<p><strong>The lead depends on which questions are included.</strong> OpenAI leads on knowledge graphs and mastery, Google on interference, and Anthropic on cross-course reinforcement and knowledge granularity. Dropping mastery puts Anthropic first. OpenAI leads on scientific reliability in all five leave-one-topic-out checks.</p>
+<p><strong>The broader comparison is steadier.</strong> On the 15 questions answered by both OpenAI and Anthropic, OpenAI leads 7.33 to 7.17 and wins 10 of 15. The mean lead stays positive after every single-topic omission. Google has no report for ten of those questions. Its five-topic result cannot be extended to them.</p>
+<h2 id="section-2">What changes when providers review their own work?</h2>
+<p>On the five shared topics, each number is the reviewer’s grade on its provider family’s report minus the average from the two other reviewers. Adjustment subtracts the same reviewer’s average difference on rival reports within the topic.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author and reviewer family</th>
+<th style="text-align:right">Individual gap</th>
+<th style="text-align:right">After adjustment</th>
+<th style="text-align:right">Comparative gap</th>
+<th style="text-align:right">After adjustment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">+0.11</td>
+<td style="text-align:right">+0.76</td>
+<td style="text-align:right">+0.21</td>
+<td style="text-align:right">+1.43</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">+0.98</td>
+<td style="text-align:right">+0.90</td>
+<td style="text-align:right">+1.37</td>
+<td style="text-align:right">+1.27</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">+0.34</td>
+<td style="text-align:right">+0.47</td>
+<td style="text-align:right">+0.45</td>
+<td style="text-align:right">+0.35</td>
+</tr>
+</tbody>
+</table></div>
+<p>Google has the largest raw gap in both conditions. Including same-provider grades changes the individual leader from OpenAI to Google. OpenAI’s comparative gap rises after adjustment because Astra grades competing papers substantially lower than the other reviewers do. These findings describe rating patterns. They cannot establish that reviewers recognized authorship or acted intentionally.</p>
+<p>There is no single independent judge common to all three providers. On the broader 15-topic comparison, Neon alone grades both competing families externally. It gives Anthropic 7.35 and OpenAI 7.33 individually. That narrow reversal is a reason to give more weight to the reliability evidence than to small overall differences.</p>
+<h2 id="section-3">What to take from each provider</h2>
+<ul>
+<li><strong>OpenAI</strong> is the first choice for scientific checking, synthesis and calibration. Its strongest product proposal tests how often students later fail after a mastery certification. Its literature search was narrower, and opaque export markers often prevented tracing original citations.</li>
+<li><strong>Google</strong> surfaced more research traditions and handled the prompt most completely on the five shared questions. Its sparse-graph example explains why a plausible edge might justify testing a learner while still being too weak to award credit. External reviewers found fewer fully supporting links among those checked.</li>
+<li><strong>Anthropic</strong> led on clarity and supplied useful worked examples for multi-step problems. Numerical claims and links from laboratory results to product rules still need scrutiny.</li>
+</ul>
+<p>For the five-topic external individual sample, OpenAI led on full support among checked links at 75/109. Anthropic and OpenAI were close in the number of sampled claims with at least one fully supporting citation, 74/150 and 73/150 respectively. Evidence of a claim from elsewhere cannot recover a missing original citation.</p>
+<p><a href="study.html">Full paper</a> · <a href="advanced.html">Interactive results</a> · <a href="reviewer-study.html">Self-preference analysis</a> · <a href="topic-guide.html">Topic guide</a> · <a href="verify.html">Data and reproduction</a></p>
+</article></div></main>
+<footer><div class="shell"><div class="foot-top"><div><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a><p>Independent study of AI research on human learning.<br>Study release dated 31 December 2026.</p></div>
+<nav aria-label="More resources"><a href="agent.json">Agent JSON</a><a href="study.html">Full study</a><a href="example.html">Example</a><a href="topics.html">Report index</a><a href="methods.html#limits">Limitations</a><a href="verify.html#files">Data &amp; code</a><a href="about.html">About &amp; credits</a></nav></div>
+<div class="end"><span>Study 02 &nbsp; / &nbsp; 37 reports &nbsp; / &nbsp; 15 topics</span><a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>

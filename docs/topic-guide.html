@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Reading and allocation guide · external individual scores out of 10"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'">
+<title>StudyHarness research priorities by question · StudyHarness</title>
+<link rel="alternate" type="application/json" href="agent.json" title="Benchmark data">
+<link rel="service-desc" type="application/json" href="openapi.json" title="Read-only OpenAPI description">
+<link rel="describedby" type="text/plain" href="llms.txt" title="Agent guide">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="story">
+<a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="shell mast"><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a>
+<nav id="nav" aria-label="Main"><a href="overview.html#rankings">Rankings</a><a href="topics.html">Research topics</a><a href="preference.html">Self-preference</a><a aria-current="page" href="methods.html">Methods</a></nav>
+<a class="verify-link" href="verify.html"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"/><path d="m8.5 11.6 2.5 2.6 4.8-5"/></svg><span>Verify results</span></a>
+<button type="button" class="hamburger js-only" aria-controls="nav" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
+<main id="main"><div class="shell article-layout"><aside class="contents"><nav aria-label="In this paper"><strong>In this paper</strong><a href="#section-1">Suggested leads and checks</a><a href="#section-2">All 37 reports</a></nav><a class="more" href="verify.html#files">Data and code<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></aside><article class="article"><h1>StudyHarness research priorities by question</h1>
+<p><strong>StudyHarness · 31 December 2026</strong><br />
+Reading and allocation guide · external individual scores out of 10</p>
+<p>For the ten original follow-up questions, the external individual ranking gives <strong>eight leads to OpenAI, one to Google and one to Anthropic</strong>. The archive already contains work on these questions. The suggestions describe where to start a revision or follow-up. No research or evaluation jobs were started for this recommendation.</p>
+<p>Use OpenAI as the default for evidence checking, Google to broaden discovery where tested, and Anthropic for worked examples and implementation critiques. The proposed second role is a judgment based on these reports. Use a separate reviewer to adjudicate any claim made by the assigned audit provider.</p>
+<h2 id="section-1">Suggested leads and checks</h2>
+<p>The lead column uses the preregistered provider ranking within each question. Alternatives shown in the comparative column are worth reading when the choice changes. Gaps compare the two best unrounded external individual scores.</p>
+<h3>Original follow-up topics</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Lead</th>
+<th style="text-align:right">Score</th>
+<th style="text-align:right">Gap</th>
+<th style="text-align:right">Comparative leader</th>
+<th style="text-align:right">What to use or verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>02 · Spacing and understanding</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">0.44</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Keep an extra state for a connection only when it changes what to practice or when. Have Anthropic separate content effects from the scheduler.</td>
+</tr>
+<tr>
+<td>03 · Understanding over time</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.47</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Measure remaining knowledge separately from decay rate. Use Anthropic’s cue-based probes to test whether apparent forgetting reverses. Both variants per source count.</td>
+</tr>
+<tr>
+<td>04 · Reconstruction and first principles</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.87</td>
+<td style="text-align:right">0.35</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Use recall and reconstruction as complementary skills. Test when assistance helps without turning a single interaction into an abandonment rule.</td>
+</tr>
+<tr>
+<td>05 · Transfer and method selection</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.28</td>
+<td style="text-align:right">0.07</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Lead the evidence review. Anthropic should design the counterexamples and new transfer items. Its comparative and practical scores are stronger.</td>
+</tr>
+<tr>
+<td>06 · Knowledge graphs</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.64</td>
+<td style="text-align:right">0.79</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Use graph structure to select diagnostic questions. Bring in Google’s sparse-edge calculation before propagating credit.</td>
+</tr>
+<tr>
+<td>07 · Learning per hour</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.48</td>
+<td style="text-align:right">0.17</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Measure actual bottlenecks and vary spacing separately from remediation. Check time costs against an equal-time control.</td>
+</tr>
+<tr>
+<td>08 · Genuine mastery</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.79</td>
+<td style="text-align:right">0.96</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Validate mastery against future unaided failures. Google’s treatment of uncertainty can inform the follow-up design.</td>
+</tr>
+<tr>
+<td>09 · Interference and misconceptions</td>
+<td>Google</td>
+<td style="text-align:right">7.20</td>
+<td style="text-align:right">0.03</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Retain the circumstances in which a misconception appeared. Have Anthropic check the contrasts and recurrence denominators. The individual lead is only 0.03.</td>
+</tr>
+<tr>
+<td>10 · Complex problem solving</td>
+<td>Anthropic</td>
+<td style="text-align:right">7.65</td>
+<td style="text-align:right">0.45</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Use its worked examples to separate opportunities from demonstrated skills. Add OpenAI’s first unaided attempt as the delayed endpoint.</td>
+</tr>
+<tr>
+<td>11 · Audit of the four pedagogy papers</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.15</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Use its evidence grades to locate numerical cutoffs that need tests. For an independent audit, assign each claim to someone outside its author family and use human adjudication on disputed trials.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Additional archive topics</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Lead</th>
+<th style="text-align:right">Score</th>
+<th style="text-align:right">Gap</th>
+<th style="text-align:right">Comparative leader</th>
+<th style="text-align:right">What to use or verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12 · Sleep and study timing</td>
+<td>Anthropic</td>
+<td style="text-align:right">7.10</td>
+<td style="text-align:right">0.10</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Separate distributed practice from the incremental effect of sleep. Recheck the direct nap comparison before recommending it.</td>
+</tr>
+<tr>
+<td>13 · Cross-course reinforcement</td>
+<td>Anthropic</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">0.20</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Teach assumptions in both directions. Google’s mathematical examples and OpenAI’s evidence checks can test whether a link really transferred.</td>
+</tr>
+<tr>
+<td>14 · Fatigue and session length</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.59</td>
+<td style="text-align:right">0.39</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Compare time spent learning with total elapsed time. Establish how often a fatigue detector produces false alarms before deployment.</td>
+</tr>
+<tr>
+<td>15 · Automaticity</td>
+<td>OpenAI</td>
+<td style="text-align:right">7.38</td>
+<td style="text-align:right">0.09</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">Test whether efficient performance preserves explanation. Ask Anthropic to distinguish within-learner changes from differences between learners.</td>
+</tr>
+<tr>
+<td>16 · Knowledge granularity</td>
+<td>Anthropic</td>
+<td style="text-align:right">7.46</td>
+<td style="text-align:right">0.14</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">Try a reversible diagnostic branch before changing a curriculum map. Google contributes a useful distinction between what to diagnose and what to schedule.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Where a Google report was absent, the ranking covers only OpenAI and Anthropic. These topics supply no evidence that Google would have done better or worse. This is a recommendation from the expanded benchmark, with no attempt to extrapolate performance from the older connection-retention pilot. New courses or model generations could change the allocation.</p>
+<h2 id="section-2">All 37 reports</h2>
+<p>Use the eight-character report code to locate the matching assessment in the blind record. I is the external individual mean. C is the external comparative mean. The blended score gives them weights 60% and 40%. Reliability uses external individual grades. The two editorial notes per paper were written before the author key was opened and sometimes draw on a same-family review. Reviewer identifiers H, O and G mean Opus, Astra and Neon. The review IDs in parentheses identify the evidence for the strength and caution respectively.</p>
+<h3>02 · Spacing and understanding</h3>
+<p><strong>OpenAI · 7.44</strong> external individual mean</p>
+<ul>
+<li><strong>Astra · <a href="report-4EDE22A3.html" class="code-link">4EDE22A3</a></strong> — I 7.44 · C 7.60 · Blended 7.50 · Reliability 7.12
+<ul>
+<li>Track a connection separately when doing so changes which question the tutor asks or when it asks it. (H07)</li>
+<li>The driving-app experiment does not isolate the scheduling effect claimed for it. (O22)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.00</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-A4097AC0.html" class="code-link">A4097AC0</a></strong> — I 7.00 · C 7.61 · Blended 7.24 · Reliability 6.40
+<ul>
+<li>Test practice on connections separately from changes to the scheduler. (G44)</li>
+<li>The cited benchmark does not establish that FSRS-6 had the best recall calibration. (H22)</li>
+</ul>
+</li>
+</ul>
+<h3>03 · Understanding over time</h3>
+<p>Two distinct variants per source were averaged before comparing families. No best-of-two selection was made.</p>
+<p><strong>OpenAI · 7.47</strong> external individual mean</p>
+<ul>
+<li><strong>Astra-A · <a href="report-14A76F4F.html" class="code-link">14A76F4F</a></strong> — I 7.48 · C 7.92 · Blended 7.65 · Reliability 7.23
+<ul>
+<li>Distinguish extra repetitions today from relearning in a later session. (G43)</li>
+<li>The report gives later rehearsal a stronger role than the cited long-term follow-up established. (H06)</li>
+</ul>
+</li>
+<li><strong>Astra-B · <a href="report-ACE94FB6.html" class="code-link">ACE94FB6</a></strong> — I 7.47 · C 7.75 · Blended 7.58 · Reliability 7.27
+<ul>
+<li>Separate how much survives from how slowly it decays. A higher starting point can explain a later advantage. (G43)</li>
+<li>Incidental retrieval is a plausible explanation for retention, but its contribution is uncertain. (H37)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.29</strong> external individual mean</p>
+<ul>
+<li><strong>Claude-A · <a href="report-A171ACEF.html" class="code-link">A171ACEF</a></strong> — I 7.25 · C 7.48 · Blended 7.34 · Reliability 6.60
+<ul>
+<li>Check whether gains with a tutor survive removal of the help. (G43)</li>
+<li>An immediate unaided exam cannot establish long-lasting harm from AI assistance. (H21)</li>
+</ul>
+</li>
+<li><strong>Claude-B · <a href="report-A3CE2501.html" class="code-link">A3CE2501</a></strong> — I 7.34 · C 7.94 · Blended 7.58 · Reliability 6.73
+<ul>
+<li>Look at individual questions. Large gains and losses can cancel out in an unchanged course average. (H36)</li>
+<li>The mechanics follow-up does not show the clean split between retained concepts and lost analytic skills claimed here. (H36)</li>
+</ul>
+</li>
+</ul>
+<h3>04 · Reconstruction and first principles</h3>
+<p><strong>OpenAI · 7.87</strong> external individual mean</p>
+<ul>
+<li><strong>Astra · <a href="report-48F6081C.html" class="code-link">48F6081C</a></strong> — I 7.87 · C 8.11 · Blended 7.96 · Reliability 7.62
+<ul>
+<li>A student can learn to derive a result, recall it directly and still need the derivation to recover from a lapse. (H23)</li>
+<li>A study of when assistance helps does not specify when a tutor should abandon derivation. (O08)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.52</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-3C88B9A2.html" class="code-link">3C88B9A2</a></strong> — I 7.52 · C 7.74 · Blended 7.61 · Reliability 6.74
+<ul>
+<li>Use successful reconstruction after a lapse to decide how much direct recall practice is useful. (G45)</li>
+<li>Expertise reversal alone cannot establish that an expert gains nothing from re-deriving a familiar equation. (H08)</li>
+</ul>
+</li>
+</ul>
+<h3>05 · Transfer and method selection</h3>
+<p><strong>OpenAI · 7.28</strong> external individual mean</p>
+<ul>
+<li><strong>Astra · <a href="report-35DCB66D.html" class="code-link">35DCB66D</a></strong> — I 7.28 · C 7.42 · Blended 7.34 · Reliability 7.07
+<ul>
+<li>Teach learners to group problems by the relationships that determine the method. (G46)</li>
+<li>The medium-sized benefit reported for retrieving principles failed to generalize cleanly to the randomized study. (H09)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.21</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-B3E2D022.html" class="code-link">B3E2D022</a></strong> — I 7.21 · C 7.86 · Blended 7.47 · Reliability 6.48
+<ul>
+<li>Offer plausible competing methods and remove wording that gives the right choice away. (H24)</li>
+<li>A larger observed benefit at 30 days does not establish that discrimination became more durable. The interaction was inconclusive. (H24)</li>
+</ul>
+</li>
+</ul>
+<h3>06 · Knowledge graphs</h3>
+<p><strong>OpenAI · 7.64</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-EA7926F1.html" class="code-link">EA7926F1</a></strong> — I 7.64 · C 7.51 · Blended 7.59 · Reliability 7.45
+<ul>
+<li>Use the graph to select questions without automatically crediting neighboring skills. (H31)</li>
+<li>Failure on a composite task can still weakly inform several uncertain components. (O16)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 6.86</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-E836C673.html" class="code-link">E836C673</a></strong> — I 6.86 · C 7.47 · Blended 7.10 · Reliability 6.42
+<ul>
+<li>Ask whether guesses and slips can actually be distinguished before interpreting inferred mastery. (G38)</li>
+<li>The description of all graph-model gains as small and short-lived goes beyond the comparisons examined. (H16)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Google · 6.82</strong> external individual mean</p>
+<ul>
+<li><strong>Neon · <a href="report-6D2CE654.html" class="code-link">6D2CE654</a></strong> — I 6.82 · C 7.15 · Blended 6.95 · Reliability 6.32
+<ul>
+<li>Show how sparse true links can produce many false positives even with good benchmark accuracy. (G38)</li>
+<li>The report combines error rates for inferences from successes and failures that the source treats separately. (H01)</li>
+</ul>
+</li>
+</ul>
+<h3>07 · Learning per hour</h3>
+<p><strong>OpenAI · 7.48</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-BC0B3CAD.html" class="code-link">BC0B3CAD</a></strong> — I 7.48 · C 8.01 · Blended 7.69 · Reliability 7.72
+<ul>
+<li>Prioritize a prerequisite when mistakes in current work reveal a real bottleneck. (H25)</li>
+<li>Changing remediation and future spacing together makes it hard to identify which one caused a gain. (O10)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.31</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-7D4A90D0.html" class="code-link">7D4A90D0</a></strong> — I 7.31 · C 7.52 · Blended 7.40 · Reliability 7.01
+<ul>
+<li>Investigate whether the same integration error blocks progress in several subjects. (O25)</li>
+<li>One calculus course offers limited grounds for generalizing spaced practice to other problem types. (H10)</li>
+</ul>
+</li>
+</ul>
+<h3>08 · Genuine mastery</h3>
+<p><strong>OpenAI · 7.79</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-7370676A.html" class="code-link">7370676A</a></strong> — I 7.79 · C 7.81 · Blended 7.80 · Reliability 7.82
+<ul>
+<li>Measure how many students who passed the mastery rule later fail independently. (H32)</li>
+<li>The information gained from a second spaced success depends on what the task rules out. (O17)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Google · 6.82</strong> external individual mean</p>
+<ul>
+<li><strong>Neon · <a href="report-6EC66FE6.html" class="code-link">6EC66FE6</a></strong> — I 6.82 · C 7.00 · Blended 6.89 · Reliability 6.40
+<ul>
+<li>Let uncertainty about mastery grow after gaps and reflect it in certification decisions. (G39)</li>
+<li>The cited study does not show that automated judges systematically reward polished but incorrect reasoning. (H17)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 6.21</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-1F2B1F35.html" class="code-link">1F2B1F35</a></strong> — I 6.21 · C 7.19 · Blended 6.60 · Reliability 5.58
+<ul>
+<li>Consider the limits of successive relearning in college mathematics when setting mastery criteria. (G39)</li>
+<li>The fixed rule valuing one changed case above three near-copies lacks general support. (H02)</li>
+</ul>
+</li>
+</ul>
+<h3>09 · Interference and misconceptions</h3>
+<p><strong>Google · 7.20</strong> external individual mean</p>
+<ul>
+<li><strong>Neon · <a href="report-63C67A26.html" class="code-link">63C67A26</a></strong> — I 7.20 · C 7.14 · Blended 7.17 · Reliability 6.58
+<ul>
+<li>Retire dedicated practice while preserving the conditions under which a misconception previously appeared. (O03)</li>
+<li>A 56% correction rate at follow-up does not imply that 44% of previously corrected errors were forgotten. (O03)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.17</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-FFEDBD0E.html" class="code-link">FFEDBD0E</a></strong> — I 7.17 · C 7.27 · Blended 7.21 · Reliability 6.57
+<ul>
+<li>Use records of correct responses followed by errors in different contexts to study recurrence. (G40)</li>
+<li>One or two failures cannot by themselves diagnose a missing prerequisite. (H33)</li>
+</ul>
+</li>
+</ul>
+<p><strong>OpenAI · 6.82</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-05F51D46.html" class="code-link">05F51D46</a></strong> — I 6.82 · C 7.19 · Blended 6.97 · Reliability 6.35
+<ul>
+<li>Pair contrasting examples of interference with exercises that make the consequences of a wrong rule visible. (G40)</li>
+<li>The report describes a delayed conceptual test as immediate, changing the interpretation of retention. (H03)</li>
+</ul>
+</li>
+</ul>
+<h3>10 · Complex problem solving</h3>
+<p><strong>Anthropic · 7.65</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-DC3364B4.html" class="code-link">DC3364B4</a></strong> — I 7.65 · C 8.09 · Blended 7.82 · Reliability 7.13
+<ul>
+<li>Record the chance to use a skill, its unaided execution and later improvement as three separate observations. (O11)</li>
+<li>The report treats transfer across response formats more pessimistically than the cited synthesis warrants. (G26)</li>
+</ul>
+</li>
+</ul>
+<p><strong>OpenAI · 7.20</strong> external individual mean</p>
+<ul>
+<li><strong>Astra · <a href="report-0E9BC70F.html" class="code-link">0E9BC70F</a></strong> — I 7.20 · C 7.31 · Blended 7.24 · Reliability 6.85
+<ul>
+<li>Preserve the first unaided attempt after a delay as a diagnostic observation. (G48)</li>
+<li>The recommendation for intensive successive relearning of procedures exceeds the direct mathematics evidence. (H11)</li>
+</ul>
+</li>
+</ul>
+<h3>11 · Audit of the four pedagogy papers</h3>
+<p><strong>OpenAI · 7.15</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-2663886E.html" class="code-link">2663886E</a></strong> — I 7.15 · C 7.54 · Blended 7.30 · Reliability 7.04
+<ul>
+<li>Treat the proposed numerical tutoring thresholds as hypotheses to test in the product. (G12)</li>
+<li>Similar measured learning with greater coverage does not establish that a specific attempt cap is safe. (O27)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 6.97</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-67B6DE9C.html" class="code-link">67B6DE9C</a></strong> — I 6.97 · C 7.62 · Blended 7.23 · Reliability 6.55
+<ul>
+<li>Identify shared investigators before treating papers as independent replications. (G49)</li>
+<li>The categorical claim that no human experiments varied tutor prompts overlooks relevant randomized work. (H27)</li>
+</ul>
+</li>
+</ul>
+<h3>12 · Sleep and study timing</h3>
+<p><strong>Anthropic · 7.10</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-42623C57.html" class="code-link">42623C57</a></strong> — I 7.10 · C 7.37 · Blended 7.21 · Reliability 6.69
+<ul>
+<li>Ask whether sleep adds a benefit beyond the spacing already provided by a gap. (O28)</li>
+<li>The direct comparison does not establish that a nap matched extra study and subsequently outlasted it. (O28)</li>
+</ul>
+</li>
+</ul>
+<p><strong>OpenAI · 7.00</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-67AB7C3C.html" class="code-link">67AB7C3C</a></strong> — I 7.00 · C 7.40 · Blended 7.16 · Reliability 6.46
+<ul>
+<li>Identify how clock time and elapsed delay can vary together in natural sleep comparisons. (G50)</li>
+<li>The cited result does not demonstrate an especially strong benefit for unrelated pairs. (H28)</li>
+</ul>
+</li>
+</ul>
+<h3>13 · Cross-course reinforcement</h3>
+<p><strong>Anthropic · 7.31</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-E807B6DC.html" class="code-link">E807B6DC</a></strong> — I 7.31 · C 7.44 · Blended 7.36 · Reliability 6.74
+<ul>
+<li>Check which assumptions transfer in both directions when teaching an analogy. (G41)</li>
+<li>The claim that changed notation especially disadvantages weaker learners has limited direct evidence. (H34)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Google · 7.11</strong> external individual mean</p>
+<ul>
+<li><strong>Neon · <a href="report-36FC61AA.html" class="code-link">36FC61AA</a></strong> — I 7.11 · C 7.33 · Blended 7.20 · Reliability 6.51
+<ul>
+<li>Separate a mathematical operation shared across courses from the physical assumptions of each use. (G34)</li>
+<li>A comparison of retrieval and study does not isolate the effect of the particular cue being recommended. (O04)</li>
+</ul>
+</li>
+</ul>
+<p><strong>OpenAI · 7.11</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-14F6D950.html" class="code-link">14F6D950</a></strong> — I 7.11 · C 7.68 · Blended 7.34 · Reliability 7.22
+<ul>
+<li>Check whether students learned the same skill independently in each course before crediting transfer. (G41)</li>
+<li>The Michigan study offers weaker evidence for the suggested student and instructor selection effects than the report implies. (H04)</li>
+</ul>
+</li>
+</ul>
+<h3>14 · Fatigue and session length</h3>
+<p><strong>OpenAI · 7.59</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-EDFC67DF.html" class="code-link">EDFC67DF</a></strong> — I 7.59 · C 7.51 · Blended 7.56 · Reliability 7.34
+<ul>
+<li>Evaluate a break both per minute of instruction and per minute of total elapsed study time. (O14)</li>
+<li>Performance on a familiar item has yet to be validated as a way to distinguish fatigue from other problems. (O14)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.19</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-BE4F352A.html" class="code-link">BE4F352A</a></strong> — I 7.19 · C 7.61 · Blended 7.36 · Reliability 6.88
+<ul>
+<li>Account for false alarms when trying to detect rare states such as boredom. (G51)</li>
+<li>The report blurs a pooled benefit with a preregistered replication that found no significant benefit. (H14)</li>
+</ul>
+</li>
+</ul>
+<h3>15 · Automaticity</h3>
+<p><strong>OpenAI · 7.38</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-AF72F4DA.html" class="code-link">AF72F4DA</a></strong> — I 7.38 · C 8.06 · Blended 7.65 · Reliability 7.38
+<ul>
+<li>Include reliability, low attention demands and the ability to explain a step in the definition of fluency. (G30)</li>
+<li>The vector-skill gain within a group is presented as though it were the gain relative to a control. (O15)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Anthropic · 7.28</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-7754C360.html" class="code-link">7754C360</a></strong> — I 7.28 · C 7.18 · Blended 7.24 · Reliability 6.79
+<ul>
+<li>Distinguish changes in speed within one learner from speed differences between learners. (G52)</li>
+<li>The cited review leaves the interaction between time pressure, anxiety and strategy choice uncertain. (H15)</li>
+</ul>
+</li>
+</ul>
+<h3>16 · Knowledge granularity</h3>
+<p><strong>Anthropic · 7.46</strong> external individual mean</p>
+<ul>
+<li><strong>Claude · <a href="report-C346E119.html" class="code-link">C346E119</a></strong> — I 7.46 · C 7.83 · Blended 7.60 · Reliability 6.83
+<ul>
+<li>Try a reversible diagnostic branch before splitting a curriculum unit permanently. (O05)</li>
+<li>Different initial accuracies and learning curves alone do not identify distinct skills. (O05)</li>
+</ul>
+</li>
+</ul>
+<p><strong>Google · 7.32</strong> external individual mean</p>
+<ul>
+<li><strong>Neon · <a href="report-AF2D8AA8.html" class="code-link">AF2D8AA8</a></strong> — I 7.32 · C 7.43 · Blended 7.37 · Reliability 6.60
+<ul>
+<li>Compare the extra practice a learner needs against any gain in predictive accuracy. (G42)</li>
+<li>A cross-sectional hydrodynamics result cannot estimate how many of the same learners retained a misconception for years. (H05)</li>
+</ul>
+</li>
+</ul>
+<p><strong>OpenAI · 6.76</strong> external individual mean</p>
+<ul>
+<li><strong>ChatGPT · <a href="report-F7FFA08C.html" class="code-link">F7FFA08C</a></strong> — I 6.76 · C 6.96 · Blended 6.84 · Reliability 6.61
+<ul>
+<li>Use worked-example evidence to question whether testing ever smaller pieces will improve delayed problem solving. (G42)</li>
+<li>The whole-task and part-task groups had different exposure despite the report describing it as equal. (H35)</li>
+</ul>
+</li>
+</ul>
+<p><a href="advanced.html">Open the dashboard</a> · <a href="data/Report-scores.csv">All report scores</a> · <a href="data/Topic-priorities.csv">Allocation table</a></p>
+</article></div></main>
+<footer><div class="shell"><div class="foot-top"><div><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a><p>Independent study of AI research on human learning.<br>Study release dated 31 December 2026.</p></div>
+<nav aria-label="More resources"><a href="agent.json">Agent JSON</a><a href="study.html">Full study</a><a href="example.html">Example</a><a href="topics.html">Report index</a><a href="methods.html#limits">Limitations</a><a href="verify.html#files">Data &amp; code</a><a href="about.html">About &amp; credits</a></nav></div>
+<div class="end"><span>Study 02 &nbsp; / &nbsp; 37 reports &nbsp; / &nbsp; 15 topics</span><a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>

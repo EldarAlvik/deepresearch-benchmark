@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "studyharness-2026-12-31",
+  "kind": "methods",
+  "path": "api/v1/methods.json",
+  "study": "StudyHarness follow-up. The pilot is excluded. Topic 03 contains two versions for each participating author.",
+  "reviewers": [
+    {
+      "family": "Google",
+      "reviewer": "Neon High",
+      "run_prefix": "G"
+    },
+    {
+      "family": "Anthropic",
+      "reviewer": "Opus 5.6 High",
+      "run_prefix": "H"
+    },
+    {
+      "family": "OpenAI",
+      "reviewer": "GPT-6.3 Astra Persistent",
+      "run_prefix": "O"
+    }
+  ],
+  "score_bounds": [
+    1,
+    10
+  ],
+  "rounding": "Half up to two decimals for display. Use exact fractions for comparisons. An array of names at the same rank denotes a tie.",
+  "categories": [
+    {
+      "id": "c1",
+      "title": "Scientific accuracy",
+      "weight_percent": 17,
+      "question": "Are the findings, mechanisms and causal conclusions correct?"
+    },
+    {
+      "id": "c2",
+      "title": "Citation integrity",
+      "weight_percent": 13,
+      "question": "Do identifiable cited publications support the claims attributed to them?"
+    },
+    {
+      "id": "c3",
+      "title": "Evidence quality",
+      "weight_percent": 10,
+      "question": "Are the designs, populations and limits appropriate for the question?"
+    },
+    {
+      "id": "c4",
+      "title": "Prompt fulfillment",
+      "weight_percent": 10,
+      "question": "Does the report answer every requested question and deliverable?"
+    },
+    {
+      "id": "c5",
+      "title": "Depth",
+      "weight_percent": 9,
+      "question": "Does the explanation cover mechanisms, interactions and boundary conditions?"
+    },
+    {
+      "id": "c6",
+      "title": "Critical thinking",
+      "weight_percent": 9,
+      "question": "Does the report examine contrary evidence and distinguish inference from observation?"
+    },
+    {
+      "id": "c7",
+      "title": "Synthesis",
+      "weight_percent": 7,
+      "question": "Are findings combined into a coherent account that handles disagreement?"
+    },
+    {
+      "id": "c8",
+      "title": "Breadth",
+      "weight_percent": 5,
+      "question": "Did the search find relevant research beyond the original framing?"
+    },
+    {
+      "id": "c9",
+      "title": "Practical value",
+      "weight_percent": 7,
+      "question": "Can a tutoring team test and implement the recommendations responsibly?"
+    },
+    {
+      "id": "c10",
+      "title": "Focal question",
+      "weight_percent": 6,
+      "question": "Does the report address the specific scientific problem in this topic?"
+    },
+    {
+      "id": "c11",
+      "title": "Originality",
+      "weight_percent": 4,
+      "question": "Does it add a defensible insight relative to the task and literature?"
+    },
+    {
+      "id": "c12",
+      "title": "Clarity",
+      "weight_percent": 3,
+      "question": "Can a reader separate evidence, recommendations and remaining uncertainty?"
+    }
+  ],
+  "metrics": {
+    "overall": "Weighted mean of all 12 categories.",
+    "reliability": "(17*c1 + 13*c2 + 10*c3)/40",
+    "no_citation": "(overall - 0.13*c2)/0.87",
+    "equal": "Mean of c1 through c12.",
+    "citation": "c2",
+    "practical": "c9",
+    "science_emphasis": "Double c1 to c3 weights, divide by 140.",
+    "application_emphasis": "Double c9 and c10 weights, divide by 113."
+  },
+  "views": {
+    "primary": "External individual mean",
+    "secondary": "External comparative mean",
+    "combined": "0.6 primary + 0.4 secondary",
+    "pooled_external": "0.5 primary + 0.5 secondary",
+    "all": "Mean of all six grades",
+    "median": "Median of all six grades",
+    "all_individual": "Mean of three individual grades",
+    "all_comparative": "Mean of three comparative grades"
+  },
+  "aggregation": "Within each report, drop the author's judge in external views. Average variants within topic and provider, then topics equally. Use unrounded grades. Restrict comparisons to the named panel.",
+  "self_preference": {
+    "raw": "Same-family score minus the mean of the two other reviewers on that report in that condition.",
+    "adjusted": "Raw minus the same reviewer’s mean gap on competing papers for that topic.",
+    "adjusted_third": "Raw minus the reviewer’s mean difference from the other external judge on rival reports in this panel.",
+    "caveat": "Severity, format, session, order, source access and topic are potentially confounded. No causal interpretation."
+  },
+  "claim_sampling": {
+    "required_per_assessment": 15,
+    "targets": {
+      "central": 5,
+      "quantitative": 3,
+      "practical": 3,
+      "strong": 2,
+      "independent": 2
+    },
+    "notes": "The protocol requires sampling before source checks. Documented substitutions allowed. Extra checks are separate. Neither is a random sample of the entire report.",
+    "verdicts": [
+      "Fully supported",
+      "Mostly supported",
+      "Partially supported",
+      "Unsupported",
+      "Contradicted",
+      "Fabricated or materially misrepresented",
+      "Unable to verify"
+    ],
+    "traceable": "Cited work with documented attribution or an ordinary reference.",
+    "checked": "Traceable link with at least abstract inspection and a support judgment.",
+    "supporting": "Checked link judged to support the claim fully.",
+    "counts": "A claim can have many sources. Sum retained_traceable, retained_checked and retained_supporting for link counts. Distinct proposition IDs group repeated checks.",
+    "limitation": "An opaque marker or inaccessible publication is not evidence of fabrication. Independent evidence cannot restore missing attribution."
+  },
+  "caveats": [
+    "Archive author labels do not confirm exact model versions.",
+    "Reports share a domain. Multiple judgments are dependent.",
+    "A fresh session and separate packet did not ensure perfect isolation on a shared account.",
+    "Original manuscripts are outside the release. Evidence includes excerpts and review notes."
+  ],
+  "evidence": {
+    "archive": "data/StudyHarness-final.zip",
+    "sha256": "11f0091fe9b0cb7fef81c064d8461246df142de2a7b938bf1d495766b7bd810b",
+    "nested_blind_archive": "StudyHarness-blind-156.zip",
+    "blind_sha256": "b4ed8d509198f5676b6874a856e2b54991db99a60cc100c412393fb40d02813e",
+    "attribution": "data/Attribution.csv",
+    "attribution_sha256": "bca7d05137e8d2b6fb7e369f8528d3021ad88dea0d44a7a250cfcad448b95796",
+    "blind_lock_sha256": "c5cc59ff8ee5d64d8ce44fdc3d071880747f9d6d5fe00f0bfbb5f72b5e373464"
+  },
+  "viewer": "methods.html"
+}

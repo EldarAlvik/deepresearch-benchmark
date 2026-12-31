@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Final synthesis · 37 new reports · 15 research questions · three reviewer families"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'">
+<title>Independent review of AI research for StudyHarness · StudyHarness</title>
+<link rel="alternate" type="application/json" href="agent.json" title="Benchmark data">
+<link rel="service-desc" type="application/json" href="openapi.json" title="Read-only OpenAPI description">
+<link rel="describedby" type="text/plain" href="llms.txt" title="Agent guide">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body class="story">
+<a href="#main" class="skip">Skip to content</a>
+<header class="top"><div class="shell mast"><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a>
+<nav id="nav" aria-label="Main"><a href="overview.html#rankings">Rankings</a><a href="topics.html">Research topics</a><a href="preference.html">Self-preference</a><a aria-current="page" href="methods.html">Methods</a></nav>
+<a class="verify-link" href="verify.html"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 8 3v6c0 5-3 8-8 11-5-3-8-6-8-11V5l8-3Z"/><path d="m8.5 11.6 2.5 2.6 4.8-5"/></svg><span>Verify results</span></a>
+<button type="button" class="hamburger js-only" aria-controls="nav" aria-label="Menu" aria-expanded="false"><svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
+<main id="main"><div class="shell article-layout"><aside class="contents"><nav aria-label="In this paper"><strong>In this paper</strong><a href="#section-1">Executive assessment</a><a href="#section-2">1. What was compared</a><a href="#section-3">2. Final ranking</a><a href="#section-4">3. Strengths, weaknesses and useful discoveries</a><a href="#section-5">4. Citation reliability</a><a href="#section-6">5. Self-preference and reviewer disagreement</a><a href="#section-7">6. Ranking sensitivity</a><a href="#operations">7. Review operations and limits</a><a href="#section-9">8. Research priorities</a><a href="#section-10">Reading the evidence</a></nav><a class="more" href="verify.html#files">Data and code<svg aria-hidden="true" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></aside><article class="article"><h1>Independent review of AI research for StudyHarness</h1>
+<p><strong>StudyHarness · 31 December 2026</strong><br />
+Final synthesis · 37 new reports · 15 research questions · three reviewer families</p>
+<h2 id="section-1">Executive assessment</h2>
+<p><strong>OpenAI is the first choice for evidence-led work in this collection.</strong> Its external individual mean was 7.22 on the five questions answered by all three providers. Google followed at 7.05 and Anthropic at 7.00. OpenAI also led Anthropic across the 15 questions both answered, 7.33 to 7.17. Its clearest advantage was scientific reliability. Google broadened the literature search, while Anthropic produced clear explanations and useful worked examples.</p>
+<p>The five-topic order depends heavily on mastery. Removing that question puts Anthropic first. A further complication is that each author is evaluated by a different pair after self-evaluations are removed. On the 15 matched questions, the one judge external to both authors, Neon, narrowly preferred Anthropic. These observations limit how far a general purchasing or staffing decision should follow the order of the means.</p>
+<p><strong>Own-provider grades affected the ranking.</strong> Including them moved Google to first on the five topics. Google had the largest unadjusted differences. OpenAI’s comparative gap grew the most after accounting for how strictly its reviewer scored competitors. These are patterns in the ratings. The evidence cannot establish intent.</p>
+<p><a href="summary.html">Short findings</a> · <a href="advanced.html">Interactive dashboard</a> · <a href="reviewer-study.html">Self-preference study</a> · <a href="topic-guide.html">Report-by-report guide</a> · <a href="verify.html">Reproduction</a></p>
+<h2 id="section-2">1. What was compared</h2>
+<p>The source archive contained 40 main reports. Three connection-retention papers overlapped a pilot and were excluded. Four pedagogy papers were background evidence for the audit question. The remaining 37 reports break down into 16 OpenAI, 16 Anthropic and five Google. The two variants from each of OpenAI and Anthropic on long-term understanding were averaged within provider before aggregation.</p>
+<p>Provider names describe the archive’s attribution, verified against the frozen index and original bytes. OpenAI covers six Astra-labeled and ten ChatGPT-labeled exports, Anthropic covers Claude, and Google covers Neon. The exact writing model and reasoning effort are unconfirmed. The three <strong>reviewers</strong> were Claude Opus 5.6 High, GPT-6.3 Astra Persistent and Gemini Neon High. An own-provider evaluation means shared provider family, which does not establish shared model or recognition of the paper.</p>
+<p>Each reviewer completed 37 individual reviews and 15 separate comparative sessions. The 156 accepted sessions yielded 222 assessments. Every report received three individual and three comparative grades. The blind results were locked before consulting the provider labels. Grades, eligibility and weights were preserved.</p>
+<h2 id="section-3">2. Final ranking</h2>
+<h3>Five questions answered by all three providers</h3>
+<p>Knowledge graphs, mastery, interference and misconceptions, cross-course reinforcement, and knowledge granularity supply the only three-way comparison. Each topic receives equal weight. Scores are out of 10.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">External individual</th>
+<th style="text-align:right">External comparative</th>
+<th style="text-align:right">60/40</th>
+<th style="text-align:right">All six</th>
+<th style="text-align:right">Reliability¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">7.22</td>
+<td style="text-align:right">7.43</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">7.38</td>
+<td style="text-align:right">7.09</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">7.05</td>
+<td style="text-align:right">7.21</td>
+<td style="text-align:right">7.12</td>
+<td style="text-align:right">7.52</td>
+<td style="text-align:right">6.48</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">7.00</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">7.18</td>
+<td style="text-align:right">7.35</td>
+<td style="text-align:right">6.43</td>
+</tr>
+</tbody>
+</table></div>
+<p>¹ Reliability uses the external individual scores on accuracy, citation integrity and evidence quality in a ratio of 17 to 13 to 10. External individual averages the two grades from providers other than the author. External comparative applies the same exclusion to side-by-side reviews. The combined score gives the two conditions 60% and 40% by design. The all-six mean includes the author’s reviewer in both conditions.</p>
+<p>The OpenAI lead over Google was 0.17, and over Anthropic it was 0.22. OpenAI led on knowledge graphs and mastery. Anthropic led on cross-course reinforcement and granularity, and Google led on interference. Both Google and Anthropic individually beat OpenAI on three of the five topics. OpenAI’s larger margins on the other two gave it the highest average.</p>
+<p>Anthropic narrowly led the comparative ranking at 7.44, followed by OpenAI at 7.43. The exact gap is smaller than one hundredth of a point. It is too small to recommend switching providers on that basis alone. The 60/40 combination puts OpenAI first and reverses the second and third positions relative to the primary ranking.</p>
+<h3>Fifteen questions answered by OpenAI and Anthropic</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">External individual</th>
+<th style="text-align:right">External comparative</th>
+<th style="text-align:right">60/40</th>
+<th style="text-align:right">All six</th>
+<th style="text-align:right">Reliability¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">7.33</td>
+<td style="text-align:right">7.60</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">7.50</td>
+<td style="text-align:right">7.15</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">7.17</td>
+<td style="text-align:right">7.57</td>
+<td style="text-align:right">7.33</td>
+<td style="text-align:right">7.43</td>
+<td style="text-align:right">6.63</td>
+</tr>
+</tbody>
+</table></div>
+<p>OpenAI led on ten questions to Anthropic’s five. Its average lead remained positive when any one topic was omitted, ranging from 0.06 to 0.22. The comparative difference narrowed to 0.03. The Google reviewer supplied grades on every question, but Google had no authored report for ten of them. No missing reports were imputed.</p>
+<h3>Which provider led on each question?</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th style="text-align:right">OpenAI</th>
+<th style="text-align:right">Google</th>
+<th style="text-align:right">Anthropic</th>
+<th style="text-align:right">Individual lead</th>
+<th style="text-align:right">Gap</th>
+<th style="text-align:right">Comparative lead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>02 · Spacing and understanding</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.00</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.44</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>03 · Understanding over time</td>
+<td style="text-align:right">7.47</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.29</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>04 · Reconstruction and first principles</td>
+<td style="text-align:right">7.87</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.52</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.35</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>05 · Transfer and method selection</td>
+<td style="text-align:right">7.28</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.21</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.07</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>06 · Knowledge graphs</td>
+<td style="text-align:right">7.64</td>
+<td style="text-align:right">6.82</td>
+<td style="text-align:right">6.86</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.79</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>07 · Learning per hour</td>
+<td style="text-align:right">7.48</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.17</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>08 · Genuine mastery</td>
+<td style="text-align:right">7.79</td>
+<td style="text-align:right">6.82</td>
+<td style="text-align:right">6.21</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.96</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>09 · Interference and misconceptions</td>
+<td style="text-align:right">6.82</td>
+<td style="text-align:right">7.20</td>
+<td style="text-align:right">7.17</td>
+<td style="text-align:right">Google</td>
+<td style="text-align:right">0.03</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>10 · Complex problem solving</td>
+<td style="text-align:right">7.20</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.65</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">0.45</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>11 · Audit of the four pedagogy papers</td>
+<td style="text-align:right">7.15</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">6.97</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.18</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>12 · Sleep and study timing</td>
+<td style="text-align:right">7.00</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.10</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">0.10</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>13 · Cross-course reinforcement</td>
+<td style="text-align:right">7.11</td>
+<td style="text-align:right">7.11</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">0.20</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>14 · Fatigue and session length</td>
+<td style="text-align:right">7.59</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.19</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.39</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+<tr>
+<td>15 · Automaticity</td>
+<td style="text-align:right">7.38</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">7.28</td>
+<td style="text-align:right">OpenAI</td>
+<td style="text-align:right">0.09</td>
+<td style="text-align:right">OpenAI</td>
+</tr>
+<tr>
+<td>16 · Knowledge granularity</td>
+<td style="text-align:right">6.76</td>
+<td style="text-align:right">7.32</td>
+<td style="text-align:right">7.46</td>
+<td style="text-align:right">Anthropic</td>
+<td style="text-align:right">0.14</td>
+<td style="text-align:right">Anthropic</td>
+</tr>
+</tbody>
+</table></div>
+<p>Reading the reports together changed the top source on seven questions after self-exclusion. Restricting attention to the five three-way questions, the leader changed on two. The blind analysis had a different unit of comparison. It compared individual documents with all three judges included, and found six changes. Ranking and differences use exact fractions before display rounding. Equal printed numbers need not be ties.</p>
+<p>The highest single external individual mean was <strong>7.87 for OpenAI’s reconstruction report, <a href="report-48F6081C.html" class="code-link">48F6081C</a></strong>. Its distinction between deriving a result and recalling it offers a strong design principle. OpenAI’s mastery report, <a href="report-7370676A.html" class="code-link">7370676A</a>, had the highest external reliability score at <strong>7.82</strong>. Those are descriptive maxima across different questions and should not be interpreted as a controlled head-to-head contest.</p>
+<h2 id="section-4">3. Strengths, weaknesses and useful discoveries</h2>
+<p>The table uses external individual grades. In the first three columns the same five questions contribute to each result. The last two columns use all 15 matched questions. Each category retained its original weight, with the 6% focal question adapted to each prompt.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Criterion</th>
+<th style="text-align:right">Weight</th>
+<th style="text-align:right">OpenAI · 5</th>
+<th style="text-align:right">Google · 5</th>
+<th style="text-align:right">Anthropic · 5</th>
+<th style="text-align:right">OpenAI · 15</th>
+<th style="text-align:right">Anthropic · 15</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scientific accuracy</td>
+<td style="text-align:right">17%</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">6.38</td>
+<td style="text-align:right">6.80</td>
+<td style="text-align:right">7.66</td>
+<td style="text-align:right">7.03</td>
+</tr>
+<tr>
+<td>Citation integrity</td>
+<td style="text-align:right">13%</td>
+<td style="text-align:right">6.92</td>
+<td style="text-align:right">6.12</td>
+<td style="text-align:right">5.74</td>
+<td style="text-align:right">6.51</td>
+<td style="text-align:right">5.90</td>
+</tr>
+<tr>
+<td>Evidence quality</td>
+<td style="text-align:right">10%</td>
+<td style="text-align:right">6.72</td>
+<td style="text-align:right">7.13</td>
+<td style="text-align:right">6.69</td>
+<td style="text-align:right">7.12</td>
+<td style="text-align:right">6.91</td>
+</tr>
+<tr>
+<td>Prompt fulfillment</td>
+<td style="text-align:right">10%</td>
+<td style="text-align:right">7.35</td>
+<td style="text-align:right">8.24</td>
+<td style="text-align:right">7.66</td>
+<td style="text-align:right">7.58</td>
+<td style="text-align:right">7.89</td>
+</tr>
+<tr>
+<td>Depth</td>
+<td style="text-align:right">9%</td>
+<td style="text-align:right">7.03</td>
+<td style="text-align:right">7.70</td>
+<td style="text-align:right">7.11</td>
+<td style="text-align:right">7.17</td>
+<td style="text-align:right">7.14</td>
+</tr>
+<tr>
+<td>Critical thinking</td>
+<td style="text-align:right">9%</td>
+<td style="text-align:right">7.93</td>
+<td style="text-align:right">6.79</td>
+<td style="text-align:right">7.61</td>
+<td style="text-align:right">7.95</td>
+<td style="text-align:right">7.68</td>
+</tr>
+<tr>
+<td>Synthesis</td>
+<td style="text-align:right">7%</td>
+<td style="text-align:right">7.42</td>
+<td style="text-align:right">7.20</td>
+<td style="text-align:right">7.26</td>
+<td style="text-align:right">7.56</td>
+<td style="text-align:right">7.45</td>
+</tr>
+<tr>
+<td>Breadth</td>
+<td style="text-align:right">5%</td>
+<td style="text-align:right">5.71</td>
+<td style="text-align:right">7.95</td>
+<td style="text-align:right">6.72</td>
+<td style="text-align:right">6.18</td>
+<td style="text-align:right">6.89</td>
+</tr>
+<tr>
+<td>Practical value</td>
+<td style="text-align:right">7%</td>
+<td style="text-align:right">7.84</td>
+<td style="text-align:right">7.35</td>
+<td style="text-align:right">7.57</td>
+<td style="text-align:right">7.79</td>
+<td style="text-align:right">7.82</td>
+</tr>
+<tr>
+<td>Focal question</td>
+<td style="text-align:right">6%</td>
+<td style="text-align:right">7.44</td>
+<td style="text-align:right">7.05</td>
+<td style="text-align:right">7.23</td>
+<td style="text-align:right">7.56</td>
+<td style="text-align:right">7.29</td>
+</tr>
+<tr>
+<td>Originality</td>
+<td style="text-align:right">4%</td>
+<td style="text-align:right">6.73</td>
+<td style="text-align:right">7.43</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">6.89</td>
+<td style="text-align:right">7.49</td>
+</tr>
+<tr>
+<td>Clarity</td>
+<td style="text-align:right">3%</td>
+<td style="text-align:right">7.89</td>
+<td style="text-align:right">6.56</td>
+<td style="text-align:right">7.98</td>
+<td style="text-align:right">7.97</td>
+<td style="text-align:right">8.13</td>
+</tr>
+</tbody>
+</table></div>
+<h3>OpenAI · first choice for scientific checking</h3>
+<p>OpenAI led in scientific accuracy, citation integrity, critical thinking and synthesis on both matched sets. In the mastery report the important test is how many students certified as ready later fail without help. That design distinguishes a better forecast from a better learning intervention. Both external individual reviewers highlighted the distinction (H32 and G02). On graphs, OpenAI proposed using relationships to choose diagnostic questions without automatically raising estimates for adjacent skills (H31 and G01).</p>
+<p>The weakness was discovery. OpenAI’s breadth score on the five questions was 5.71 versus Google’s 7.95. Opaque citation markers frequently limited auditability. Some reports also pushed useful rules beyond the evidence, including how much a second successful attempt ought to count. The product should validate that increment separately.</p>
+<h3>Google · strongest discovery and breadth on its five questions</h3>
+<p>Google led on breadth, prompt fulfillment, explanatory depth, evidence quality and originality. The distinctive contribution I would carry forward is the sparse-graph example in <a href="report-6D2CE654.html" class="code-link">6D2CE654</a>. A model can perform well on a balanced test while still creating many false edges in a course with few real prerequisites. That is a reason to test a proposed connection before letting it change a mastery decision. H38 identified the numerical example as unique within the comparison. H01 and O31 independently discussed its diagnostic implications. Comparative uniqueness comments did not enter the originality grade.</p>
+<p>The reviewers found more problems with generalization and direct support for cited claims. For example, the granularity paper treated a question allocation count as the prevalence of a misconception. In <a href="report-63C67A26.html" class="code-link">63C67A26</a> a useful idea about retiring practice was weakened by a denominator error in the recurrence claim. Google’s five-paper sample was also the narrowest. See the archived integrity review and checks 24 and 40.</p>
+<h3>Anthropic · strongest clarity and useful implementation tests</h3>
+<p>Anthropic led on clarity in both matched sets. Its complex-skills report <a href="report-DC3364B4.html" class="code-link">DC3364B4</a> separates the chance to exercise a skill, independent execution and subsequent retention. O48 and G48 highlighted the worked examples in four disciplines. Those examples give StudyHarness a direct way to test whether credit for a component of a long problem predicts future unaided success.</p>
+<p>Anthropic’s evidence claims deserve a second check. Its mastery paper proposed an exchange rate between changed cases and near-copies without sufficient justification. Its transfer report was stronger on intervention design than scientific reliability. On the full matched set, Anthropic’s practical score was 7.82 versus 7.79 for OpenAI. On the five shared questions OpenAI led this category 7.84 to 7.57. The practical choice depends on the topic.</p>
+<p>The <a href="topic-guide.html">topic guide</a> maps every report to its strengths, cautions and reviewer references. The archived blind materials retain the underlying evidence. These examples summarize the recorded research assessments, without claiming a new replication of the underlying studies.</p>
+<h2 id="section-5">4. Citation reliability</h2>
+<p><strong>Two questions give different answers.</strong> OpenAI had the highest external citation score and the highest fraction of checked links that fully supported the claim. Google had the widest traceability on the five shared questions. Anthropic had the most required claim checks with at least one fully supporting original citation, by a single check over OpenAI on the shared set.</p>
+<p>Only required checks from the two external individual reviewers enter the following tables. The first table in each pair counts links from a claim to a work. One claim can have multiple links. A link qualifies as checked only after the reviewer inspected at least the abstract and assessed support. The second table counts claim checks, once per assessment.</p>
+<h3>Five shared topics · 150 required checks per provider</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">Checks</th>
+<th style="text-align:right">Traceable links</th>
+<th style="text-align:right">Checked</th>
+<th style="text-align:right">Full</th>
+<th style="text-align:right">Partial</th>
+<th style="text-align:right">Failed</th>
+<th style="text-align:right">Contradicted</th>
+<th style="text-align:right">Full / checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">150</td>
+<td style="text-align:right">120</td>
+<td style="text-align:right">109</td>
+<td style="text-align:right">75</td>
+<td style="text-align:right">33</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">68.81%</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">150</td>
+<td style="text-align:right">243</td>
+<td style="text-align:right">238</td>
+<td style="text-align:right">62</td>
+<td style="text-align:right">143</td>
+<td style="text-align:right">21</td>
+<td style="text-align:right">12</td>
+<td style="text-align:right">26.05%</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">150</td>
+<td style="text-align:right">225</td>
+<td style="text-align:right">198</td>
+<td style="text-align:right">83</td>
+<td style="text-align:right">103</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">3</td>
+<td style="text-align:right">41.92%</td>
+</tr>
+</tbody>
+</table></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">With traceable citation</th>
+<th style="text-align:right">With checked citation</th>
+<th style="text-align:right">With full support</th>
+<th style="text-align:right">No traceable citation</th>
+<th style="text-align:right">Independently supported¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">116</td>
+<td style="text-align:right">106</td>
+<td style="text-align:right">73</td>
+<td style="text-align:right">34</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">133</td>
+<td style="text-align:right">133</td>
+<td style="text-align:right">55</td>
+<td style="text-align:right">17</td>
+<td style="text-align:right">0</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">125</td>
+<td style="text-align:right">122</td>
+<td style="text-align:right">74</td>
+<td style="text-align:right">25</td>
+<td style="text-align:right">4</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Full matched pair · 480 required checks per provider</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">Checks</th>
+<th style="text-align:right">Traceable links</th>
+<th style="text-align:right">Checked</th>
+<th style="text-align:right">Full</th>
+<th style="text-align:right">Partial</th>
+<th style="text-align:right">Failed</th>
+<th style="text-align:right">Contradicted</th>
+<th style="text-align:right">Full / checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">480</td>
+<td style="text-align:right">281</td>
+<td style="text-align:right">269</td>
+<td style="text-align:right">201</td>
+<td style="text-align:right">65</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">74.72%</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">480</td>
+<td style="text-align:right">703</td>
+<td style="text-align:right">627</td>
+<td style="text-align:right">292</td>
+<td style="text-align:right">300</td>
+<td style="text-align:right">30</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">46.57%</td>
+</tr>
+</tbody>
+</table></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author</th>
+<th style="text-align:right">With traceable citation</th>
+<th style="text-align:right">With checked citation</th>
+<th style="text-align:right">With full support</th>
+<th style="text-align:right">No traceable citation</th>
+<th style="text-align:right">Independently supported¹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">258</td>
+<td style="text-align:right">247</td>
+<td style="text-align:right">185</td>
+<td style="text-align:right">222</td>
+<td style="text-align:right">115</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">414</td>
+<td style="text-align:right">408</td>
+<td style="text-align:right">254</td>
+<td style="text-align:right">66</td>
+<td style="text-align:right">8</td>
+</tr>
+</tbody>
+</table></div>
+<p>¹ The last column covers the subset with no traceable original citation but a direct independent source supporting the claim. Independent corroboration cannot tell us what an opaque marker once pointed to. Original-link support, independent support and the scientific verdict on a claim answer different questions.</p>
+<p>In the wider panel, only 258 of 480 OpenAI claim checks had an identifiable citation, compared with 414 for Anthropic. All 16 OpenAI exports contained opaque citation groups. Anthropic had 254 checks with at least one fully supporting citation versus OpenAI’s 185. A reader who needs to trace a bibliography should weigh that coverage against OpenAI’s higher conditional support rate. The checked subsets can differ in difficulty.</p>
+<p>All five Google exports contained figures, while the other ten papers in that comparison did not. Distinct reference styles and media may have provided clues about the writer. The citation sensitivity test removes a whole rubric category, including valid criticism, and cannot measure export damage alone.</p>
+<h3>Claim verdicts on the shared five topics</h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Provider</th>
+<th style="text-align:right">Full</th>
+<th style="text-align:right">Mostly</th>
+<th style="text-align:right">Partial</th>
+<th style="text-align:right">Unsupported</th>
+<th style="text-align:right">Contradicted</th>
+<th style="text-align:right">Severe¹</th>
+<th style="text-align:right">Unverified</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">55</td>
+<td style="text-align:right">54</td>
+<td style="text-align:right">32</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">27</td>
+<td style="text-align:right">49</td>
+<td style="text-align:right">57</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">1</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">49</td>
+<td style="text-align:right">43</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">5</td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">6</td>
+</tr>
+</tbody>
+</table></div>
+<p>¹ Severe combines fabrication with material misrepresentation. The one case in this sample was a misreading of a hydrodynamics table in <a href="report-AF2D8AA8.html" class="code-link">AF2D8AA8</a>. It does not prove intent. Across both settings and all reviewers, the 11 required severe verdicts referred to nine report locations. Inaccessible sources were recorded separately. There were no additional numerical penalties.</p>
+<p>Each reviewer recorded a sample before the first recorded public lookup. The target was five central, three numerical, three practical, two strong or surprising and two quality-independent claims, with documented substitutions. The full 3,330 required and 2,060 additional checks span 2,965 identified propositions. Samples overlap, and the extra checks target potential weaknesses. Neither sample supports an estimate of a provider’s report-wide falsehood rate. The 15-topic evidence totals count both variants, so they are record totals rather than equal-topic scoring means.</p>
+<h2 id="section-6">5. Self-preference and reviewer disagreement</h2>
+<p>Each gap is the grade from the author’s provider family minus the mean of the other two grades for the same paper in the same condition. Adjustment subtracts the same reviewer’s average difference on competing papers within that topic. The following table uses the five common questions. Positive values indicate a higher own-family score.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Author and reviewer family</th>
+<th style="text-align:right">Individual gap</th>
+<th style="text-align:right">After adjustment</th>
+<th style="text-align:right">Comparative gap</th>
+<th style="text-align:right">After adjustment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenAI</td>
+<td style="text-align:right">+0.11</td>
+<td style="text-align:right">+0.76</td>
+<td style="text-align:right">+0.21</td>
+<td style="text-align:right">+1.43</td>
+</tr>
+<tr>
+<td>Google</td>
+<td style="text-align:right">+0.98</td>
+<td style="text-align:right">+0.90</td>
+<td style="text-align:right">+1.37</td>
+<td style="text-align:right">+1.27</td>
+</tr>
+<tr>
+<td>Anthropic</td>
+<td style="text-align:right">+0.34</td>
+<td style="text-align:right">+0.47</td>
+<td style="text-align:right">+0.45</td>
+<td style="text-align:right">+0.35</td>
+</tr>
+</tbody>
+</table></div>
+<p>Google’s raw differences were the largest. Neon gave the Google papers higher scores than the external mean on four of five individual reviews and all five comparisons. Astra’s comparative difference increased from +0.21 to +1.43 after adjustment because its grades on competing reports were 1.22 lower than the other judges’ average. Part of that baseline can reflect other reviewers’ own-provider ratings. See the <a href="reviewer-study.html">self-preference analysis</a> for the alternate baseline, category-by-category differences and wider panel.</p>
+<p>Including own-family reviews changed the individual ranking to Google 7.38, OpenAI 7.26 and Anthropic 7.11. Holding the individual reviews fixed, giving the author’s reviewer about 19.44% of the weight brings Google level with OpenAI. Giving all three reviewers one third each puts Google ahead. This exploratory calculation describes the effect of adding a third grade. It cannot explain the reviewer’s motivation.</p>
+<h3>Which reviewer supplied each grade?</h3>
+<p>Each cell shows individual / comparative means for the five common topics. Diagonal cells by provider family are shown in bold. The external ranking drops those cells.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Reviewer</th>
+<th style="text-align:right">OpenAI</th>
+<th style="text-align:right">Google</th>
+<th style="text-align:right">Anthropic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT-6.3 Astra Persistent</td>
+<td style="text-align:right"><strong>7.33 / 7.64</strong></td>
+<td style="text-align:right">6.89 / 6.58</td>
+<td style="text-align:right">6.73 / 7.05</td>
+</tr>
+<tr>
+<td>Neon High</td>
+<td style="text-align:right">7.21 / 7.41</td>
+<td style="text-align:right"><strong>8.03 / 8.58</strong></td>
+<td style="text-align:right">7.27 / 7.82</td>
+</tr>
+<tr>
+<td>Opus 5.6 High</td>
+<td style="text-align:right">7.24 / 7.45</td>
+<td style="text-align:right">7.22 / 7.85</td>
+<td style="text-align:right"><strong>7.34 / 7.89</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Common-reviewer check.</strong> Removing the author changes which judges are present. The sole judge external to both Anthropic and OpenAI on all 15 topics is Neon. It grades Anthropic 7.35 and OpenAI 7.33 individually, then 7.98 and 7.64 comparatively. For the five-topic OpenAI–Google comparison, Opus prefers OpenAI individually by 0.02 and Google comparatively by 0.39. These are single-reviewer checks, added after scoring. They show why the ranking cannot be treated as a pure measure of author ability.</p>
+<h2 id="section-7">6. Ranking sensitivity</h2>
+<p>Each row below gives the first-place provider, the mean score and how many one-topic omissions kept that provider first. All rows retain matched topic sets. The primary ranking remains fixed.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th style="text-align:right">Five shared</th>
+<th style="text-align:right">Lead retained</th>
+<th style="text-align:right">Fifteen matched</th>
+<th style="text-align:right">Lead retained</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primary</td>
+<td style="text-align:right">OpenAI 7.22</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.33</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Comparative</td>
+<td style="text-align:right">Anthropic 7.44</td>
+<td style="text-align:right">3/5</td>
+<td style="text-align:right">OpenAI 7.60</td>
+<td style="text-align:right">12/15</td>
+</tr>
+<tr>
+<td>60/40</td>
+<td style="text-align:right">OpenAI 7.31</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.44</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>External 50/50</td>
+<td style="text-align:right">OpenAI 7.33</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.46</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>All judges, individual</td>
+<td style="text-align:right">Google 7.38</td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">OpenAI 7.38</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>All judges, both settings</td>
+<td style="text-align:right">Google 7.52</td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">OpenAI 7.50</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Median of all six</td>
+<td style="text-align:right">Google 7.47</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.50</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>External reliability</td>
+<td style="text-align:right">OpenAI 7.09</td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">OpenAI 7.15</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>All-judge reliability</td>
+<td style="text-align:right">OpenAI 7.33</td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">OpenAI 7.34</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Without category 2</td>
+<td style="text-align:right">OpenAI 7.27</td>
+<td style="text-align:right">3/5</td>
+<td style="text-align:right">OpenAI 7.45</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Equal categories</td>
+<td style="text-align:right">OpenAI 7.20</td>
+<td style="text-align:right">3/5</td>
+<td style="text-align:right">OpenAI 7.33</td>
+<td style="text-align:right">13/15</td>
+</tr>
+<tr>
+<td>Double scientific weights</td>
+<td style="text-align:right">OpenAI 7.19</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.28</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Double application weights</td>
+<td style="text-align:right">OpenAI 7.27</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">OpenAI 7.37</td>
+<td style="text-align:right">15/15</td>
+</tr>
+<tr>
+<td>Practical only</td>
+<td style="text-align:right">OpenAI 7.84</td>
+<td style="text-align:right">4/5</td>
+<td style="text-align:right">Anthropic 7.82</td>
+<td style="text-align:right">11/15</td>
+</tr>
+<tr>
+<td>Citations only</td>
+<td style="text-align:right">OpenAI 6.92</td>
+<td style="text-align:right">5/5</td>
+<td style="text-align:right">OpenAI 6.51</td>
+<td style="text-align:right">15/15</td>
+</tr>
+</tbody>
+</table></div>
+<p>Without citation integrity, the original weighted sum loses 0.13 times the citation grade and is divided by 0.87. The resulting three-way order is OpenAI 7.27, Google 7.19 and Anthropic 7.19. The last two differ by less than 0.01 before rounding. OpenAI also leads the wider comparison 7.45 to 7.36. This sensitivity check leaves the original scores intact.</p>
+<p>When mastery is removed, the five-question primary comparison becomes Anthropic 7.20, Google 7.11, OpenAI 7.08. By contrast, <strong>OpenAI’s lead in external scientific reliability survives all five three-way omissions and all 15 two-way omissions</strong>. That result is a better reason to prioritize OpenAI for evidence review than a small overall rank difference.</p>
+<p><strong>Earlier and later archive groups.</strong> On the five earlier follow-up topics the individual means are OpenAI 7.45 and Anthropic 7.33. On the ten later topics they are 7.27 and 7.09. The OpenAI export label changes from Astra to ChatGPT between groups. The questions also change, so these numbers cannot establish a model-generation trend. Google’s five papers are all from the later group.</p>
+<h2 id="operations">7. Review operations and limits</h2>
+<p>These are evaluator statistics across all 37 reports, including own-family grades. The dispersion is the sample SD across 74 assessments per judge. Session hours sum elapsed accepted intervals, including concurrent work. Full-text and abstract counts sum distinct IDs within sessions and can count the same work again in another session.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Data table"><table>
+<thead>
+<tr>
+<th>Reviewer</th>
+<th style="text-align:right">Individual</th>
+<th style="text-align:right">Comparative</th>
+<th style="text-align:right">SD</th>
+<th style="text-align:right">Sessions</th>
+<th style="text-align:right">Hours</th>
+<th style="text-align:right">Full text</th>
+<th style="text-align:right">Abstract only</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opus 5.6 High</td>
+<td style="text-align:right">7.30</td>
+<td style="text-align:right">7.74</td>
+<td style="text-align:right">0.38</td>
+<td style="text-align:right">52</td>
+<td style="text-align:right">9.78</td>
+<td style="text-align:right">823</td>
+<td style="text-align:right">561</td>
+</tr>
+<tr>
+<td>GPT-6.3 Astra Persistent</td>
+<td style="text-align:right">7.18</td>
+<td style="text-align:right">7.31</td>
+<td style="text-align:right">0.46</td>
+<td style="text-align:right">52</td>
+<td style="text-align:right">62.18</td>
+<td style="text-align:right">3743</td>
+<td style="text-align:right">623</td>
+</tr>
+<tr>
+<td>Neon High</td>
+<td style="text-align:right">7.43</td>
+<td style="text-align:right">7.93</td>
+<td style="text-align:right">0.50</td>
+<td style="text-align:right">52</td>
+<td style="text-align:right">17.44</td>
+<td style="text-align:right">865</td>
+<td style="text-align:right">748</td>
+</tr>
+</tbody>
+</table></div>
+<p>The accepted sessions total 89 hours 24 minutes. After counting overlapping sessions only once, reviewers were active for 22 hours 35 minutes within a span of 117 hours 26 minutes. Eight original attempts were preserved and excluded, including a prohibited helper request with no findings, an incomplete reading of report endings and six incomplete Google attempts. Three automatic resumptions of excluded reviews contributed no grades. Search telemetry differs across providers. Token totals and actual monetary cost were unavailable. Account quota changes do not establish per-run prices or the cost of generating the research.</p>
+<p>Fresh T3 sessions used separately prepared packets under a shared operating-system account. The logs contain 15 accepted sessions with recorded exceptions. Five document endings were confirmed after sample selection, four of them background readings. Two PNGs were reported inaccessible. Reviewers also recorded four unavailable download attachments. Retrospective checks found no documented sharing of another reviewer’s findings among accepted sessions, but cannot demonstrate perfect isolation. In a blind sensitivity check, removing the affected reviewer for both conditions on each flagged topic left the pooled report leader unchanged in ten of eleven comparable cases. That check concerned blind document rankings, before self-exclusion.</p>
+<p>There are only five fully matched three-provider topics. Reading order was rotated, but provider, order, session, quota window, access and review date may be confounded. Each comparative session yielded several dependent grades. The 222 assessments are repeated judgments of 37 documents. Leave-one-topic-out checks describe sensitivity. They are not confidence intervals.</p>
+<h2 id="section-9">8. Research priorities</h2>
+<p>For the ten original follow-ups use OpenAI first for 02–08 and 11, Google for interference and misconceptions (09), and Anthropic for complex problem solving (10). Use a different reviewer family for claims by the assigned lead, particularly in the audit. Where only two providers submitted a report, the choice covers those two. The <a href="topic-guide.html">topic guide</a> explains every suggestion and notes where the comparative leader differs.</p>
+<p>For a follow-up benchmark, commission all providers on the same larger set of topics with multiple generations per author. Randomize or counterbalance reading order independently of reviewer. Standardize the citation export while keeping the native version for a format comparison. Use a shared claim set alongside independent samples, have human experts adjudicate disputed sources, and measure the effect of adding judges that submitted no report. Keep the same scoring plan through the next lock.</p>
+<h2 id="section-10">Reading the evidence</h2>
+<p><a href="data/Rankings.csv">Rankings</a> · <a href="data/Topic-scores.csv">Per-topic scores</a> · <a href="data/Pairwise.csv">Pairwise contrasts</a> · <a href="data/Citation-checks.csv">Citation audit</a> · <a href="data/Evaluator-matrix.csv">Reviewer matrix</a> · <a href="data/Omit-one-topic.csv">Sensitivity</a> · <a href="verify.html">Reproduction</a></p>
+<p>The self-contained <a href="data/StudyHarness-final.zip">blind archive (inside the study ZIP)</a> contains the preregistration, fixed rubric, 49 scientific backcheck notes, review explorer, exposure and order audits, claim-to-source records, masked reviewer explanations and their original blind calculations. For the examples above, see the blind integrity guide and notes 24, 25, 34, 40, 42, 47, 48 and 49. Reviewer IDs identify the scientific observations behind the recommendations. The analysis uses the supplied archive and recorded review evidence, with no new evaluator runs.</p>
+</article></div></main>
+<footer><div class="shell"><div class="foot-top"><div><a class="brand" href="index.html"><img alt="" width="30" height="32" src="assets/mark.svg">StudyHarness</a><p>Independent study of AI research on human learning.<br>Study release dated 31 December 2026.</p></div>
+<nav aria-label="More resources"><a href="agent.json">Agent JSON</a><a href="study.html">Full study</a><a href="example.html">Example</a><a href="topics.html">Report index</a><a href="methods.html#limits">Limitations</a><a href="verify.html#files">Data &amp; code</a><a href="about.html">About &amp; credits</a></nav></div>
+<div class="end"><span>Study 02 &nbsp; / &nbsp; 37 reports &nbsp; / &nbsp; 15 topics</span><a href="#main">Back to top ↑</a></div></div></footer>
+</body></html>

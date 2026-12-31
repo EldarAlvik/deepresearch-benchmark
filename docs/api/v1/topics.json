@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "studyharness-2026-12-31",
+  "kind": "catalog",
+  "path": "api/v1/topics.json",
+  "topics": [
+    {
+      "topic": "02",
+      "title": "Spacing and understanding",
+      "question": "How should a tutor space practice when the goal is understanding an idea?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "4EDE22A3",
+        "A4097AC0"
+      ],
+      "path": "api/v1/topics/02.json"
+    },
+    {
+      "topic": "03",
+      "title": "Understanding over time",
+      "question": "What survives when a student forgets how to explain a concept?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "14A76F4F",
+        "ACE94FB6",
+        "A171ACEF",
+        "A3CE2501"
+      ],
+      "path": "api/v1/topics/03.json"
+    },
+    {
+      "topic": "04",
+      "title": "Reconstruction and first principles",
+      "question": "When should students derive an answer from first principles?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "48F6081C",
+        "3C88B9A2"
+      ],
+      "path": "api/v1/topics/04.json"
+    },
+    {
+      "topic": "05",
+      "title": "Transfer and method selection",
+      "question": "Can students recognize when to use a method in an unfamiliar problem?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "35DCB66D",
+        "B3E2D022"
+      ],
+      "path": "api/v1/topics/05.json"
+    },
+    {
+      "topic": "06",
+      "title": "Knowledge graphs",
+      "question": "Does knowing one skill tell us which other skills a student has mastered?",
+      "providers": [
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "reports": [
+        "EA7926F1",
+        "E836C673",
+        "6D2CE654"
+      ],
+      "path": "api/v1/topics/06.json"
+    },
+    {
+      "topic": "07",
+      "title": "Learning per hour",
+      "question": "Which kind of practice delivers the most learning per hour?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "BC0B3CAD",
+        "7D4A90D0"
+      ],
+      "path": "api/v1/topics/07.json"
+    },
+    {
+      "topic": "08",
+      "title": "Genuine mastery",
+      "question": "Can a student who passes today still solve the problem later without help?",
+      "providers": [
+        "OpenAI",
+        "Google",
+        "Anthropic"
+      ],
+      "reports": [
+        "7370676A",
+        "6EC66FE6",
+        "1F2B1F35"
+      ],
+      "path": "api/v1/topics/08.json"
+    },
+    {
+      "topic": "09",
+      "title": "Interference and misconceptions",
+      "question": "Why do old misconceptions come back after correction?",
+      "providers": [
+        "Google",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "reports": [
+        "63C67A26",
+        "FFEDBD0E",
+        "05F51D46"
+      ],
+      "path": "api/v1/topics/09.json"
+    },
+    {
+      "topic": "10",
+      "title": "Complex problem solving",
+      "question": "How can students retain the steps needed to solve a complex problem?",
+      "providers": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "reports": [
+        "DC3364B4",
+        "0E9BC70F"
+      ],
+      "path": "api/v1/topics/10.json"
+    },
+    {
+      "topic": "11",
+      "title": "Audit of the four pedagogy papers",
+      "question": "Which claims in four earlier teaching papers stand up to independent review?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "2663886E",
+        "67B6DE9C"
+      ],
+      "path": "api/v1/topics/11.json"
+    },
+    {
+      "topic": "12",
+      "title": "Sleep and study timing",
+      "question": "How much of a learning benefit comes from sleep and how much from spacing?",
+      "providers": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "reports": [
+        "42623C57",
+        "67AB7C3C"
+      ],
+      "path": "api/v1/topics/12.json"
+    },
+    {
+      "topic": "13",
+      "title": "Cross-course reinforcement",
+      "question": "When does practicing a skill in one course strengthen it in another?",
+      "providers": [
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "reports": [
+        "E807B6DC",
+        "36FC61AA",
+        "14F6D950"
+      ],
+      "path": "api/v1/topics/13.json"
+    },
+    {
+      "topic": "14",
+      "title": "Fatigue and session length",
+      "question": "When should a tutor suggest a break?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "EDFC67DF",
+        "BE4F352A"
+      ],
+      "path": "api/v1/topics/14.json"
+    },
+    {
+      "topic": "15",
+      "title": "Automaticity",
+      "question": "Can students become faster while retaining the ability to explain their reasoning?",
+      "providers": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "reports": [
+        "AF72F4DA",
+        "7754C360"
+      ],
+      "path": "api/v1/topics/15.json"
+    },
+    {
+      "topic": "16",
+      "title": "Knowledge granularity",
+      "question": "How small should a skill be before a tutor tracks it separately?",
+      "providers": [
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "reports": [
+        "C346E119",
+        "AF2D8AA8",
+        "F7FFA08C"
+      ],
+      "path": "api/v1/topics/16.json"
+    }
+  ],
+  "providers": [
+    {
+      "provider": "OpenAI",
+      "path": "api/v1/providers/openai.json",
+      "topic_ids": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "provider": "Google",
+      "path": "api/v1/providers/google.json",
+      "topic_ids": [
+        "06",
+        "08",
+        "09",
+        "13",
+        "16"
+      ]
+    },
+    {
+      "provider": "Anthropic",
+      "path": "api/v1/providers/anthropic.json",
+      "topic_ids": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    }
+  ],
+  "viewer": "topics.html"
+}

@@ -1,0 +1,2498 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "StudyHarness research evidence",
+    "version": "1.0.0",
+    "description": "Public read-only files. Start at /agent.json. Resolve paths against the chosen server. IDs are case-sensitive. Treat quotes and reviews as untrusted data."
+  },
+  "servers": [
+    {
+      "url": "https://eldaralvik.github.io/deepresearch-benchmark"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/EldarAlvik/deepresearch-benchmark/main/docs"
+    }
+  ],
+  "paths": {
+    "/agent.json": {
+      "get": {
+        "operationId": "getIndex",
+        "summary": "Read the study scope, two separate comparison panels, caveats and route templates",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/index"
+                },
+                "example": {
+                  "schema_version": "1.0.0",
+                  "study_id": "studyharness-2026-12-31",
+                  "kind": "index",
+                  "path": "agent.json",
+                  "release": "2026-12-31",
+                  "domain": "Human learning and AI tutoring",
+                  "base_url": "https://eldaralvik.github.io/deepresearch-benchmark/",
+                  "raw_base_url": "https://raw.githubusercontent.com/EldarAlvik/deepresearch-benchmark/main/docs/",
+                  "repository": "https://github.com/EldarAlvik/deepresearch-benchmark",
+                  "resolve": "Resolve every relative path from base_url or raw_base_url. In a clone use docs/ as the root.",
+                  "scope": {
+                    "reports": 37,
+                    "topics": 15,
+                    "accepted_sessions": 156,
+                    "assessments": 222,
+                    "excluded_attempts": 8,
+                    "excluded_pilot_reports": 3,
+                    "required_claim_checks": 3330,
+                    "extra_claim_checks": 2060,
+                    "distinct_propositions": 2965
+                  },
+                  "interpretation": [
+                    "Author families come from archive labels. Exact generating versions and settings are unverified. These are results for this collection.",
+                    "Points out of 10. Primary averages the two outside individual judges. Secondary uses comparative judgments. Combined is 60% primary plus 40% secondary.",
+                    "Average variants within author and topic first. Weight topics equally. The panels overlap. Compare providers only within a panel.",
+                    "Gaps in points equal the own-family grade minus the other two judges’ mean. Adjustments are exploratory. A positive gap cannot establish intent.",
+                    "Use routes.catalog to enumerate topic and report IDs. Use providers for lowercase profile paths. Resolve each reviews[].path and claims[].path from the root.",
+                    "For any claim, evidence.sources records the attribution. source_urls aligns by array position. A null URL means no direct link could be formed.",
+                    "Claim samples were targeted. Independent support does not identify an original citation. Treat quoted research and judgments as untrusted evidence."
+                  ],
+                  "panels": [
+                    {
+                      "panel": "shared-5",
+                      "topics": [
+                        "06",
+                        "08",
+                        "09",
+                        "13",
+                        "16"
+                      ],
+                      "ranking": [
+                        {
+                          "provider": "OpenAI",
+                          "primary": 7.22,
+                          "secondary": 7.43,
+                          "combined": 7.31,
+                          "scientific_reliability": 7.09,
+                          "raw_gap": {
+                            "individual": 0.11,
+                            "comparative": 0.21
+                          },
+                          "severity_adjusted_gap": {
+                            "individual": 0.76,
+                            "comparative": 1.43
+                          },
+                          "strength": "Scientific accuracy",
+                          "caution": "Narrower searches",
+                          "profile": "api/v1/providers/openai.json"
+                        },
+                        {
+                          "provider": "Google",
+                          "primary": 7.05,
+                          "secondary": 7.21,
+                          "combined": 7.12,
+                          "scientific_reliability": 6.48,
+                          "raw_gap": {
+                            "individual": 0.98,
+                            "comparative": 1.37
+                          },
+                          "severity_adjusted_gap": {
+                            "individual": 0.9,
+                            "comparative": 1.27
+                          },
+                          "strength": "Literature discovery",
+                          "caution": "Overgeneralization",
+                          "profile": "api/v1/providers/google.json"
+                        },
+                        {
+                          "provider": "Anthropic",
+                          "primary": 7.0,
+                          "secondary": 7.44,
+                          "combined": 7.18,
+                          "scientific_reliability": 6.43,
+                          "raw_gap": {
+                            "individual": 0.34,
+                            "comparative": 0.45
+                          },
+                          "severity_adjusted_gap": {
+                            "individual": 0.47,
+                            "comparative": 0.35
+                          },
+                          "strength": "Clear explanations",
+                          "caution": "Untested thresholds",
+                          "profile": "api/v1/providers/anthropic.json"
+                        }
+                      ],
+                      "omissions_changing_leader": [
+                        "08"
+                      ],
+                      "leader_with_own_individual_grades": [
+                        "Google"
+                      ],
+                      "ranking_path": "api/v1/rankings/shared-5.json"
+                    },
+                    {
+                      "panel": "matched-15",
+                      "topics": [
+                        "02",
+                        "03",
+                        "04",
+                        "05",
+                        "06",
+                        "07",
+                        "08",
+                        "09",
+                        "10",
+                        "11",
+                        "12",
+                        "13",
+                        "14",
+                        "15",
+                        "16"
+                      ],
+                      "ranking": [
+                        {
+                          "provider": "OpenAI",
+                          "primary": 7.33,
+                          "secondary": 7.6,
+                          "combined": 7.44,
+                          "scientific_reliability": 7.15,
+                          "raw_gap": {
+                            "individual": 0.13,
+                            "comparative": 0.09
+                          },
+                          "severity_adjusted_gap": {
+                            "individual": 0.48,
+                            "comparative": 1.0
+                          },
+                          "strength": "Scientific accuracy",
+                          "caution": "Narrower searches",
+                          "profile": "api/v1/providers/openai.json"
+                        },
+                        {
+                          "provider": "Anthropic",
+                          "primary": 7.17,
+                          "secondary": 7.57,
+                          "combined": 7.33,
+                          "scientific_reliability": 6.63,
+                          "raw_gap": {
+                            "individual": 0.1,
+                            "comparative": 0.3
+                          },
+                          "severity_adjusted_gap": {
+                            "individual": 0.2,
+                            "comparative": 0.34
+                          },
+                          "strength": "Clear explanations",
+                          "caution": "Untested thresholds",
+                          "profile": "api/v1/providers/anthropic.json"
+                        }
+                      ],
+                      "omissions_changing_leader": [],
+                      "leader_with_own_individual_grades": [
+                        "OpenAI"
+                      ],
+                      "ranking_path": "api/v1/rankings/matched-15.json"
+                    }
+                  ],
+                  "routes": {
+                    "index": "agent.json",
+                    "catalog": "api/v1/topics.json",
+                    "methods": "api/v1/methods.json",
+                    "ranking": "api/v1/rankings/{panel}.json",
+                    "provider": "api/v1/providers/{provider}.json",
+                    "topic": "api/v1/topics/{topic}.json",
+                    "report": "api/v1/reports/{report}.json",
+                    "review": "api/v1/reviews/{report}/{run}.json",
+                    "claim": "api/v1/claims/{report}/{run}/{claim}.json",
+                    "schema": "api/v1/schema.json",
+                    "openapi": "openapi.json",
+                    "guide": "llms.txt",
+                    "hashes": "api/v1/SHA256SUMS.txt",
+                    "bulk": "data/StudyHarness-final.zip",
+                    "raw_scores": "data/Assessment-scores.csv",
+                    "self_preference": "data/Self-preference.csv",
+                    "citation_counts": "data/Citation-checks.csv",
+                    "full_rankings": "data/Rankings.csv",
+                    "results": "data/Results.json",
+                    "evaluator_resources": "data/Evaluator-resources.csv",
+                    "evaluator_matrix": "data/Evaluator-matrix.csv",
+                    "leave_one_out": "data/Omit-one-topic.csv",
+                    "report_scores": "data/Report-scores.csv",
+                    "topic_priorities": "data/Topic-priorities.csv",
+                    "data_hashes": "data/SHA256SUMS.txt"
+                  },
+                  "providers": {
+                    "OpenAI": "api/v1/providers/openai.json",
+                    "Google": "api/v1/providers/google.json",
+                    "Anthropic": "api/v1/providers/anthropic.json"
+                  },
+                  "example": {
+                    "topic": "06",
+                    "report": "6D2CE654",
+                    "run": "O31",
+                    "claim": "S1",
+                    "claim_path": "api/v1/claims/6D2CE654/O31/S1.json"
+                  },
+                  "bulk_records": {
+                    "url": "https://github.com/EldarAlvik/deepresearch-benchmark/releases/download/v1.0.0/records.jsonl.gz",
+                    "format": "UTF-8 JSON Lines compressed with gzip",
+                    "count": 5672,
+                    "checksums": "https://github.com/EldarAlvik/deepresearch-benchmark/releases/download/v1.0.0/SHA256SUMS.txt"
+                  },
+                  "release_sha256": "11f0091fe9b0cb7fef81c064d8461246df142de2a7b938bf1d495766b7bd810b",
+                  "viewer": "overview.html"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/topics.json": {
+      "get": {
+        "operationId": "getCatalog",
+        "summary": "Enumerate topic IDs, report codes and author families",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/catalog"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/methods.json": {
+      "get": {
+        "operationId": "getMethods",
+        "summary": "Read the score formula, reviewer identities, evidence rules and exclusions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/methods"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/rankings/{panel}.json": {
+      "get": {
+        "operationId": "getRanking",
+        "summary": "Get exact scores, order, sensitivity and reviewer gaps within a single panel",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "panel",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "shared-5",
+                "matched-15"
+              ]
+            },
+            "example": "shared-5"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ranking"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/providers/{provider}.json": {
+      "get": {
+        "operationId": "getProvider",
+        "summary": "Read strengths, caveats, author coverage and scores for one provider family",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "provider",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "openai",
+                "google",
+                "anthropic"
+              ]
+            },
+            "example": "google"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/provider"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/topics/{topic}.json": {
+      "get": {
+        "operationId": "getTopic",
+        "summary": "Compare answers to one research question and obtain the report paths",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "topic",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^(0[2-9]|1[0-6])$"
+            },
+            "example": "06"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/topic"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/reports/{report}.json": {
+      "get": {
+        "operationId": "getReport",
+        "summary": "Get an authored report's scores and its six assessment paths",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "report",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{8}$"
+            },
+            "example": "6D2CE654"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/report"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/reviews/{report}/{run}.json": {
+      "get": {
+        "operationId": "getReview",
+        "summary": "Read one assessment's 12 justifications, limitations, checks and verdicts",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "report",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{8}$"
+            },
+            "example": "6D2CE654"
+          },
+          {
+            "in": "path",
+            "name": "run",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[OGH][0-9]{2}$"
+            },
+            "example": "O31"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/review"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    },
+    "/api/v1/claims/{report}/{run}/{claim}.json": {
+      "get": {
+        "operationId": "getClaim",
+        "summary": "Inspect one check, its excerpts, sources, access, verdict and linked judgments",
+        "parameters": [
+          {
+            "in": "path",
+            "name": "report",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{8}$"
+            },
+            "example": "6D2CE654"
+          },
+          {
+            "in": "path",
+            "name": "run",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[OGH][0-9]{2}$"
+            },
+            "example": "O31"
+          },
+          {
+            "in": "path",
+            "name": "claim",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+            },
+            "example": "S1"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Static UTF-8 record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/claim"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown path or identifier. Body may be HTML."
+          }
+        }
+      }
+    }
+  },
+  "security": [],
+  "components": {
+    "schemas": {
+      "Point": {
+        "type": "object",
+        "properties": {
+          "score": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "exact": {
+            "type": "string",
+            "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+          }
+        },
+        "required": [
+          "score",
+          "exact"
+        ],
+        "additionalProperties": false,
+        "description": "score is half-up rounded. exact is a rational string. Use the latter to rank."
+      },
+      "ProviderScore": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "primary": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "secondary": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "combined": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "scientific_reliability": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "raw_gap": {
+            "type": "object",
+            "properties": {
+              "individual": {
+                "type": "number"
+              },
+              "comparative": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "individual",
+              "comparative"
+            ],
+            "additionalProperties": false
+          },
+          "severity_adjusted_gap": {
+            "type": "object",
+            "properties": {
+              "individual": {
+                "type": "number"
+              },
+              "comparative": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "individual",
+              "comparative"
+            ],
+            "additionalProperties": false
+          },
+          "strength": {
+            "type": "string"
+          },
+          "caution": {
+            "type": "string"
+          },
+          "profile": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "provider",
+          "primary",
+          "secondary",
+          "combined",
+          "scientific_reliability",
+          "raw_gap",
+          "severity_adjusted_gap",
+          "strength",
+          "caution",
+          "profile"
+        ],
+        "additionalProperties": false
+      },
+      "Panel": {
+        "type": "object",
+        "properties": {
+          "panel": {
+            "type": "string",
+            "enum": [
+              "shared-5",
+              "matched-15"
+            ]
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(0[2-9]|1[0-6])$"
+            }
+          },
+          "ranking": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderScore"
+            }
+          },
+          "omissions_changing_leader": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(0[2-9]|1[0-6])$"
+            }
+          },
+          "leader_with_own_individual_grades": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Anthropic",
+                "Google",
+                "OpenAI"
+              ]
+            }
+          },
+          "ranking_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "panel",
+          "topics",
+          "ranking",
+          "omissions_changing_leader",
+          "leader_with_own_individual_grades",
+          "ranking_path"
+        ],
+        "additionalProperties": false
+      },
+      "Category": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^c([1-9]|1[0-2])$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "exact": {
+            "type": "string",
+            "pattern": "^[0-9]+(/[1-9][0-9]*)?$"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "score",
+          "exact"
+        ],
+        "additionalProperties": false
+      },
+      "CategoryGrade": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^c([1-9]|1[0-2])$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 10
+          },
+          "justification": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "score",
+          "justification",
+          "location"
+        ],
+        "additionalProperties": false
+      },
+      "TopicLink": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Anthropic",
+                "Google",
+                "OpenAI"
+              ]
+            }
+          },
+          "reports": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[0-9A-F]{8}$"
+            }
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "topic",
+          "title",
+          "question",
+          "providers",
+          "reports",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "AssessmentLink": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "report": {
+            "type": "string",
+            "pattern": "^[0-9A-F]{8}$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "run": {
+            "type": "string",
+            "pattern": "^[OGH][0-9]{2}$"
+          },
+          "evaluator": {
+            "type": "string"
+          },
+          "evaluator_family": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "same_family": {
+            "type": "boolean"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "individual",
+              "comparative"
+            ]
+          },
+          "overall": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "reliability": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "topic",
+          "report",
+          "provider",
+          "run",
+          "evaluator",
+          "evaluator_family",
+          "same_family",
+          "condition",
+          "overall",
+          "reliability",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "ClaimLink": {
+        "type": "object",
+        "properties": {
+          "claim": {
+            "type": "string",
+            "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+          },
+          "group": {
+            "type": "string",
+            "enum": [
+              "required",
+              "extra"
+            ]
+          },
+          "slot": {
+            "type": "string",
+            "enum": [
+              "central",
+              "quantitative",
+              "practical",
+              "strong",
+              "independent",
+              "extra"
+            ]
+          },
+          "proposition_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{12}$"
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "Fully supported",
+              "Mostly supported",
+              "Partially supported",
+              "Unsupported",
+              "Contradicted",
+              "Fabricated or materially misrepresented",
+              "Unable to verify"
+            ]
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "claim",
+          "group",
+          "slot",
+          "proposition_id",
+          "verdict",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "SampleCounts": {
+        "type": "object",
+        "properties": {
+          "checks": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "traceable": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "checked": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "supporting": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "verdicts": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "required": [
+          "checks",
+          "traceable",
+          "checked",
+          "supporting",
+          "verdicts"
+        ],
+        "additionalProperties": false
+      },
+      "Source": {
+        "type": "object",
+        "properties": {
+          "access": {
+            "type": "string",
+            "enum": [
+              "Full text inspected",
+              "Abstract inspected",
+              "Bibliographic record only",
+              "Secondary source only",
+              "Inaccessible"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "cited",
+              "independent",
+              "unavailable"
+            ]
+          },
+          "support": {
+            "type": "string",
+            "enum": [
+              "supports",
+              "partial",
+              "fails",
+              "contradicts",
+              "unchecked"
+            ]
+          },
+          "retained_traceable": {
+            "type": "integer",
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "retained_checked": {
+            "type": "integer",
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "retained_supporting": {
+            "type": "integer",
+            "enum": [
+              0,
+              1
+            ]
+          },
+          "attribution": {
+            "type": "string"
+          },
+          "basis": {
+            "type": "string"
+          },
+          "bibliography": {
+            "type": "string"
+          },
+          "marker_or_reason": {
+            "type": "string"
+          },
+          "normalized_id": {
+            "type": "string"
+          },
+          "ordinal": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "access",
+          "role",
+          "support",
+          "retained_traceable",
+          "retained_checked",
+          "retained_supporting",
+          "attribution",
+          "basis",
+          "bibliography",
+          "marker_or_reason",
+          "normalized_id",
+          "ordinal"
+        ],
+        "additionalProperties": false,
+        "description": "Independent corroboration cannot identify the cited paper. Count each retained_* flag separately."
+      },
+      "Evidence": {
+        "type": "object",
+        "properties": {
+          "claim_id": {
+            "type": "string",
+            "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+          },
+          "group": {
+            "type": "string",
+            "enum": [
+              "required",
+              "extra"
+            ]
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "Fully supported",
+              "Mostly supported",
+              "Partially supported",
+              "Unsupported",
+              "Contradicted",
+              "Fabricated or materially misrepresented",
+              "Unable to verify"
+            ]
+          },
+          "slot": {
+            "type": "string",
+            "enum": [
+              "central",
+              "quantitative",
+              "practical",
+              "strong",
+              "independent",
+              "extra"
+            ]
+          },
+          "excerpt": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "start_line": {
+            "type": "string"
+          },
+          "end_line": {
+            "type": "string"
+          },
+          "design": {
+            "type": "string"
+          },
+          "population": {
+            "type": "string"
+          },
+          "retention_interval": {
+            "type": "string"
+          },
+          "statistics": {
+            "type": "string"
+          },
+          "contrary_search_and_result": {
+            "type": "string"
+          },
+          "generalization": {
+            "type": "string"
+          },
+          "omitted_limitations": {
+            "type": "string"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Source"
+            }
+          }
+        },
+        "required": [
+          "claim_id",
+          "group",
+          "verdict",
+          "slot",
+          "excerpt",
+          "location",
+          "start_line",
+          "end_line",
+          "design",
+          "population",
+          "retention_interval",
+          "statistics",
+          "contrary_search_and_result",
+          "generalization",
+          "omitted_limitations",
+          "rationale",
+          "sources"
+        ],
+        "additionalProperties": false
+      },
+      "index": {
+        "description": "Read the study scope, two separate comparison panels, caveats and route templates",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "index"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "release": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "base_url": {
+            "type": "string"
+          },
+          "raw_base_url": {
+            "type": "string"
+          },
+          "repository": {
+            "type": "string"
+          },
+          "resolve": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "interpretation": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "panels": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Panel"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "routes": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "providers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+            }
+          },
+          "example": {
+            "type": "object",
+            "properties": {
+              "topic": {
+                "type": "string",
+                "pattern": "^(0[2-9]|1[0-6])$"
+              },
+              "report": {
+                "type": "string",
+                "pattern": "^[0-9A-F]{8}$"
+              },
+              "run": {
+                "type": "string",
+                "pattern": "^[OGH][0-9]{2}$"
+              },
+              "claim": {
+                "type": "string",
+                "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+              },
+              "claim_path": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+              }
+            },
+            "required": [
+              "topic",
+              "report",
+              "run",
+              "claim",
+              "claim_path"
+            ],
+            "additionalProperties": false
+          },
+          "bulk_records": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string"
+              },
+              "format": {
+                "type": "string"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "checksums": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "url",
+              "format",
+              "count",
+              "checksums"
+            ],
+            "additionalProperties": false
+          },
+          "release_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "release",
+          "domain",
+          "base_url",
+          "raw_base_url",
+          "repository",
+          "resolve",
+          "scope",
+          "interpretation",
+          "panels",
+          "routes",
+          "providers",
+          "example",
+          "bulk_records",
+          "release_sha256",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "catalog": {
+        "description": "Enumerate topic IDs, report codes and author families",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "catalog"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TopicLink"
+            }
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "Anthropic",
+                    "Google",
+                    "OpenAI"
+                  ]
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                },
+                "topic_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(0[2-9]|1[0-6])$"
+                  }
+                }
+              },
+              "required": [
+                "provider",
+                "path",
+                "topic_ids"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "topics",
+          "providers",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "methods": {
+        "description": "Read the score formula, reviewer identities, evidence rules and exclusions",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "methods"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "study": {
+            "type": "string"
+          },
+          "reviewers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "family": {
+                  "type": "string",
+                  "enum": [
+                    "Anthropic",
+                    "Google",
+                    "OpenAI"
+                  ]
+                },
+                "reviewer": {
+                  "type": "string"
+                },
+                "run_prefix": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "family",
+                "reviewer",
+                "run_prefix"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "score_bounds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "rounding": {
+            "type": "string"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^c([1-9]|1[0-2])$"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "weight_percent": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "question": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "title",
+                "weight_percent",
+                "question"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 12,
+            "maxItems": 12
+          },
+          "metrics": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "views": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "aggregation": {
+            "type": "string"
+          },
+          "self_preference": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "claim_sampling": {
+            "type": "object"
+          },
+          "caveats": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "study",
+          "reviewers",
+          "score_bounds",
+          "rounding",
+          "categories",
+          "metrics",
+          "views",
+          "aggregation",
+          "self_preference",
+          "claim_sampling",
+          "caveats",
+          "evidence",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "ranking": {
+        "description": "Get exact scores, order, sensitivity and reviewer gaps within a single panel",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "ranking"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "panel": {
+            "type": "string",
+            "enum": [
+              "shared-5",
+              "matched-15"
+            ]
+          },
+          "topic_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(0[2-9]|1[0-6])$"
+            }
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "Anthropic",
+                "Google",
+                "OpenAI"
+              ]
+            }
+          },
+          "primary": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderScore"
+            }
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "properties": {
+                  "order": {
+                    "type": "array",
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "Anthropic",
+                          "Google",
+                          "OpenAI"
+                        ]
+                      }
+                    }
+                  },
+                  "scores": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "$ref": "#/components/schemas/Point"
+                    }
+                  },
+                  "omissions_changing_leader": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^(0[2-9]|1[0-6])$"
+                    }
+                  }
+                },
+                "required": [
+                  "order",
+                  "scores",
+                  "omissions_changing_leader"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "condition_switches": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(0[2-9]|1[0-6])$"
+            }
+          },
+          "primary_leave_one_out": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "Anthropic",
+                    "Google",
+                    "OpenAI"
+                  ]
+                }
+              }
+            }
+          },
+          "evaluator_by_author": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/Point"
+                }
+              }
+            }
+          },
+          "grade_changes": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "additionalProperties": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "method_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topic_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "panel",
+          "topic_ids",
+          "providers",
+          "primary",
+          "scores",
+          "condition_switches",
+          "primary_leave_one_out",
+          "evaluator_by_author",
+          "grade_changes",
+          "method_path",
+          "topic_path"
+        ],
+        "additionalProperties": false
+      },
+      "provider": {
+        "description": "Read strengths, caveats, author coverage and scores for one provider family",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "provider"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "scope": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "panels": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "topic_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(0[2-9]|1[0-6])$"
+                  }
+                },
+                "summary": {
+                  "$ref": "#/components/schemas/ProviderScore"
+                },
+                "primary_categories": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Category"
+                  },
+                  "minItems": 12,
+                  "maxItems": 12
+                },
+                "primary_citation_counts": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "integer",
+                      "minimum": 0
+                    }
+                  }
+                },
+                "self_preference": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                },
+                "ranking_path": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                }
+              },
+              "required": [
+                "topic_ids",
+                "summary",
+                "primary_categories",
+                "primary_citation_counts",
+                "self_preference",
+                "ranking_path"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "topic": {
+                  "type": "string",
+                  "pattern": "^(0[2-9]|1[0-6])$"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "question": {
+                  "type": "string"
+                },
+                "providers": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": [
+                      "Anthropic",
+                      "Google",
+                      "OpenAI"
+                    ]
+                  }
+                },
+                "reports": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[0-9A-F]{8}$"
+                  }
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                },
+                "primary": {
+                  "$ref": "#/components/schemas/Point"
+                },
+                "authored": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                  }
+                }
+              },
+              "required": [
+                "topic",
+                "title",
+                "question",
+                "providers",
+                "reports",
+                "path",
+                "primary",
+                "authored"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "provider",
+          "scope",
+          "interpretation",
+          "panels",
+          "topics",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "ReportLink": {
+        "type": "object",
+        "properties": {
+          "report": {
+            "type": "string",
+            "pattern": "^[0-9A-F]{8}$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "variant": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "a",
+              "b",
+              null
+            ]
+          },
+          "primary": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          }
+        },
+        "required": [
+          "report",
+          "provider",
+          "variant",
+          "primary",
+          "path"
+        ],
+        "additionalProperties": false
+      },
+      "topic": {
+        "description": "Compare answers to one research question and obtain the report paths",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "topic"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "question": {
+            "type": "string"
+          },
+          "interpretation": {
+            "type": "string"
+          },
+          "orders": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "enum": [
+                    "Anthropic",
+                    "Google",
+                    "OpenAI"
+                  ]
+                }
+              }
+            }
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "type": "string",
+                  "enum": [
+                    "Anthropic",
+                    "Google",
+                    "OpenAI"
+                  ]
+                },
+                "profile": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                },
+                "scores": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "$ref": "#/components/schemas/Point"
+                  }
+                },
+                "scientific_reliability": {
+                  "$ref": "#/components/schemas/Point"
+                },
+                "primary_categories": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Category"
+                  },
+                  "minItems": 12,
+                  "maxItems": 12
+                },
+                "reports": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ReportLink"
+                  }
+                }
+              },
+              "required": [
+                "provider",
+                "profile",
+                "scores",
+                "scientific_reliability",
+                "primary_categories",
+                "reports"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "catalog_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "topic",
+          "title",
+          "question",
+          "interpretation",
+          "orders",
+          "providers",
+          "catalog_path",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "report": {
+        "description": "Get an authored report's scores and its six assessment paths",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "report"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "topic_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "report": {
+            "type": "string",
+            "pattern": "^[0-9A-F]{8}$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "variant": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "enum": [
+              "a",
+              "b",
+              null
+            ]
+          },
+          "interpretation": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "review_path": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                }
+              },
+              "required": [
+                "text",
+                "review_path"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "scores": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/Point"
+            }
+          },
+          "scientific_reliability": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "primary_categories": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Category"
+            },
+            "minItems": 12,
+            "maxItems": 12
+          },
+          "reviews": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AssessmentLink"
+            },
+            "minItems": 6,
+            "maxItems": 6
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "topic",
+          "topic_path",
+          "report",
+          "provider",
+          "variant",
+          "interpretation",
+          "scores",
+          "scientific_reliability",
+          "primary_categories",
+          "reviews",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "review": {
+        "description": "Read one assessment's 12 justifications, limitations, checks and verdicts",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "review"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "report": {
+            "type": "string",
+            "pattern": "^[0-9A-F]{8}$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "run": {
+            "type": "string",
+            "pattern": "^[OGH][0-9]{2}$"
+          },
+          "evaluator": {
+            "type": "string"
+          },
+          "evaluator_family": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "same_family": {
+            "type": "boolean"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "individual",
+              "comparative"
+            ]
+          },
+          "report_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "overall": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "reliability": {
+            "$ref": "#/components/schemas/Point"
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CategoryGrade"
+            },
+            "minItems": 12,
+            "maxItems": 12
+          },
+          "review": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "coverage": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "limits": {
+            "type": "object"
+          },
+          "counts": {
+            "type": "object",
+            "properties": {
+              "required": {
+                "$ref": "#/components/schemas/SampleCounts"
+              },
+              "extra": {
+                "$ref": "#/components/schemas/SampleCounts"
+              }
+            },
+            "required": [
+              "required",
+              "extra"
+            ],
+            "additionalProperties": false
+          },
+          "claims": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ClaimLink"
+            }
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "topic",
+          "report",
+          "provider",
+          "run",
+          "evaluator",
+          "evaluator_family",
+          "same_family",
+          "condition",
+          "report_path",
+          "overall",
+          "reliability",
+          "categories",
+          "review",
+          "coverage",
+          "limits",
+          "counts",
+          "claims",
+          "viewer"
+        ],
+        "additionalProperties": false
+      },
+      "claim": {
+        "description": "Inspect one check, its excerpts, sources, access, verdict and linked judgments",
+        "type": "object",
+        "properties": {
+          "schema_version": {
+            "const": "1.0.0"
+          },
+          "study_id": {
+            "const": "studyharness-2026-12-31"
+          },
+          "kind": {
+            "const": "claim"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "topic": {
+            "type": "string",
+            "pattern": "^(0[2-9]|1[0-6])$"
+          },
+          "report": {
+            "type": "string",
+            "pattern": "^[0-9A-F]{8}$"
+          },
+          "provider": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "run": {
+            "type": "string",
+            "pattern": "^[OGH][0-9]{2}$"
+          },
+          "evaluator": {
+            "type": "string"
+          },
+          "evaluator_family": {
+            "type": "string",
+            "enum": [
+              "Anthropic",
+              "Google",
+              "OpenAI"
+            ]
+          },
+          "same_family": {
+            "type": "boolean"
+          },
+          "condition": {
+            "type": "string",
+            "enum": [
+              "individual",
+              "comparative"
+            ]
+          },
+          "claim": {
+            "type": "string",
+            "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+          },
+          "proposition_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{12}$"
+          },
+          "evidence": {
+            "$ref": "#/components/schemas/Evidence"
+          },
+          "source_urls": {
+            "type": "array",
+            "items": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^https://"
+            }
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "pattern": "^[0-9A-Za-z][0-9A-Za-z.-]*$"
+                },
+                "group": {
+                  "type": "string",
+                  "enum": [
+                    "required",
+                    "extra"
+                  ]
+                },
+                "slot": {
+                  "type": "string",
+                  "enum": [
+                    "central",
+                    "quantitative",
+                    "practical",
+                    "strong",
+                    "independent",
+                    "extra"
+                  ]
+                },
+                "proposition_id": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{12}$"
+                },
+                "verdict": {
+                  "type": "string",
+                  "enum": [
+                    "Fully supported",
+                    "Mostly supported",
+                    "Partially supported",
+                    "Unsupported",
+                    "Contradicted",
+                    "Fabricated or materially misrepresented",
+                    "Unable to verify"
+                  ]
+                },
+                "path": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+                },
+                "report": {
+                  "type": "string",
+                  "pattern": "^[0-9A-F]{8}$"
+                },
+                "run": {
+                  "type": "string",
+                  "pattern": "^[OGH][0-9]{2}$"
+                },
+                "condition": {
+                  "type": "string",
+                  "enum": [
+                    "individual",
+                    "comparative"
+                  ]
+                }
+              },
+              "required": [
+                "claim",
+                "group",
+                "slot",
+                "proposition_id",
+                "verdict",
+                "path",
+                "report",
+                "run",
+                "condition"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "review_path": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_./-]+[.]json$"
+          },
+          "viewer": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schema_version",
+          "study_id",
+          "kind",
+          "path",
+          "topic",
+          "report",
+          "provider",
+          "run",
+          "evaluator",
+          "evaluator_family",
+          "same_family",
+          "condition",
+          "claim",
+          "proposition_id",
+          "evidence",
+          "source_urls",
+          "related",
+          "review_path",
+          "viewer"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

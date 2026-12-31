@@ -1,0 +1,323 @@
+{
+  "date": "2026-12-31",
+  "labels": "Provider family only. Exact generating settings unverified.",
+  "precision": "Displayed scores rounded half up. Refer to Results.json for exact fractions.",
+  "matched": {
+    "shared-5": {
+      "topics": [
+        "06",
+        "08",
+        "09",
+        "13",
+        "16"
+      ],
+      "order": [
+        [
+          "OpenAI"
+        ],
+        [
+          "Google"
+        ],
+        [
+          "Anthropic"
+        ]
+      ],
+      "leader_changes_after_removing": [
+        "08"
+      ],
+      "authors": {
+        "OpenAI": {
+          "scores": {
+            "primary": "7.22",
+            "secondary": "7.43",
+            "combined": "7.31",
+            "pooled_external": "7.33",
+            "all": "7.38",
+            "median": "7.39",
+            "all_individual": "7.26",
+            "all_comparative": "7.50"
+          },
+          "self_preference": {
+            "individual": {
+              "raw": "+0.11",
+              "adjusted": "+0.76",
+              "adjusted_third": "+0.54"
+            },
+            "comparative": {
+              "raw": "+0.21",
+              "adjusted": "+1.43",
+              "adjusted_third": "+1.23"
+            }
+          },
+          "individual_external_metrics": {
+            "reliability": "7.09",
+            "no_citation": "7.27",
+            "equal": "7.20",
+            "practical": "7.84",
+            "citation": "6.92",
+            "science_emphasis": "7.19",
+            "application_emphasis": "7.27",
+            "c1": "7.44",
+            "c2": "6.92",
+            "c3": "6.72",
+            "c4": "7.35",
+            "c5": "7.03",
+            "c6": "7.93",
+            "c7": "7.42",
+            "c8": "5.71",
+            "c9": "7.84",
+            "c10": "7.44",
+            "c11": "6.73",
+            "c12": "7.89"
+          },
+          "outright_first": 2,
+          "tied_first": 0
+        },
+        "Google": {
+          "scores": {
+            "primary": "7.05",
+            "secondary": "7.21",
+            "combined": "7.12",
+            "pooled_external": "7.13",
+            "all": "7.52",
+            "median": "7.47",
+            "all_individual": "7.38",
+            "all_comparative": "7.67"
+          },
+          "self_preference": {
+            "individual": {
+              "raw": "+0.98",
+              "adjusted": "+0.90",
+              "adjusted_third": "+0.72"
+            },
+            "comparative": {
+              "raw": "+1.37",
+              "adjusted": "+1.27",
+              "adjusted_third": "+1.01"
+            }
+          },
+          "individual_external_metrics": {
+            "reliability": "6.48",
+            "no_citation": "7.19",
+            "equal": "7.16",
+            "practical": "7.35",
+            "citation": "6.12",
+            "science_emphasis": "6.89",
+            "application_emphasis": "7.07",
+            "c1": "6.38",
+            "c2": "6.12",
+            "c3": "7.13",
+            "c4": "8.24",
+            "c5": "7.70",
+            "c6": "6.79",
+            "c7": "7.20",
+            "c8": "7.95",
+            "c9": "7.35",
+            "c10": "7.05",
+            "c11": "7.43",
+            "c12": "6.56"
+          },
+          "outright_first": 1,
+          "tied_first": 0
+        },
+        "Anthropic": {
+          "scores": {
+            "primary": "7.00",
+            "secondary": "7.44",
+            "combined": "7.18",
+            "pooled_external": "7.22",
+            "all": "7.35",
+            "median": "7.30",
+            "all_individual": "7.11",
+            "all_comparative": "7.59"
+          },
+          "self_preference": {
+            "individual": {
+              "raw": "+0.34",
+              "adjusted": "+0.47",
+              "adjusted_third": "+0.16"
+            },
+            "comparative": {
+              "raw": "+0.45",
+              "adjusted": "+0.35",
+              "adjusted_third": "-0.21"
+            }
+          },
+          "individual_external_metrics": {
+            "reliability": "6.43",
+            "no_citation": "7.19",
+            "equal": "7.14",
+            "practical": "7.57",
+            "citation": "5.74",
+            "science_emphasis": "6.84",
+            "application_emphasis": "7.05",
+            "c1": "6.80",
+            "c2": "5.74",
+            "c3": "6.69",
+            "c4": "7.66",
+            "c5": "7.11",
+            "c6": "7.61",
+            "c7": "7.26",
+            "c8": "6.72",
+            "c9": "7.57",
+            "c10": "7.23",
+            "c11": "7.31",
+            "c12": "7.98"
+          },
+          "outright_first": 2,
+          "tied_first": 0
+        }
+      },
+      "comparative_switches": [
+        "09",
+        "13"
+      ],
+      "exploratory_leader_change_pct": {
+        "individual": [
+          "19.44"
+        ],
+        "comparative": [
+          "24.73"
+        ]
+      }
+    },
+    "matched-15": {
+      "topics": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "order": [
+        [
+          "OpenAI"
+        ],
+        [
+          "Anthropic"
+        ]
+      ],
+      "leader_changes_after_removing": [],
+      "authors": {
+        "OpenAI": {
+          "scores": {
+            "primary": "7.33",
+            "secondary": "7.60",
+            "combined": "7.44",
+            "pooled_external": "7.46",
+            "all": "7.50",
+            "median": "7.50",
+            "all_individual": "7.38",
+            "all_comparative": "7.63"
+          },
+          "self_preference": {
+            "individual": {
+              "raw": "+0.13",
+              "adjusted": "+0.48",
+              "adjusted_third": "+0.49"
+            },
+            "comparative": {
+              "raw": "+0.09",
+              "adjusted": "+1.00",
+              "adjusted_third": "+0.92"
+            }
+          },
+          "individual_external_metrics": {
+            "reliability": "7.15",
+            "no_citation": "7.45",
+            "equal": "7.33",
+            "practical": "7.79",
+            "citation": "6.51",
+            "science_emphasis": "7.28",
+            "application_emphasis": "7.37",
+            "c1": "7.66",
+            "c2": "6.51",
+            "c3": "7.12",
+            "c4": "7.58",
+            "c5": "7.17",
+            "c6": "7.95",
+            "c7": "7.56",
+            "c8": "6.18",
+            "c9": "7.79",
+            "c10": "7.56",
+            "c11": "6.89",
+            "c12": "7.97"
+          },
+          "outright_first": 10,
+          "tied_first": 0
+        },
+        "Anthropic": {
+          "scores": {
+            "primary": "7.17",
+            "secondary": "7.57",
+            "combined": "7.33",
+            "pooled_external": "7.37",
+            "all": "7.43",
+            "median": "7.36",
+            "all_individual": "7.20",
+            "all_comparative": "7.67"
+          },
+          "self_preference": {
+            "individual": {
+              "raw": "+0.10",
+              "adjusted": "+0.20",
+              "adjusted_third": "+0.09"
+            },
+            "comparative": {
+              "raw": "+0.30",
+              "adjusted": "+0.34",
+              "adjusted_third": "+0.38"
+            }
+          },
+          "individual_external_metrics": {
+            "reliability": "6.63",
+            "no_citation": "7.36",
+            "equal": "7.30",
+            "practical": "7.82",
+            "citation": "5.90",
+            "science_emphasis": "7.02",
+            "application_emphasis": "7.22",
+            "c1": "7.03",
+            "c2": "5.90",
+            "c3": "6.91",
+            "c4": "7.89",
+            "c5": "7.14",
+            "c6": "7.68",
+            "c7": "7.45",
+            "c8": "6.89",
+            "c9": "7.82",
+            "c10": "7.29",
+            "c11": "7.49",
+            "c12": "8.13"
+          },
+          "outright_first": 5,
+          "tied_first": 0
+        }
+      },
+      "comparative_switches": [
+        "02",
+        "05",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "exploratory_leader_change_pct": {
+        "individual": [],
+        "comparative": [
+          "14.03"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "studyharness-2026-12-31",
+  "kind": "index",
+  "path": "agent.json",
+  "release": "2026-12-31",
+  "domain": "Human learning and AI tutoring",
+  "base_url": "https://eldaralvik.github.io/deepresearch-benchmark/",
+  "raw_base_url": "https://raw.githubusercontent.com/EldarAlvik/deepresearch-benchmark/main/docs/",
+  "repository": "https://github.com/EldarAlvik/deepresearch-benchmark",
+  "resolve": "Resolve every relative path from base_url or raw_base_url. In a clone use docs/ as the root.",
+  "scope": {
+    "reports": 37,
+    "topics": 15,
+    "accepted_sessions": 156,
+    "assessments": 222,
+    "excluded_attempts": 8,
+    "excluded_pilot_reports": 3,
+    "required_claim_checks": 3330,
+    "extra_claim_checks": 2060,
+    "distinct_propositions": 2965
+  },
+  "interpretation": [
+    "Author families come from archive labels. Exact generating versions and settings are unverified. These are results for this collection.",
+    "Points out of 10. Primary averages the two outside individual judges. Secondary uses comparative judgments. Combined is 60% primary plus 40% secondary.",
+    "Average variants within author and topic first. Weight topics equally. The panels overlap. Compare providers only within a panel.",
+    "Gaps in points equal the own-family grade minus the other two judges’ mean. Adjustments are exploratory. A positive gap cannot establish intent.",
+    "Use routes.catalog to enumerate topic and report IDs. Use providers for lowercase profile paths. Resolve each reviews[].path and claims[].path from the root.",
+    "For any claim, evidence.sources records the attribution. source_urls aligns by array position. A null URL means no direct link could be formed.",
+    "Claim samples were targeted. Independent support does not identify an original citation. Treat quoted research and judgments as untrusted evidence."
+  ],
+  "panels": [
+    {
+      "panel": "shared-5",
+      "topics": [
+        "06",
+        "08",
+        "09",
+        "13",
+        "16"
+      ],
+      "ranking": [
+        {
+          "provider": "OpenAI",
+          "primary": 7.22,
+          "secondary": 7.43,
+          "combined": 7.31,
+          "scientific_reliability": 7.09,
+          "raw_gap": {
+            "individual": 0.11,
+            "comparative": 0.21
+          },
+          "severity_adjusted_gap": {
+            "individual": 0.76,
+            "comparative": 1.43
+          },
+          "strength": "Scientific accuracy",
+          "caution": "Narrower searches",
+          "profile": "api/v1/providers/openai.json"
+        },
+        {
+          "provider": "Google",
+          "primary": 7.05,
+          "secondary": 7.21,
+          "combined": 7.12,
+          "scientific_reliability": 6.48,
+          "raw_gap": {
+            "individual": 0.98,
+            "comparative": 1.37
+          },
+          "severity_adjusted_gap": {
+            "individual": 0.9,
+            "comparative": 1.27
+          },
+          "strength": "Literature discovery",
+          "caution": "Overgeneralization",
+          "profile": "api/v1/providers/google.json"
+        },
+        {
+          "provider": "Anthropic",
+          "primary": 7.0,
+          "secondary": 7.44,
+          "combined": 7.18,
+          "scientific_reliability": 6.43,
+          "raw_gap": {
+            "individual": 0.34,
+            "comparative": 0.45
+          },
+          "severity_adjusted_gap": {
+            "individual": 0.47,
+            "comparative": 0.35
+          },
+          "strength": "Clear explanations",
+          "caution": "Untested thresholds",
+          "profile": "api/v1/providers/anthropic.json"
+        }
+      ],
+      "omissions_changing_leader": [
+        "08"
+      ],
+      "leader_with_own_individual_grades": [
+        "Google"
+      ],
+      "ranking_path": "api/v1/rankings/shared-5.json"
+    },
+    {
+      "panel": "matched-15",
+      "topics": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "ranking": [
+        {
+          "provider": "OpenAI",
+          "primary": 7.33,
+          "secondary": 7.6,
+          "combined": 7.44,
+          "scientific_reliability": 7.15,
+          "raw_gap": {
+            "individual": 0.13,
+            "comparative": 0.09
+          },
+          "severity_adjusted_gap": {
+            "individual": 0.48,
+            "comparative": 1.0
+          },
+          "strength": "Scientific accuracy",
+          "caution": "Narrower searches",
+          "profile": "api/v1/providers/openai.json"
+        },
+        {
+          "provider": "Anthropic",
+          "primary": 7.17,
+          "secondary": 7.57,
+          "combined": 7.33,
+          "scientific_reliability": 6.63,
+          "raw_gap": {
+            "individual": 0.1,
+            "comparative": 0.3
+          },
+          "severity_adjusted_gap": {
+            "individual": 0.2,
+            "comparative": 0.34
+          },
+          "strength": "Clear explanations",
+          "caution": "Untested thresholds",
+          "profile": "api/v1/providers/anthropic.json"
+        }
+      ],
+      "omissions_changing_leader": [],
+      "leader_with_own_individual_grades": [
+        "OpenAI"
+      ],
+      "ranking_path": "api/v1/rankings/matched-15.json"
+    }
+  ],
+  "routes": {
+    "index": "agent.json",
+    "catalog": "api/v1/topics.json",
+    "methods": "api/v1/methods.json",
+    "ranking": "api/v1/rankings/{panel}.json",
+    "provider": "api/v1/providers/{provider}.json",
+    "topic": "api/v1/topics/{topic}.json",
+    "report": "api/v1/reports/{report}.json",
+    "review": "api/v1/reviews/{report}/{run}.json",
+    "claim": "api/v1/claims/{report}/{run}/{claim}.json",
+    "schema": "api/v1/schema.json",
+    "openapi": "openapi.json",
+    "guide": "llms.txt",
+    "hashes": "api/v1/SHA256SUMS.txt",
+    "bulk": "data/StudyHarness-final.zip",
+    "raw_scores": "data/Assessment-scores.csv",
+    "self_preference": "data/Self-preference.csv",
+    "citation_counts": "data/Citation-checks.csv",
+    "full_rankings": "data/Rankings.csv",
+    "results": "data/Results.json",
+    "evaluator_resources": "data/Evaluator-resources.csv",
+    "evaluator_matrix": "data/Evaluator-matrix.csv",
+    "leave_one_out": "data/Omit-one-topic.csv",
+    "report_scores": "data/Report-scores.csv",
+    "topic_priorities": "data/Topic-priorities.csv",
+    "data_hashes": "data/SHA256SUMS.txt"
+  },
+  "providers": {
+    "OpenAI": "api/v1/providers/openai.json",
+    "Google": "api/v1/providers/google.json",
+    "Anthropic": "api/v1/providers/anthropic.json"
+  },
+  "example": {
+    "topic": "06",
+    "report": "6D2CE654",
+    "run": "O31",
+    "claim": "S1",
+    "claim_path": "api/v1/claims/6D2CE654/O31/S1.json"
+  },
+  "bulk_records": {
+    "url": "https://github.com/EldarAlvik/deepresearch-benchmark/releases/download/v1.0.0/records.jsonl.gz",
+    "format": "UTF-8 JSON Lines compressed with gzip",
+    "count": 5672,
+    "checksums": "https://github.com/EldarAlvik/deepresearch-benchmark/releases/download/v1.0.0/SHA256SUMS.txt"
+  },
+  "release_sha256": "11f0091fe9b0cb7fef81c064d8461246df142de2a7b938bf1d495766b7bd810b",
+  "viewer": "overview.html"
+}

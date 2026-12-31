@@ -1,0 +1,1441 @@
+panel,n_topics,metric,view,provider,rank,score,score_num,score_den,untied_topic_wins,shared_topic_wins,original_order,same_leader_without_one_topic,omissions_changing_leader
+pair-Anthropic-Google,5,overall,primary,Anthropic,2,7.00,70017,10000,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,overall,primary,Google,1,7.05,70543,10000,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,overall,secondary,Anthropic,1,7.44,74381,10000,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,secondary,Google,2,7.21,9013,1250,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,combined,Anthropic,1,7.18,358813,50000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,combined,Google,2,7.12,355837,50000,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,pooled_external,Anthropic,1,7.22,72199,10000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,pooled_external,Google,2,7.13,142647,20000,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,overall,all,Anthropic,2,7.35,73511,10000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,all,Google,1,7.52,1881,250,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,median,Anthropic,2,7.30,72953,10000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,median,Google,1,7.47,74683,10000,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,all_individual,Anthropic,2,7.11,35569,5000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,all_individual,Google,1,7.38,18451,2500,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,all_comparative,Anthropic,2,7.59,18971,2500,2,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,overall,all_comparative,Google,1,7.67,19169,2500,3,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,reliability,primary,Anthropic,2,6.43,1607,250,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,reliability,primary,Google,1,6.48,6483,1000,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,reliability,secondary,Anthropic,1,6.87,27481,4000,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,secondary,Google,2,6.54,6541,1000,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,combined,Anthropic,1,6.60,66049,10000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,combined,Google,2,6.51,32531,5000,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,pooled_external,Anthropic,1,6.65,53193,8000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,pooled_external,Google,2,6.51,814,125,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,reliability,all,Anthropic,2,6.85,82249,12000,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,reliability,all,Google,1,6.94,27743,4000,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,reliability,median,Anthropic,2,6.80,1359,200,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,reliability,median,Google,1,6.96,3479,500,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,reliability,all_individual,Anthropic,2,6.63,13253,2000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,reliability,all_individual,Google,1,6.84,8203,1200,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,reliability,all_comparative,Anthropic,1,7.08,4249,600,3,0,Anthropic > Google,4,16
+pair-Anthropic-Google,5,reliability,all_comparative,Google,2,7.04,21107,3000,2,0,Anthropic > Google,4,16
+pair-Anthropic-Google,5,no_citation,primary,Anthropic,2,7.19,12511,1740,3,0,Google > Anthropic,3,06 08
+pair-Anthropic-Google,5,no_citation,primary,Google,1,7.19,62587,8700,2,0,Google > Anthropic,3,06 08
+pair-Anthropic-Google,5,no_citation,secondary,Anthropic,1,7.61,22081,2900,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,secondary,Google,2,7.38,32113,4350,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,combined,Anthropic,1,7.36,106717,14500,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,combined,Google,2,7.27,316213,43500,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,pooled_external,Anthropic,1,7.40,64399,8700,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,pooled_external,Google,2,7.29,42271,5800,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,no_citation,all,Anthropic,2,7.51,195989,26100,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,all,Google,1,7.69,50177,6525,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,median,Anthropic,2,7.50,16303,2175,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,median,Google,1,7.59,65999,8700,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,all_individual,Anthropic,2,7.28,47471,6525,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,all_individual,Google,1,7.52,49087,6525,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,all_comparative,Anthropic,2,7.74,101047,13050,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,no_citation,all_comparative,Google,1,7.86,17089,2175,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,primary,Anthropic,2,7.14,357,50,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,equal,primary,Google,1,7.16,859,120,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,equal,secondary,Anthropic,1,7.57,3029,400,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,secondary,Google,2,7.35,8821,1200,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,combined,Anthropic,1,7.31,7313,1000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,combined,Google,2,7.24,10853,1500,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,pooled_external,Anthropic,1,7.36,1177,160,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,pooled_external,Google,2,7.25,17411,2400,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,equal,all,Anthropic,2,7.45,3353,450,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,all,Google,1,7.64,2291,300,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,median,Anthropic,2,7.40,2219,300,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,median,Google,1,7.50,1801,240,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,all_individual,Anthropic,2,7.21,6487,900,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,all_individual,Google,1,7.48,6733,900,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,all_comparative,Anthropic,2,7.69,277,36,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,equal,all_comparative,Google,1,7.79,7013,900,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,practical,primary,Anthropic,1,7.57,757,100,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,primary,Google,2,7.35,147,20,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,secondary,Anthropic,1,7.89,789,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,secondary,Google,2,7.48,187,25,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,combined,Anthropic,1,7.70,3849,500,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,combined,Google,2,7.40,3701,500,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,pooled_external,Anthropic,1,7.73,773,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,pooled_external,Google,2,7.42,1483,200,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,all,Anthropic,2,7.84,2353,300,1,0,Google > Anthropic,3,09 16
+pair-Anthropic-Google,5,practical,all,Google,1,7.86,393,50,4,0,Google > Anthropic,3,09 16
+pair-Anthropic-Google,5,practical,median,Anthropic,1,7.84,196,25,3,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,median,Google,2,7.72,193,25,1,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,practical,all_individual,Anthropic,2,7.60,38,5,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,practical,all_individual,Google,1,7.71,1157,150,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,practical,all_comparative,Anthropic,1,8.09,1213,150,3,0,Anthropic > Google,4,13
+pair-Anthropic-Google,5,practical,all_comparative,Google,2,8.01,1201,150,2,0,Anthropic > Google,4,13
+pair-Anthropic-Google,5,citation,primary,Anthropic,2,5.74,287,50,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,citation,primary,Google,1,6.12,153,25,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,citation,secondary,Anthropic,1,6.26,313,50,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,citation,secondary,Google,2,6.06,303,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,citation,combined,Anthropic,2,5.95,1487,250,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,combined,Google,1,6.10,762,125,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,pooled_external,Anthropic,2,6.00,6,1,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,pooled_external,Google,1,6.09,609,100,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,all,Anthropic,2,6.29,472,75,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,all,Google,1,6.41,481,75,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,median,Anthropic,2,6.25,25,4,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,median,Google,1,6.49,649,100,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,citation,all_individual,Anthropic,2,6.03,181,30,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,citation,all_individual,Google,1,6.43,482,75,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,citation,all_comparative,Anthropic,1,6.55,983,150,3,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,citation,all_comparative,Google,2,6.40,32,5,2,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,primary,Anthropic,2,6.84,95729,14000,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,science_emphasis,primary,Google,1,6.89,3859,560,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,science_emphasis,secondary,Anthropic,1,7.28,50931,7000,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,secondary,Google,2,7.02,24567,3500,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,combined,Anthropic,1,7.01,490911,70000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,combined,Google,2,6.94,69423,10000,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,pooled_external,Anthropic,1,7.06,197591,28000,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,pooled_external,Google,2,6.96,194743,28000,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,science_emphasis,all,Anthropic,2,7.21,151391,21000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,all,Google,1,7.36,102983,14000,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,median,Anthropic,2,7.15,100041,14000,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,median,Google,1,7.33,51291,7000,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,all_individual,Anthropic,2,6.97,24411,3500,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,all_individual,Google,1,7.22,151721,21000,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,science_emphasis,all_comparative,Anthropic,2,7.44,39079,5250,2,0,Google > Anthropic,3,08 09
+pair-Anthropic-Google,5,science_emphasis,all_comparative,Google,1,7.49,39307,5250,3,0,Google > Anthropic,3,08 09
+pair-Anthropic-Google,5,application_emphasis,primary,Anthropic,2,7.05,39827,5650,4,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,application_emphasis,primary,Google,1,7.07,39959,5650,1,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,application_emphasis,secondary,Anthropic,1,7.48,21137,2825,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,secondary,Google,2,7.24,20442,2825,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,combined,Anthropic,1,7.22,204029,28250,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,combined,Google,2,7.14,40329,5650,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,pooled_external,Anthropic,1,7.27,82101,11300,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,pooled_external,Google,2,7.15,80843,11300,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,application_emphasis,all,Anthropic,2,7.40,5015,678,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,all,Google,1,7.55,8537,1130,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,median,Anthropic,2,7.36,20782,2825,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,median,Google,1,7.50,84701,11300,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,all_individual,Anthropic,2,7.16,40427,5650,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,all_individual,Google,1,7.41,125549,16950,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,all_comparative,Anthropic,2,7.64,129469,16950,2,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,application_emphasis,all_comparative,Google,1,7.70,130561,16950,3,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c1,primary,Anthropic,1,6.80,34,5,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,primary,Google,2,6.38,319,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,secondary,Anthropic,1,7.19,719,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,secondary,Google,2,6.28,157,25,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,combined,Anthropic,1,6.96,1739,250,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,combined,Google,2,6.34,317,50,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,pooled_external,Anthropic,1,7.00,1399,200,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,pooled_external,Google,2,6.33,633,100,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all,Anthropic,1,7.22,433,60,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all,Google,2,6.87,687,100,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,median,Anthropic,1,7.29,729,100,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,median,Google,2,6.86,343,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all_individual,Anthropic,1,7.01,526,75,3,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all_individual,Google,2,6.79,1019,150,2,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all_comparative,Anthropic,1,7.42,371,50,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c1,all_comparative,Google,2,6.95,521,75,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c2,primary,Anthropic,2,5.74,287,50,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c2,primary,Google,1,6.12,153,25,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c2,secondary,Anthropic,1,6.26,313,50,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c2,secondary,Google,2,6.06,303,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c2,combined,Anthropic,2,5.95,1487,250,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,combined,Google,1,6.10,762,125,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,pooled_external,Anthropic,2,6.00,6,1,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,pooled_external,Google,1,6.09,609,100,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,all,Anthropic,2,6.29,472,75,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,all,Google,1,6.41,481,75,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,median,Anthropic,2,6.25,25,4,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,median,Google,1,6.49,649,100,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c2,all_individual,Anthropic,2,6.03,181,30,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c2,all_individual,Google,1,6.43,482,75,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c2,all_comparative,Anthropic,1,6.55,983,150,3,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c2,all_comparative,Google,2,6.40,32,5,2,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c3,primary,Anthropic,2,6.69,669,100,0,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,primary,Google,1,7.13,713,100,4,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,secondary,Anthropic,2,7.12,178,25,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,secondary,Google,1,7.61,761,100,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,combined,Anthropic,2,6.86,3431,500,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,combined,Google,1,7.32,3661,500,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,pooled_external,Anthropic,2,6.91,1381,200,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,pooled_external,Google,1,7.37,737,100,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all,Anthropic,2,6.97,209,30,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all,Google,1,7.73,1159,150,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,median,Anthropic,2,6.89,689,100,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,median,Google,1,7.64,191,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all_individual,Anthropic,2,6.74,337,50,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all_individual,Google,1,7.44,186,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all_comparative,Anthropic,2,7.19,1079,150,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c3,all_comparative,Google,1,8.01,601,75,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,primary,Anthropic,2,7.66,383,50,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,primary,Google,1,8.24,206,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,secondary,Anthropic,2,8.13,813,100,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,secondary,Google,1,8.61,861,100,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,combined,Anthropic,2,7.85,981,125,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,combined,Google,1,8.39,2097,250,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,pooled_external,Anthropic,2,7.90,1579,200,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,pooled_external,Google,1,8.43,337,40,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all,Anthropic,2,8.02,2407,300,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all,Google,1,8.60,2579,300,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,median,Anthropic,2,8.05,161,20,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,median,Google,1,8.56,214,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all_individual,Anthropic,2,7.81,1171,150,0,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all_individual,Google,1,8.37,251,30,4,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all_comparative,Anthropic,2,8.24,206,25,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c4,all_comparative,Google,1,8.83,662,75,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,primary,Anthropic,2,7.11,711,100,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,primary,Google,1,7.70,77,10,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,secondary,Anthropic,2,7.62,381,50,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,secondary,Google,1,7.90,79,10,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,combined,Anthropic,2,7.31,3657,500,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,combined,Google,1,7.78,389,50,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,pooled_external,Anthropic,2,7.37,1473,200,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,pooled_external,Google,1,7.80,39,5,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all,Anthropic,2,7.44,2233,300,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all,Google,1,8.09,1213,150,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,median,Anthropic,2,7.47,747,100,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,median,Google,1,8.08,202,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all_individual,Anthropic,2,7.21,1081,150,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all_individual,Google,1,7.89,592,75,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all_comparative,Anthropic,2,7.68,192,25,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c5,all_comparative,Google,1,8.28,207,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c6,primary,Anthropic,1,7.61,761,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,primary,Google,2,6.79,679,100,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,secondary,Anthropic,1,7.97,797,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,secondary,Google,2,6.69,669,100,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,combined,Anthropic,1,7.75,3877,500,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,combined,Google,2,6.75,27,4,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,pooled_external,Anthropic,1,7.79,779,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,pooled_external,Google,2,6.74,337,50,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all,Anthropic,1,7.92,198,25,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all,Google,2,7.30,2191,300,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,median,Anthropic,1,8.03,803,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,median,Google,2,7.20,36,5,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all_individual,Anthropic,1,7.70,77,10,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all_individual,Google,2,7.28,182,25,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all_comparative,Anthropic,1,8.14,407,50,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c6,all_comparative,Google,2,7.33,1099,150,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,primary,Anthropic,1,7.26,363,50,2,2,Anthropic > Google,3,06 13
+pair-Anthropic-Google,5,c7,primary,Google,2,7.20,36,5,1,2,Anthropic > Google,3,06 13
+pair-Anthropic-Google,5,c7,secondary,Anthropic,1,7.53,753,100,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,secondary,Google,2,7.34,367,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,combined,Anthropic,1,7.37,921,125,3,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,combined,Google,2,7.26,907,125,2,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,pooled_external,Anthropic,1,7.40,1479,200,3,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,pooled_external,Google,2,7.27,727,100,2,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c7,all,Anthropic,2,7.49,1123,150,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,all,Google,1,7.76,2329,300,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,median,Anthropic,2,7.54,377,50,1,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,median,Google,1,7.73,773,100,3,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,all_individual,Anthropic,2,7.31,1097,150,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,all_individual,Google,1,7.63,572,75,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,all_comparative,Anthropic,2,7.66,383,50,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c7,all_comparative,Google,1,7.90,79,10,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,primary,Anthropic,2,6.72,168,25,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,primary,Google,1,7.95,159,20,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,secondary,Anthropic,2,7.58,379,50,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,secondary,Google,1,8.82,441,50,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,combined,Anthropic,2,7.06,883,125,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,combined,Google,1,8.30,4149,500,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,pooled_external,Anthropic,2,7.15,143,20,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,pooled_external,Google,1,8.39,1677,200,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all,Anthropic,2,7.10,2129,300,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all,Google,1,8.51,851,100,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,median,Anthropic,2,7.15,143,20,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,median,Google,1,8.46,423,50,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all_individual,Anthropic,2,6.64,166,25,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all_individual,Google,1,8.06,403,50,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all_comparative,Anthropic,2,7.55,1133,150,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c8,all_comparative,Google,1,8.96,224,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c9,primary,Anthropic,1,7.57,757,100,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,primary,Google,2,7.35,147,20,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,secondary,Anthropic,1,7.89,789,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,secondary,Google,2,7.48,187,25,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,combined,Anthropic,1,7.70,3849,500,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,combined,Google,2,7.40,3701,500,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,pooled_external,Anthropic,1,7.73,773,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,pooled_external,Google,2,7.42,1483,200,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,all,Anthropic,2,7.84,2353,300,1,0,Google > Anthropic,3,09 16
+pair-Anthropic-Google,5,c9,all,Google,1,7.86,393,50,4,0,Google > Anthropic,3,09 16
+pair-Anthropic-Google,5,c9,median,Anthropic,1,7.84,196,25,3,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,median,Google,2,7.72,193,25,1,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,c9,all_individual,Anthropic,2,7.60,38,5,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c9,all_individual,Google,1,7.71,1157,150,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c9,all_comparative,Anthropic,1,8.09,1213,150,3,0,Anthropic > Google,4,13
+pair-Anthropic-Google,5,c9,all_comparative,Google,2,8.01,1201,150,2,0,Anthropic > Google,4,13
+pair-Anthropic-Google,5,c10,primary,Anthropic,1,7.23,723,100,3,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,primary,Google,2,7.05,141,20,1,1,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,secondary,Anthropic,1,7.74,387,50,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,secondary,Google,2,7.38,369,50,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,combined,Anthropic,1,7.43,3717,500,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,combined,Google,2,7.18,3591,500,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,pooled_external,Anthropic,1,7.49,1497,200,4,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,pooled_external,Google,2,7.22,1443,200,1,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,all,Anthropic,2,7.64,2291,300,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c10,all,Google,1,7.71,1157,150,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c10,median,Anthropic,1,7.76,194,25,2,2,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,median,Google,2,7.69,769,100,1,2,Anthropic > Google,5,
+pair-Anthropic-Google,5,c10,all_individual,Anthropic,2,7.33,1099,150,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c10,all_individual,Google,1,7.49,562,75,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c10,all_comparative,Anthropic,1,7.95,596,75,3,0,Anthropic > Google,3,09 13
+pair-Anthropic-Google,5,c10,all_comparative,Google,2,7.93,119,15,2,0,Anthropic > Google,3,09 13
+pair-Anthropic-Google,5,c11,primary,Anthropic,2,7.31,731,100,3,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c11,primary,Google,1,7.43,743,100,2,0,Google > Anthropic,4,08
+pair-Anthropic-Google,5,c11,secondary,Anthropic,2,7.59,759,100,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,secondary,Google,1,7.75,31,4,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,combined,Anthropic,2,7.42,3711,500,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,combined,Google,1,7.56,3779,500,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,pooled_external,Anthropic,2,7.45,149,20,1,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,pooled_external,Google,1,7.59,759,100,4,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all,Anthropic,2,7.37,737,100,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all,Google,1,7.91,791,100,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,median,Anthropic,2,7.41,741,100,0,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,median,Google,1,7.80,39,5,4,1,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all_individual,Anthropic,2,7.20,36,5,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all_individual,Google,1,7.70,77,10,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all_comparative,Anthropic,2,7.54,377,50,0,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c11,all_comparative,Google,1,8.12,203,25,5,0,Google > Anthropic,5,
+pair-Anthropic-Google,5,c12,primary,Anthropic,1,7.98,399,50,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,primary,Google,2,6.56,164,25,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,secondary,Anthropic,1,8.25,33,4,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,secondary,Google,2,6.29,629,100,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,combined,Anthropic,1,8.09,1011,125,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,combined,Google,2,6.45,1613,250,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,pooled_external,Anthropic,1,8.12,1623,200,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,pooled_external,Google,2,6.43,257,40,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all,Anthropic,1,8.12,487,60,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all,Google,2,6.89,1033,150,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,median,Anthropic,1,8.11,811,100,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,median,Google,2,7.07,707,100,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all_individual,Anthropic,1,7.91,1187,150,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all_individual,Google,2,6.98,349,50,0,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all_comparative,Anthropic,1,8.32,208,25,5,0,Anthropic > Google,5,
+pair-Anthropic-Google,5,c12,all_comparative,Google,2,6.79,1019,150,0,0,Anthropic > Google,5,
+matched-15,15,overall,primary,Anthropic,2,7.17,143379,20000,5,0,OpenAI > Anthropic,15,
+matched-15,15,overall,primary,OpenAI,1,7.33,146627,20000,10,0,OpenAI > Anthropic,15,
+matched-15,15,overall,secondary,Anthropic,2,7.57,226999,30000,7,0,OpenAI > Anthropic,12,07 08 15
+matched-15,15,overall,secondary,OpenAI,1,7.60,75961,10000,8,0,OpenAI > Anthropic,12,07 08 15
+matched-15,15,overall,combined,Anthropic,2,7.33,2198407,300000,6,0,OpenAI > Anthropic,15,
+matched-15,15,overall,combined,OpenAI,1,7.44,29749,4000,9,0,OpenAI > Anthropic,15,
+matched-15,15,overall,pooled_external,Anthropic,2,7.37,176827,24000,5,0,OpenAI > Anthropic,15,
+matched-15,15,overall,pooled_external,OpenAI,1,7.46,298549,40000,10,0,OpenAI > Anthropic,15,
+matched-15,15,overall,all,Anthropic,2,7.43,669049,90000,6,0,OpenAI > Anthropic,15,
+matched-15,15,overall,all,OpenAI,1,7.50,1350041,180000,9,0,OpenAI > Anthropic,15,
+matched-15,15,overall,median,Anthropic,2,7.36,147241,20000,5,0,OpenAI > Anthropic,15,
+matched-15,15,overall,median,OpenAI,1,7.50,75043,10000,10,0,OpenAI > Anthropic,15,
+matched-15,15,overall,all_individual,Anthropic,2,7.20,324097,45000,5,0,OpenAI > Anthropic,15,
+matched-15,15,overall,all_individual,OpenAI,1,7.38,165947,22500,10,0,OpenAI > Anthropic,15,
+matched-15,15,overall,all_comparative,Anthropic,1,7.67,4791,625,8,0,Anthropic > OpenAI,14,16
+matched-15,15,overall,all_comparative,OpenAI,2,7.63,228751,30000,7,0,Anthropic > OpenAI,14,16
+matched-15,15,reliability,primary,Anthropic,2,6.63,79567,12000,4,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,primary,OpenAI,1,7.15,171673,24000,11,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,secondary,Anthropic,2,6.95,41677,6000,3,1,OpenAI > Anthropic,15,
+matched-15,15,reliability,secondary,OpenAI,1,7.44,22331,3000,11,1,OpenAI > Anthropic,15,
+matched-15,15,reliability,combined,Anthropic,2,6.76,405409,60000,3,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,combined,OpenAI,1,7.27,174463,24000,12,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,pooled_external,Anthropic,2,6.79,54307,8000,3,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,pooled_external,OpenAI,1,7.30,350321,48000,12,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all,Anthropic,2,6.91,7769,1125,4,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all,OpenAI,1,7.34,528709,72000,11,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,median,Anthropic,2,6.85,164363,24000,3,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,median,OpenAI,1,7.38,88511,12000,12,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all_individual,Anthropic,2,6.71,48317,7200,4,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all_individual,OpenAI,1,7.21,14423,2000,11,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all_comparative,Anthropic,2,7.10,255631,36000,3,0,OpenAI > Anthropic,15,
+matched-15,15,reliability,all_comparative,OpenAI,1,7.47,53819,7200,12,0,OpenAI > Anthropic,15,
+matched-15,15,no_citation,primary,Anthropic,2,7.36,10671,1450,5,0,OpenAI > Anthropic,15,
+matched-15,15,no_citation,primary,OpenAI,1,7.45,389077,52200,10,0,OpenAI > Anthropic,15,
+matched-15,15,no_citation,secondary,Anthropic,1,7.77,405677,52200,9,0,Anthropic > OpenAI,14,16
+matched-15,15,no_citation,secondary,OpenAI,2,7.72,13901,1800,6,0,Anthropic > OpenAI,14,16
+matched-15,15,no_citation,combined,Anthropic,2,7.52,33859,4500,5,0,OpenAI > Anthropic,14,08
+matched-15,15,no_citation,combined,OpenAI,1,7.56,1973489,261000,10,0,OpenAI > Anthropic,14,08
+matched-15,15,no_citation,pooled_external,Anthropic,2,7.57,789833,104400,5,0,OpenAI > Anthropic,12,06 08 15
+matched-15,15,no_citation,pooled_external,OpenAI,1,7.59,396103,52200,10,0,OpenAI > Anthropic,12,06 08 15
+matched-15,15,no_citation,all,Anthropic,1,7.61,298001,39150,5,0,Anthropic > OpenAI,10,05 09 10 13 16
+matched-15,15,no_citation,all,OpenAI,2,7.61,99277,13050,10,0,Anthropic > OpenAI,10,05 09 10 13 16
+matched-15,15,no_citation,median,Anthropic,2,7.56,394559,52200,5,0,OpenAI > Anthropic,14,08
+matched-15,15,no_citation,median,OpenAI,1,7.59,39631,5220,10,0,OpenAI > Anthropic,14,08
+matched-15,15,no_citation,all_individual,Anthropic,2,7.37,10693,1450,4,0,OpenAI > Anthropic,15,
+matched-15,15,no_citation,all_individual,OpenAI,1,7.48,65063,8700,11,0,OpenAI > Anthropic,15,
+matched-15,15,no_citation,all_comparative,Anthropic,1,7.85,307291,39150,10,0,Anthropic > OpenAI,15,
+matched-15,15,no_citation,all_comparative,OpenAI,2,7.74,201919,26100,5,0,Anthropic > OpenAI,15,
+matched-15,15,equal,primary,Anthropic,2,7.30,17521,2400,8,1,OpenAI > Anthropic,13,06 08
+matched-15,15,equal,primary,OpenAI,1,7.33,17587,2400,6,1,OpenAI > Anthropic,13,06 08
+matched-15,15,equal,secondary,Anthropic,1,7.72,18523,2400,10,0,Anthropic > OpenAI,15,
+matched-15,15,equal,secondary,OpenAI,2,7.59,54641,7200,5,0,Anthropic > OpenAI,15,
+matched-15,15,equal,combined,Anthropic,1,7.47,89609,12000,7,0,Anthropic > OpenAI,13,10 16
+matched-15,15,equal,combined,OpenAI,2,7.43,53513,7200,8,0,Anthropic > OpenAI,13,10 16
+matched-15,15,equal,pooled_external,Anthropic,1,7.51,9011,1200,7,0,Anthropic > OpenAI,14,16
+matched-15,15,equal,pooled_external,OpenAI,2,7.46,53701,7200,8,0,Anthropic > OpenAI,14,16
+matched-15,15,equal,all,Anthropic,1,7.54,18107,2400,8,0,Anthropic > OpenAI,14,16
+matched-15,15,equal,all,OpenAI,2,7.51,563,75,7,0,Anthropic > OpenAI,14,16
+matched-15,15,equal,median,Anthropic,2,7.47,269,36,7,0,OpenAI > Anthropic,13,04 08
+matched-15,15,equal,median,OpenAI,1,7.50,3601,480,8,0,OpenAI > Anthropic,13,04 08
+matched-15,15,equal,all_individual,Anthropic,2,7.30,78853,10800,6,0,OpenAI > Anthropic,15,
+matched-15,15,equal,all_individual,OpenAI,1,7.38,39869,5400,9,0,OpenAI > Anthropic,15,
+matched-15,15,equal,all_comparative,Anthropic,1,7.79,8411,1080,11,0,Anthropic > OpenAI,15,
+matched-15,15,equal,all_comparative,OpenAI,2,7.63,41203,5400,4,0,Anthropic > OpenAI,15,
+matched-15,15,practical,primary,Anthropic,1,7.82,4693,600,7,1,Anthropic > OpenAI,11,03 10 13 16
+matched-15,15,practical,primary,OpenAI,2,7.79,779,100,7,1,Anthropic > OpenAI,11,03 10 13 16
+matched-15,15,practical,secondary,Anthropic,1,8.15,611,75,12,1,Anthropic > OpenAI,15,
+matched-15,15,practical,secondary,OpenAI,2,7.66,2297,300,2,1,Anthropic > OpenAI,15,
+matched-15,15,practical,combined,Anthropic,1,7.95,4771,600,11,0,Anthropic > OpenAI,15,
+matched-15,15,practical,combined,OpenAI,2,7.74,2321,300,4,0,Anthropic > OpenAI,15,
+matched-15,15,practical,pooled_external,Anthropic,1,7.98,9581,1200,11,0,Anthropic > OpenAI,15,
+matched-15,15,practical,pooled_external,OpenAI,2,7.72,2317,300,4,0,Anthropic > OpenAI,15,
+matched-15,15,practical,all,Anthropic,1,8.05,1811,225,12,0,Anthropic > OpenAI,15,
+matched-15,15,practical,all,OpenAI,2,7.76,4657,600,3,0,Anthropic > OpenAI,15,
+matched-15,15,practical,median,Anthropic,1,8.07,4843,600,12,0,Anthropic > OpenAI,15,
+matched-15,15,practical,median,OpenAI,2,7.77,233,30,3,0,Anthropic > OpenAI,15,
+matched-15,15,practical,all_individual,Anthropic,2,7.83,783,100,8,0,OpenAI > Anthropic,8,06 07 08 09 11 12 14
+matched-15,15,practical,all_individual,OpenAI,1,7.83,1762,225,7,0,OpenAI > Anthropic,8,06 07 08 09 11 12 14
+matched-15,15,practical,all_comparative,Anthropic,1,8.27,7441,900,15,0,Anthropic > OpenAI,15,
+matched-15,15,practical,all_comparative,OpenAI,2,7.69,6923,900,0,0,Anthropic > OpenAI,15,
+matched-15,15,citation,primary,Anthropic,2,5.90,1179,200,3,0,OpenAI > Anthropic,15,
+matched-15,15,citation,primary,OpenAI,1,6.51,977,150,12,0,OpenAI > Anthropic,15,
+matched-15,15,citation,secondary,Anthropic,2,6.20,1239,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,citation,secondary,OpenAI,1,6.75,4049,600,10,0,OpenAI > Anthropic,15,
+matched-15,15,citation,combined,Anthropic,2,6.02,1203,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,citation,combined,OpenAI,1,6.61,9911,1500,10,0,OpenAI > Anthropic,15,
+matched-15,15,citation,pooled_external,Anthropic,2,6.05,1209,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,citation,pooled_external,OpenAI,1,6.63,7957,1200,10,0,OpenAI > Anthropic,15,
+matched-15,15,citation,all,Anthropic,2,6.24,1873,300,4,0,OpenAI > Anthropic,15,
+matched-15,15,citation,all,OpenAI,1,6.78,12209,1800,11,0,OpenAI > Anthropic,15,
+matched-15,15,citation,median,Anthropic,2,6.26,3757,600,3,0,OpenAI > Anthropic,15,
+matched-15,15,citation,median,OpenAI,1,6.83,4097,600,12,0,OpenAI > Anthropic,15,
+matched-15,15,citation,all_individual,Anthropic,2,6.05,1361,225,3,1,OpenAI > Anthropic,15,
+matched-15,15,citation,all_individual,OpenAI,1,6.69,6017,900,11,1,OpenAI > Anthropic,15,
+matched-15,15,citation,all_comparative,Anthropic,2,6.44,2897,450,4,1,OpenAI > Anthropic,15,
+matched-15,15,citation,all_comparative,OpenAI,1,6.88,172,25,10,1,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,primary,Anthropic,2,7.02,589271,84000,5,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,primary,OpenAI,1,7.28,305777,42000,10,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,secondary,Anthropic,2,7.39,103451,14000,4,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,secondary,OpenAI,1,7.55,317207,42000,11,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,combined,Anthropic,2,7.16,40123,5600,5,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,combined,OpenAI,1,7.39,310349,42000,10,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,pooled_external,Anthropic,2,7.20,1209977,168000,5,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,pooled_external,OpenAI,1,7.42,77873,10500,10,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all,Anthropic,2,7.28,917657,126000,4,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all,OpenAI,1,7.46,835,112,11,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,median,Anthropic,2,7.21,30299,4200,4,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,median,OpenAI,1,7.46,156727,21000,11,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all_individual,Anthropic,2,7.06,296593,42000,4,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all_individual,OpenAI,1,7.33,461701,63000,11,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all_comparative,Anthropic,2,7.50,189107,25200,5,0,OpenAI > Anthropic,15,
+matched-15,15,science_emphasis,all_comparative,OpenAI,1,7.58,238837,31500,10,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,primary,Anthropic,2,7.22,122311,16950,5,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,primary,OpenAI,1,7.37,166601,22600,10,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,secondary,Anthropic,1,7.62,8607,1130,7,0,Anthropic > OpenAI,9,05 09 10 11 14 16
+matched-15,15,application_emphasis,secondary,OpenAI,2,7.61,51619,6780,8,0,Anthropic > OpenAI,9,05 09 10 11 14 16
+matched-15,15,application_emphasis,combined,Anthropic,2,7.38,208381,28250,6,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,combined,OpenAI,1,7.47,2531789,339000,9,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,pooled_external,Anthropic,2,7.42,62854,8475,6,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,pooled_external,OpenAI,1,7.49,1015993,135600,9,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,all,Anthropic,2,7.48,21143,2825,7,0,OpenAI > Anthropic,14,08
+matched-15,15,application_emphasis,all,OpenAI,1,7.53,382727,50850,8,0,OpenAI > Anthropic,14,08
+matched-15,15,application_emphasis,median,Anthropic,2,7.42,125779,16950,5,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,median,OpenAI,1,7.53,63802,8475,10,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,all_individual,Anthropic,2,7.25,737303,101700,5,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,all_individual,OpenAI,1,7.41,20936,2825,10,0,OpenAI > Anthropic,15,
+matched-15,15,application_emphasis,all_comparative,Anthropic,1,7.72,784993,101700,9,0,Anthropic > OpenAI,15,
+matched-15,15,application_emphasis,all_comparative,OpenAI,2,7.64,194303,25425,6,0,Anthropic > OpenAI,15,
+matched-15,15,c1,primary,Anthropic,2,7.03,4219,600,2,0,OpenAI > Anthropic,15,
+matched-15,15,c1,primary,OpenAI,1,7.66,4597,600,13,0,OpenAI > Anthropic,15,
+matched-15,15,c1,secondary,Anthropic,2,7.29,1457,200,2,0,OpenAI > Anthropic,15,
+matched-15,15,c1,secondary,OpenAI,1,7.96,1591,200,13,0,OpenAI > Anthropic,15,
+matched-15,15,c1,combined,Anthropic,2,7.13,7133,1000,3,0,OpenAI > Anthropic,15,
+matched-15,15,c1,combined,OpenAI,1,7.78,7779,1000,12,0,OpenAI > Anthropic,15,
+matched-15,15,c1,pooled_external,Anthropic,2,7.16,859,120,3,0,OpenAI > Anthropic,15,
+matched-15,15,c1,pooled_external,OpenAI,1,7.81,937,120,12,0,OpenAI > Anthropic,15,
+matched-15,15,c1,all,Anthropic,2,7.28,6553,900,3,0,OpenAI > Anthropic,15,
+matched-15,15,c1,all,OpenAI,1,7.80,3509,450,12,0,OpenAI > Anthropic,15,
+matched-15,15,c1,median,Anthropic,2,7.31,1461,200,3,0,OpenAI > Anthropic,15,
+matched-15,15,c1,median,OpenAI,1,7.80,4679,600,12,0,OpenAI > Anthropic,15,
+matched-15,15,c1,all_individual,Anthropic,2,7.11,711,100,2,1,OpenAI > Anthropic,15,
+matched-15,15,c1,all_individual,OpenAI,1,7.67,6899,900,12,1,OpenAI > Anthropic,15,
+matched-15,15,c1,all_comparative,Anthropic,2,7.45,6707,900,2,0,OpenAI > Anthropic,15,
+matched-15,15,c1,all_comparative,OpenAI,1,7.93,793,100,13,0,OpenAI > Anthropic,15,
+matched-15,15,c2,primary,Anthropic,2,5.90,1179,200,3,0,OpenAI > Anthropic,15,
+matched-15,15,c2,primary,OpenAI,1,6.51,977,150,12,0,OpenAI > Anthropic,15,
+matched-15,15,c2,secondary,Anthropic,2,6.20,1239,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c2,secondary,OpenAI,1,6.75,4049,600,10,0,OpenAI > Anthropic,15,
+matched-15,15,c2,combined,Anthropic,2,6.02,1203,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c2,combined,OpenAI,1,6.61,9911,1500,10,0,OpenAI > Anthropic,15,
+matched-15,15,c2,pooled_external,Anthropic,2,6.05,1209,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c2,pooled_external,OpenAI,1,6.63,7957,1200,10,0,OpenAI > Anthropic,15,
+matched-15,15,c2,all,Anthropic,2,6.24,1873,300,4,0,OpenAI > Anthropic,15,
+matched-15,15,c2,all,OpenAI,1,6.78,12209,1800,11,0,OpenAI > Anthropic,15,
+matched-15,15,c2,median,Anthropic,2,6.26,3757,600,3,0,OpenAI > Anthropic,15,
+matched-15,15,c2,median,OpenAI,1,6.83,4097,600,12,0,OpenAI > Anthropic,15,
+matched-15,15,c2,all_individual,Anthropic,2,6.05,1361,225,3,1,OpenAI > Anthropic,15,
+matched-15,15,c2,all_individual,OpenAI,1,6.69,6017,900,11,1,OpenAI > Anthropic,15,
+matched-15,15,c2,all_comparative,Anthropic,2,6.44,2897,450,4,1,OpenAI > Anthropic,15,
+matched-15,15,c2,all_comparative,OpenAI,1,6.88,172,25,10,1,OpenAI > Anthropic,15,
+matched-15,15,c3,primary,Anthropic,2,6.91,1381,200,4,1,OpenAI > Anthropic,15,
+matched-15,15,c3,primary,OpenAI,1,7.12,178,25,10,1,OpenAI > Anthropic,15,
+matched-15,15,c3,secondary,Anthropic,2,7.35,551,75,7,0,OpenAI > Anthropic,15,
+matched-15,15,c3,secondary,OpenAI,1,7.48,4487,600,8,0,OpenAI > Anthropic,15,
+matched-15,15,c3,combined,Anthropic,2,7.08,4249,600,3,0,OpenAI > Anthropic,15,
+matched-15,15,c3,combined,OpenAI,1,7.26,2179,300,12,0,OpenAI > Anthropic,15,
+matched-15,15,c3,pooled_external,Anthropic,2,7.13,8551,1200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c3,pooled_external,OpenAI,1,7.30,8759,1200,10,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all,Anthropic,2,7.13,1604,225,6,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all,OpenAI,1,7.30,6569,900,9,0,OpenAI > Anthropic,15,
+matched-15,15,c3,median,Anthropic,2,7.11,1421,200,4,0,OpenAI > Anthropic,15,
+matched-15,15,c3,median,OpenAI,1,7.28,182,25,11,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all_individual,Anthropic,2,6.89,6203,900,3,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all_individual,OpenAI,1,7.12,2137,300,12,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all_comparative,Anthropic,2,7.37,6629,900,7,0,OpenAI > Anthropic,15,
+matched-15,15,c3,all_comparative,OpenAI,1,7.47,6727,900,8,0,OpenAI > Anthropic,15,
+matched-15,15,c4,primary,Anthropic,1,7.89,789,100,10,1,Anthropic > OpenAI,15,
+matched-15,15,c4,primary,OpenAI,2,7.58,303,40,4,1,Anthropic > OpenAI,15,
+matched-15,15,c4,secondary,Anthropic,1,8.37,5021,600,15,0,Anthropic > OpenAI,15,
+matched-15,15,c4,secondary,OpenAI,2,7.71,1541,200,0,0,Anthropic > OpenAI,15,
+matched-15,15,c4,combined,Anthropic,1,8.08,6061,750,12,0,Anthropic > OpenAI,15,
+matched-15,15,c4,combined,OpenAI,2,7.63,7627,1000,3,0,Anthropic > OpenAI,15,
+matched-15,15,c4,pooled_external,Anthropic,1,8.13,1951,240,13,1,Anthropic > OpenAI,15,
+matched-15,15,c4,pooled_external,OpenAI,2,7.64,191,25,1,1,Anthropic > OpenAI,15,
+matched-15,15,c4,all,Anthropic,1,8.21,1477,180,15,0,Anthropic > OpenAI,15,
+matched-15,15,c4,all,OpenAI,2,7.64,2291,300,0,0,Anthropic > OpenAI,15,
+matched-15,15,c4,median,Anthropic,1,8.18,409,50,15,0,Anthropic > OpenAI,15,
+matched-15,15,c4,median,OpenAI,2,7.62,2287,300,0,0,Anthropic > OpenAI,15,
+matched-15,15,c4,all_individual,Anthropic,1,7.97,239,30,13,0,Anthropic > OpenAI,15,
+matched-15,15,c4,all_individual,OpenAI,2,7.57,6809,900,2,0,Anthropic > OpenAI,15,
+matched-15,15,c4,all_comparative,Anthropic,1,8.44,76,9,15,0,Anthropic > OpenAI,15,
+matched-15,15,c4,all_comparative,OpenAI,2,7.71,6937,900,0,0,Anthropic > OpenAI,15,
+matched-15,15,c5,primary,Anthropic,2,7.14,1427,200,9,0,OpenAI > Anthropic,11,02 06 08 14
+matched-15,15,c5,primary,OpenAI,1,7.17,538,75,6,0,OpenAI > Anthropic,11,02 06 08 14
+matched-15,15,c5,secondary,Anthropic,1,7.78,311,40,11,0,Anthropic > OpenAI,15,
+matched-15,15,c5,secondary,OpenAI,2,7.59,569,75,4,0,Anthropic > OpenAI,15,
+matched-15,15,c5,combined,Anthropic,1,7.39,7391,1000,8,0,Anthropic > OpenAI,13,13 16
+matched-15,15,c5,combined,OpenAI,2,7.34,2752,375,7,0,Anthropic > OpenAI,13,13 16
+matched-15,15,c5,pooled_external,Anthropic,1,7.46,1491,200,8,0,Anthropic > OpenAI,15,
+matched-15,15,c5,pooled_external,OpenAI,2,7.38,369,50,7,0,Anthropic > OpenAI,15,
+matched-15,15,c5,all,Anthropic,1,7.48,4487,600,8,0,Anthropic > OpenAI,15,
+matched-15,15,c5,all,OpenAI,2,7.41,6667,900,7,0,Anthropic > OpenAI,15,
+matched-15,15,c5,median,Anthropic,1,7.45,4471,600,6,2,Anthropic > OpenAI,15,
+matched-15,15,c5,median,OpenAI,2,7.38,4429,600,7,2,Anthropic > OpenAI,15,
+matched-15,15,c5,all_individual,Anthropic,2,7.15,143,20,6,1,OpenAI > Anthropic,13,06 08
+matched-15,15,c5,all_individual,OpenAI,1,7.20,6479,900,8,1,OpenAI > Anthropic,13,06 08
+matched-15,15,c5,all_comparative,Anthropic,1,7.81,1171,150,10,1,Anthropic > OpenAI,15,
+matched-15,15,c5,all_comparative,OpenAI,2,7.62,457,60,4,1,Anthropic > OpenAI,15,
+matched-15,15,c6,primary,Anthropic,2,7.68,4607,600,4,0,OpenAI > Anthropic,15,
+matched-15,15,c6,primary,OpenAI,1,7.95,1193,150,11,0,OpenAI > Anthropic,15,
+matched-15,15,c6,secondary,Anthropic,2,7.94,1587,200,4,1,OpenAI > Anthropic,15,
+matched-15,15,c6,secondary,OpenAI,1,8.22,411,50,10,1,OpenAI > Anthropic,15,
+matched-15,15,c6,combined,Anthropic,2,7.78,7781,1000,4,0,OpenAI > Anthropic,15,
+matched-15,15,c6,combined,OpenAI,1,8.06,403,50,11,0,OpenAI > Anthropic,15,
+matched-15,15,c6,pooled_external,Anthropic,2,7.81,1171,150,4,0,OpenAI > Anthropic,15,
+matched-15,15,c6,pooled_external,OpenAI,1,8.09,1213,150,11,0,OpenAI > Anthropic,15,
+matched-15,15,c6,all,Anthropic,2,7.89,7103,900,4,0,OpenAI > Anthropic,15,
+matched-15,15,c6,all,OpenAI,1,8.02,1603,200,11,0,OpenAI > Anthropic,15,
+matched-15,15,c6,median,Anthropic,2,8.00,1599,200,6,1,OpenAI > Anthropic,7,02 04 05 06 08 11 14 15
+matched-15,15,c6,median,OpenAI,1,8.01,961,120,8,1,OpenAI > Anthropic,7,02 04 05 06 08 11 14 15
+matched-15,15,c6,all_individual,Anthropic,2,7.74,2321,300,5,0,OpenAI > Anthropic,15,
+matched-15,15,c6,all_individual,OpenAI,1,7.89,7099,900,10,0,OpenAI > Anthropic,15,
+matched-15,15,c6,all_comparative,Anthropic,2,8.05,7243,900,6,0,OpenAI > Anthropic,15,
+matched-15,15,c6,all_comparative,OpenAI,1,8.14,1832,225,9,0,OpenAI > Anthropic,15,
+matched-15,15,c7,primary,Anthropic,2,7.45,559,75,6,1,OpenAI > Anthropic,15,
+matched-15,15,c7,primary,OpenAI,1,7.56,189,25,8,1,OpenAI > Anthropic,15,
+matched-15,15,c7,secondary,Anthropic,2,7.70,4619,600,6,0,OpenAI > Anthropic,15,
+matched-15,15,c7,secondary,OpenAI,1,7.77,777,100,9,0,OpenAI > Anthropic,15,
+matched-15,15,c7,combined,Anthropic,2,7.55,11327,1500,5,0,OpenAI > Anthropic,15,
+matched-15,15,c7,combined,OpenAI,1,7.64,1911,250,10,0,OpenAI > Anthropic,15,
+matched-15,15,c7,pooled_external,Anthropic,2,7.58,9091,1200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c7,pooled_external,OpenAI,1,7.67,1533,200,10,0,OpenAI > Anthropic,15,
+matched-15,15,c7,all,Anthropic,2,7.62,1523,200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c7,all,OpenAI,1,7.76,6983,900,10,0,OpenAI > Anthropic,15,
+matched-15,15,c7,median,Anthropic,2,7.62,2287,300,5,0,OpenAI > Anthropic,15,
+matched-15,15,c7,median,OpenAI,1,7.77,233,30,10,0,OpenAI > Anthropic,15,
+matched-15,15,c7,all_individual,Anthropic,2,7.45,1117,150,4,1,OpenAI > Anthropic,15,
+matched-15,15,c7,all_individual,OpenAI,1,7.66,3449,450,10,1,OpenAI > Anthropic,15,
+matched-15,15,c7,all_comparative,Anthropic,2,7.78,467,60,5,0,OpenAI > Anthropic,15,
+matched-15,15,c7,all_comparative,OpenAI,1,7.85,589,75,10,0,OpenAI > Anthropic,15,
+matched-15,15,c8,primary,Anthropic,1,6.89,4133,600,13,1,Anthropic > OpenAI,15,
+matched-15,15,c8,primary,OpenAI,2,6.18,1853,300,1,1,Anthropic > OpenAI,15,
+matched-15,15,c8,secondary,Anthropic,1,7.93,317,40,14,0,Anthropic > OpenAI,15,
+matched-15,15,c8,secondary,OpenAI,2,6.97,4181,600,1,0,Anthropic > OpenAI,15,
+matched-15,15,c8,combined,Anthropic,1,7.30,7303,1000,15,0,Anthropic > OpenAI,15,
+matched-15,15,c8,combined,OpenAI,2,6.49,487,75,0,0,Anthropic > OpenAI,15,
+matched-15,15,c8,pooled_external,Anthropic,1,7.41,1111,150,15,0,Anthropic > OpenAI,15,
+matched-15,15,c8,pooled_external,OpenAI,2,6.57,2629,400,0,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all,Anthropic,1,7.32,13183,1800,14,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all,OpenAI,2,6.67,12001,1800,1,0,Anthropic > OpenAI,15,
+matched-15,15,c8,median,Anthropic,1,7.31,731,100,12,0,Anthropic > OpenAI,15,
+matched-15,15,c8,median,OpenAI,2,6.70,2009,300,3,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all_individual,Anthropic,1,6.75,6073,900,12,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all_individual,OpenAI,2,6.34,2851,450,3,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all_comparative,Anthropic,1,7.90,79,10,15,0,Anthropic > OpenAI,15,
+matched-15,15,c8,all_comparative,OpenAI,2,7.00,6299,900,0,0,Anthropic > OpenAI,15,
+matched-15,15,c9,primary,Anthropic,1,7.82,4693,600,7,1,Anthropic > OpenAI,11,03 10 13 16
+matched-15,15,c9,primary,OpenAI,2,7.79,779,100,7,1,Anthropic > OpenAI,11,03 10 13 16
+matched-15,15,c9,secondary,Anthropic,1,8.15,611,75,12,1,Anthropic > OpenAI,15,
+matched-15,15,c9,secondary,OpenAI,2,7.66,2297,300,2,1,Anthropic > OpenAI,15,
+matched-15,15,c9,combined,Anthropic,1,7.95,4771,600,11,0,Anthropic > OpenAI,15,
+matched-15,15,c9,combined,OpenAI,2,7.74,2321,300,4,0,Anthropic > OpenAI,15,
+matched-15,15,c9,pooled_external,Anthropic,1,7.98,9581,1200,11,0,Anthropic > OpenAI,15,
+matched-15,15,c9,pooled_external,OpenAI,2,7.72,2317,300,4,0,Anthropic > OpenAI,15,
+matched-15,15,c9,all,Anthropic,1,8.05,1811,225,12,0,Anthropic > OpenAI,15,
+matched-15,15,c9,all,OpenAI,2,7.76,4657,600,3,0,Anthropic > OpenAI,15,
+matched-15,15,c9,median,Anthropic,1,8.07,4843,600,12,0,Anthropic > OpenAI,15,
+matched-15,15,c9,median,OpenAI,2,7.77,233,30,3,0,Anthropic > OpenAI,15,
+matched-15,15,c9,all_individual,Anthropic,2,7.83,783,100,8,0,OpenAI > Anthropic,8,06 07 08 09 11 12 14
+matched-15,15,c9,all_individual,OpenAI,1,7.83,1762,225,7,0,OpenAI > Anthropic,8,06 07 08 09 11 12 14
+matched-15,15,c9,all_comparative,Anthropic,1,8.27,7441,900,15,0,Anthropic > OpenAI,15,
+matched-15,15,c9,all_comparative,OpenAI,2,7.69,6923,900,0,0,Anthropic > OpenAI,15,
+matched-15,15,c10,primary,Anthropic,2,7.29,547,75,4,0,OpenAI > Anthropic,15,
+matched-15,15,c10,primary,OpenAI,1,7.56,2267,300,11,0,OpenAI > Anthropic,15,
+matched-15,15,c10,secondary,Anthropic,2,7.84,1567,200,7,0,OpenAI > Anthropic,9,02 06 07 08 12 15
+matched-15,15,c10,secondary,OpenAI,1,7.85,4711,600,8,0,OpenAI > Anthropic,9,02 06 07 08 12 15
+matched-15,15,c10,combined,Anthropic,2,7.51,751,100,5,0,OpenAI > Anthropic,15,
+matched-15,15,c10,combined,OpenAI,1,7.67,2878,375,10,0,OpenAI > Anthropic,15,
+matched-15,15,c10,pooled_external,Anthropic,2,7.56,9077,1200,5,0,OpenAI > Anthropic,15,
+matched-15,15,c10,pooled_external,OpenAI,1,7.70,1849,240,10,0,OpenAI > Anthropic,15,
+matched-15,15,c10,all,Anthropic,2,7.67,1533,200,7,0,OpenAI > Anthropic,12,06 08 15
+matched-15,15,c10,all,OpenAI,1,7.69,923,120,8,0,OpenAI > Anthropic,12,06 08 15
+matched-15,15,c10,median,Anthropic,1,7.72,463,60,7,1,Anthropic > OpenAI,10,07 09 10 13 16
+matched-15,15,c10,median,OpenAI,2,7.71,771,100,7,1,Anthropic > OpenAI,10,07 09 10 13 16
+matched-15,15,c10,all_individual,Anthropic,2,7.37,221,30,5,1,OpenAI > Anthropic,15,
+matched-15,15,c10,all_individual,OpenAI,1,7.51,1127,150,9,1,OpenAI > Anthropic,15,
+matched-15,15,c10,all_comparative,Anthropic,1,7.96,2389,300,8,0,Anthropic > OpenAI,15,
+matched-15,15,c10,all_comparative,OpenAI,2,7.87,787,100,7,0,Anthropic > OpenAI,15,
+matched-15,15,c11,primary,Anthropic,1,7.49,1497,200,12,0,Anthropic > OpenAI,15,
+matched-15,15,c11,primary,OpenAI,2,6.89,1377,200,3,0,Anthropic > OpenAI,15,
+matched-15,15,c11,secondary,Anthropic,1,7.88,4727,600,13,0,Anthropic > OpenAI,15,
+matched-15,15,c11,secondary,OpenAI,2,7.23,723,100,2,0,Anthropic > OpenAI,15,
+matched-15,15,c11,combined,Anthropic,1,7.64,22927,3000,14,0,Anthropic > OpenAI,15,
+matched-15,15,c11,combined,OpenAI,2,7.02,7023,1000,1,0,Anthropic > OpenAI,15,
+matched-15,15,c11,pooled_external,Anthropic,1,7.68,4609,600,14,0,Anthropic > OpenAI,15,
+matched-15,15,c11,pooled_external,OpenAI,2,7.06,2823,400,1,0,Anthropic > OpenAI,15,
+matched-15,15,c11,all,Anthropic,1,7.55,1699,225,11,1,Anthropic > OpenAI,15,
+matched-15,15,c11,all,OpenAI,2,7.21,1622,225,3,1,Anthropic > OpenAI,15,
+matched-15,15,c11,median,Anthropic,1,7.60,4561,600,11,2,Anthropic > OpenAI,15,
+matched-15,15,c11,median,OpenAI,2,7.23,289,40,2,2,Anthropic > OpenAI,15,
+matched-15,15,c11,all_individual,Anthropic,1,7.31,3289,450,9,0,Anthropic > OpenAI,15,
+matched-15,15,c11,all_individual,OpenAI,2,7.04,176,25,6,0,Anthropic > OpenAI,15,
+matched-15,15,c11,all_comparative,Anthropic,1,7.79,1169,150,12,0,Anthropic > OpenAI,15,
+matched-15,15,c11,all_comparative,OpenAI,2,7.38,332,45,3,0,Anthropic > OpenAI,15,
+matched-15,15,c12,primary,Anthropic,1,8.13,4877,600,12,0,Anthropic > OpenAI,15,
+matched-15,15,c12,primary,OpenAI,2,7.97,797,100,3,0,Anthropic > OpenAI,15,
+matched-15,15,c12,secondary,Anthropic,1,8.23,617,75,12,1,Anthropic > OpenAI,15,
+matched-15,15,c12,secondary,OpenAI,2,7.90,4739,600,2,1,Anthropic > OpenAI,15,
+matched-15,15,c12,combined,Anthropic,1,8.17,24503,3000,13,0,Anthropic > OpenAI,15,
+matched-15,15,c12,combined,OpenAI,2,7.94,2978,375,2,0,Anthropic > OpenAI,15,
+matched-15,15,c12,pooled_external,Anthropic,1,8.18,3271,400,13,0,Anthropic > OpenAI,15,
+matched-15,15,c12,pooled_external,OpenAI,2,7.93,9521,1200,2,0,Anthropic > OpenAI,15,
+matched-15,15,c12,all,Anthropic,1,8.10,4861,600,10,0,Anthropic > OpenAI,15,
+matched-15,15,c12,all,OpenAI,2,8.05,2899,360,5,0,Anthropic > OpenAI,15,
+matched-15,15,c12,median,Anthropic,1,8.12,203,25,7,1,Anthropic > OpenAI,12,09 15 16
+matched-15,15,c12,median,OpenAI,2,8.11,1621,200,7,1,Anthropic > OpenAI,12,09 15 16
+matched-15,15,c12,all_individual,Anthropic,2,8.01,801,100,4,0,OpenAI > Anthropic,15,
+matched-15,15,c12,all_individual,OpenAI,1,8.09,1213,150,11,0,OpenAI > Anthropic,15,
+matched-15,15,c12,all_comparative,Anthropic,1,8.19,1229,150,11,0,Anthropic > OpenAI,15,
+matched-15,15,c12,all_comparative,OpenAI,2,8.02,7217,900,4,0,Anthropic > OpenAI,15,
+pair-Google-OpenAI,5,overall,primary,Google,2,7.05,70543,10000,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,overall,primary,OpenAI,1,7.22,36119,5000,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,overall,secondary,Google,2,7.21,9013,1250,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,secondary,OpenAI,1,7.43,4644,625,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,combined,Google,2,7.12,355837,50000,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,combined,OpenAI,1,7.31,182661,25000,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,pooled_external,Google,2,7.13,142647,20000,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,pooled_external,OpenAI,1,7.33,73271,10000,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,overall,all,Google,1,7.52,1881,250,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,overall,all,OpenAI,2,7.38,4612,625,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,overall,median,Google,1,7.47,74683,10000,3,0,Google > OpenAI,4,09
+pair-Google-OpenAI,5,overall,median,OpenAI,2,7.39,36951,5000,2,0,Google > OpenAI,4,09
+pair-Google-OpenAI,5,overall,all_individual,Google,1,7.38,18451,2500,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,overall,all_individual,OpenAI,2,7.26,10889,1500,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,overall,all_comparative,Google,1,7.67,19169,2500,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,overall,all_comparative,OpenAI,2,7.50,56243,7500,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,reliability,primary,Google,2,6.48,6483,1000,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,primary,OpenAI,1,7.09,7091,1000,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,secondary,Google,2,6.54,6541,1000,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,secondary,OpenAI,1,7.48,29933,4000,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,combined,Google,2,6.51,32531,5000,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,combined,OpenAI,1,7.25,72479,10000,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,pooled_external,Google,2,6.51,814,125,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,pooled_external,OpenAI,1,7.29,58297,8000,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all,Google,2,6.94,27743,4000,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all,OpenAI,1,7.33,1173,160,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,median,Google,2,6.96,3479,500,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,median,OpenAI,1,7.38,29511,4000,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all_individual,Google,2,6.84,8203,1200,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all_individual,OpenAI,1,7.13,10691,1500,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all_comparative,Google,2,7.04,21107,3000,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,reliability,all_comparative,OpenAI,1,7.54,45211,6000,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,no_citation,primary,Google,2,7.19,62587,8700,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,primary,OpenAI,1,7.27,31621,4350,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,secondary,Google,2,7.38,32113,4350,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,secondary,OpenAI,1,7.44,64723,8700,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,combined,Google,2,7.27,316213,43500,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,combined,OpenAI,1,7.34,79793,10875,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,pooled_external,Google,2,7.29,42271,5800,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,pooled_external,OpenAI,1,7.35,8531,1160,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,no_citation,all,Google,1,7.69,50177,6525,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,all,OpenAI,2,7.40,48272,6525,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,median,Google,1,7.59,65999,8700,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,median,OpenAI,2,7.37,16033,2175,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,all_individual,Google,1,7.52,49087,6525,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,all_individual,OpenAI,2,7.30,15869,2175,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,all_comparative,Google,1,7.86,17089,2175,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,no_citation,all_comparative,OpenAI,2,7.50,48937,6525,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,primary,Google,2,7.16,859,120,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,primary,OpenAI,1,7.20,4321,600,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,secondary,Google,2,7.35,8821,1200,2,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,equal,secondary,OpenAI,1,7.36,8833,1200,3,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,equal,combined,Google,2,7.24,10853,1500,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,combined,OpenAI,1,7.27,5449,750,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,pooled_external,Google,2,7.25,17411,2400,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,pooled_external,OpenAI,1,7.28,233,32,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,equal,all,Google,1,7.64,2291,300,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,all,OpenAI,2,7.36,1471,200,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,median,Google,1,7.50,1801,240,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,median,OpenAI,2,7.34,4403,600,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,all_individual,Google,1,7.48,6733,900,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,all_individual,OpenAI,2,7.26,13063,1800,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,all_comparative,Google,1,7.79,7013,900,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,equal,all_comparative,OpenAI,2,7.45,2683,360,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,practical,primary,Google,2,7.35,147,20,1,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,practical,primary,OpenAI,1,7.84,196,25,3,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,practical,secondary,Google,1,7.48,187,25,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,practical,secondary,OpenAI,2,7.41,741,100,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,practical,combined,Google,2,7.40,3701,500,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,practical,combined,OpenAI,1,7.67,1917,250,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,practical,pooled_external,Google,2,7.42,1483,200,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,practical,pooled_external,OpenAI,1,7.63,61,8,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,practical,all,Google,1,7.86,393,50,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,practical,all,OpenAI,2,7.68,461,60,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,practical,median,Google,1,7.72,193,25,3,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,practical,median,OpenAI,2,7.69,769,100,2,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,practical,all_individual,Google,2,7.71,1157,150,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,practical,all_individual,OpenAI,1,7.87,1181,150,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,practical,all_comparative,Google,1,8.01,1201,150,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,practical,all_comparative,OpenAI,2,7.49,562,75,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,citation,primary,Google,2,6.12,153,25,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,primary,OpenAI,1,6.92,173,25,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,secondary,Google,2,6.06,303,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,secondary,OpenAI,1,7.37,737,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,combined,Google,2,6.10,762,125,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,combined,OpenAI,1,7.10,71,10,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,pooled_external,Google,2,6.09,609,100,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,pooled_external,OpenAI,1,7.15,1429,200,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all,Google,2,6.41,481,75,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all,OpenAI,1,7.25,544,75,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,median,Google,2,6.49,649,100,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,median,OpenAI,1,7.32,183,25,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all_individual,Google,2,6.43,482,75,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all_individual,OpenAI,1,7.01,526,75,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all_comparative,Google,2,6.40,32,5,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,citation,all_comparative,OpenAI,1,7.49,562,75,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,primary,Google,2,6.89,3859,560,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,primary,OpenAI,1,7.19,50301,7000,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,secondary,Google,2,7.02,24567,3500,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,secondary,OpenAI,1,7.45,14891,2000,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,combined,Google,2,6.94,69423,10000,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,combined,OpenAI,1,7.29,12757,1750,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,pooled_external,Google,2,6.96,194743,28000,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,pooled_external,OpenAI,1,7.32,204839,28000,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,science_emphasis,all,Google,2,7.36,102983,14000,2,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,science_emphasis,all,OpenAI,1,7.37,14731,2000,3,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,science_emphasis,median,Google,2,7.33,51291,7000,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,science_emphasis,median,OpenAI,1,7.39,103517,14000,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,science_emphasis,all_individual,Google,1,7.22,151721,21000,3,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,science_emphasis,all_individual,OpenAI,2,7.22,75827,10500,2,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,science_emphasis,all_comparative,Google,2,7.49,39307,5250,2,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,science_emphasis,all_comparative,OpenAI,1,7.51,157697,21000,3,0,OpenAI > Google,2,06 08 13
+pair-Google-OpenAI,5,application_emphasis,primary,Google,2,7.07,39959,5650,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,application_emphasis,primary,OpenAI,1,7.27,8219,1130,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,application_emphasis,secondary,Google,2,7.24,20442,2825,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,secondary,OpenAI,1,7.44,84057,11300,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,combined,Google,2,7.14,40329,5650,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,combined,OpenAI,1,7.34,103671,14125,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,pooled_external,Google,2,7.15,80843,11300,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,pooled_external,OpenAI,1,7.36,166247,22600,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,application_emphasis,all,Google,1,7.55,8537,1130,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,application_emphasis,all,OpenAI,2,7.41,251119,33900,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,application_emphasis,median,Google,1,7.50,84701,11300,3,0,Google > OpenAI,3,09 16
+pair-Google-OpenAI,5,application_emphasis,median,OpenAI,2,7.41,83729,11300,2,0,Google > OpenAI,3,09 16
+pair-Google-OpenAI,5,application_emphasis,all_individual,Google,1,7.41,125549,16950,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,application_emphasis,all_individual,OpenAI,2,7.31,24767,3390,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,application_emphasis,all_comparative,Google,1,7.70,130561,16950,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,application_emphasis,all_comparative,OpenAI,2,7.51,21214,2825,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c1,primary,Google,2,6.38,319,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,primary,OpenAI,1,7.44,186,25,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,secondary,Google,2,6.28,157,25,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,secondary,OpenAI,1,7.86,393,50,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,combined,Google,2,6.34,317,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,combined,OpenAI,1,7.61,951,125,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,pooled_external,Google,2,6.33,633,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,pooled_external,OpenAI,1,7.65,153,20,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all,Google,2,6.87,687,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all,OpenAI,1,7.64,2291,300,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,median,Google,2,6.86,343,50,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,median,OpenAI,1,7.62,381,50,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all_individual,Google,2,6.79,1019,150,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all_individual,OpenAI,1,7.43,557,75,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all_comparative,Google,2,6.95,521,75,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c1,all_comparative,OpenAI,1,7.85,1177,150,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,primary,Google,2,6.12,153,25,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,primary,OpenAI,1,6.92,173,25,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,secondary,Google,2,6.06,303,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,secondary,OpenAI,1,7.37,737,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,combined,Google,2,6.10,762,125,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,combined,OpenAI,1,7.10,71,10,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,pooled_external,Google,2,6.09,609,100,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,pooled_external,OpenAI,1,7.15,1429,200,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all,Google,2,6.41,481,75,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all,OpenAI,1,7.25,544,75,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,median,Google,2,6.49,649,100,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,median,OpenAI,1,7.32,183,25,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all_individual,Google,2,6.43,482,75,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all_individual,OpenAI,1,7.01,526,75,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all_comparative,Google,2,6.40,32,5,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c2,all_comparative,OpenAI,1,7.49,562,75,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c3,primary,Google,1,7.13,713,100,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,primary,OpenAI,2,6.72,168,25,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,secondary,Google,1,7.61,761,100,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,secondary,OpenAI,2,6.99,699,100,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,combined,Google,1,7.32,3661,500,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,combined,OpenAI,2,6.83,1707,250,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,pooled_external,Google,1,7.37,737,100,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,pooled_external,OpenAI,2,6.86,1371,200,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all,Google,1,7.73,1159,150,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all,OpenAI,2,6.91,1037,150,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,median,Google,1,7.64,191,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,median,OpenAI,2,6.95,139,20,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all_individual,Google,1,7.44,186,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all_individual,OpenAI,2,6.77,203,30,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all_comparative,Google,1,8.01,601,75,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c3,all_comparative,OpenAI,2,7.06,353,50,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,primary,Google,1,8.24,206,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,primary,OpenAI,2,7.35,147,20,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,secondary,Google,1,8.61,861,100,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,secondary,OpenAI,2,7.40,37,5,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,combined,Google,1,8.39,2097,250,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,combined,OpenAI,2,7.37,737,100,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,pooled_external,Google,1,8.43,337,40,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,pooled_external,OpenAI,2,7.38,59,8,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all,Google,1,8.60,2579,300,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all,OpenAI,2,7.35,551,75,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,median,Google,1,8.56,214,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,median,OpenAI,2,7.31,731,100,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all_individual,Google,1,8.37,251,30,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all_individual,OpenAI,2,7.31,1097,150,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all_comparative,Google,1,8.83,662,75,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c4,all_comparative,OpenAI,2,7.38,369,50,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,primary,Google,1,7.70,77,10,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,primary,OpenAI,2,7.03,703,100,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,secondary,Google,1,7.90,79,10,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,secondary,OpenAI,2,7.18,359,50,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,combined,Google,1,7.78,389,50,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,combined,OpenAI,2,7.09,709,100,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,pooled_external,Google,1,7.80,39,5,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,pooled_external,OpenAI,2,7.11,1421,200,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all,Google,1,8.09,1213,150,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all,OpenAI,2,7.18,359,50,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,median,Google,1,8.08,202,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,median,OpenAI,2,7.13,713,100,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all_individual,Google,1,7.89,592,75,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all_individual,OpenAI,2,7.07,1061,150,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all_comparative,Google,1,8.28,207,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c5,all_comparative,OpenAI,2,7.29,1093,150,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c6,primary,Google,2,6.79,679,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,primary,OpenAI,1,7.93,793,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,secondary,Google,2,6.69,669,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,secondary,OpenAI,1,8.23,823,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,combined,Google,2,6.75,27,4,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,combined,OpenAI,1,8.05,161,20,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,pooled_external,Google,2,6.74,337,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,pooled_external,OpenAI,1,8.08,202,25,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all,Google,2,7.30,2191,300,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all,OpenAI,1,8.01,1201,150,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,median,Google,2,7.20,36,5,0,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,median,OpenAI,1,8.00,8,1,4,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all_individual,Google,2,7.28,182,25,1,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all_individual,OpenAI,1,7.84,196,25,4,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all_comparative,Google,2,7.33,1099,150,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c6,all_comparative,OpenAI,1,8.17,613,75,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c7,primary,Google,2,7.20,36,5,3,0,OpenAI > Google,4,06
+pair-Google-OpenAI,5,c7,primary,OpenAI,1,7.42,371,50,2,0,OpenAI > Google,4,06
+pair-Google-OpenAI,5,c7,secondary,Google,2,7.34,367,50,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,c7,secondary,OpenAI,1,7.41,741,100,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,c7,combined,Google,2,7.26,907,125,3,0,OpenAI > Google,4,06
+pair-Google-OpenAI,5,c7,combined,OpenAI,1,7.42,927,125,2,0,OpenAI > Google,4,06
+pair-Google-OpenAI,5,c7,pooled_external,Google,2,7.27,727,100,3,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,c7,pooled_external,OpenAI,1,7.42,1483,200,2,0,OpenAI > Google,3,06 08
+pair-Google-OpenAI,5,c7,all,Google,1,7.76,2329,300,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c7,all,OpenAI,2,7.56,2267,300,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c7,median,Google,1,7.73,773,100,3,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c7,median,OpenAI,2,7.52,188,25,2,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c7,all_individual,Google,1,7.63,572,75,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c7,all_individual,OpenAI,2,7.53,1129,150,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c7,all_comparative,Google,1,7.90,79,10,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c7,all_comparative,OpenAI,2,7.59,569,75,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,primary,Google,1,7.95,159,20,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,primary,OpenAI,2,5.71,571,100,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,secondary,Google,1,8.82,441,50,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,secondary,OpenAI,2,6.08,152,25,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,combined,Google,1,8.30,4149,500,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,combined,OpenAI,2,5.86,2929,500,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,pooled_external,Google,1,8.39,1677,200,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,pooled_external,OpenAI,2,5.90,1179,200,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all,Google,1,8.51,851,100,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all,OpenAI,2,6.05,121,20,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,median,Google,1,8.46,423,50,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,median,OpenAI,2,6.06,303,50,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all_individual,Google,1,8.06,403,50,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all_individual,OpenAI,2,5.87,881,150,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all_comparative,Google,1,8.96,224,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c8,all_comparative,OpenAI,2,6.23,467,75,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c9,primary,Google,2,7.35,147,20,1,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,c9,primary,OpenAI,1,7.84,196,25,3,1,OpenAI > Google,5,
+pair-Google-OpenAI,5,c9,secondary,Google,1,7.48,187,25,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c9,secondary,OpenAI,2,7.41,741,100,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c9,combined,Google,2,7.40,3701,500,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c9,combined,OpenAI,1,7.67,1917,250,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c9,pooled_external,Google,2,7.42,1483,200,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,c9,pooled_external,OpenAI,1,7.63,61,8,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,c9,all,Google,1,7.86,393,50,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c9,all,OpenAI,2,7.68,461,60,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c9,median,Google,1,7.72,193,25,3,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,c9,median,OpenAI,2,7.69,769,100,2,0,Google > OpenAI,2,09 13 16
+pair-Google-OpenAI,5,c9,all_individual,Google,2,7.71,1157,150,2,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,c9,all_individual,OpenAI,1,7.87,1181,150,3,0,OpenAI > Google,4,08
+pair-Google-OpenAI,5,c9,all_comparative,Google,1,8.01,1201,150,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c9,all_comparative,OpenAI,2,7.49,562,75,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c10,primary,Google,2,7.05,141,20,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,primary,OpenAI,1,7.44,186,25,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,secondary,Google,2,7.38,369,50,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,secondary,OpenAI,1,7.61,761,100,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,combined,Google,2,7.18,3591,500,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,combined,OpenAI,1,7.51,1877,250,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,pooled_external,Google,2,7.22,1443,200,2,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,pooled_external,OpenAI,1,7.53,301,40,3,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c10,all,Google,1,7.71,1157,150,2,1,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c10,all,OpenAI,2,7.56,189,25,2,1,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c10,median,Google,1,7.69,769,100,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c10,median,OpenAI,2,7.55,151,20,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c10,all_individual,Google,1,7.49,562,75,2,0,Google > OpenAI,3,13 16
+pair-Google-OpenAI,5,c10,all_individual,OpenAI,2,7.42,371,50,3,0,Google > OpenAI,3,13 16
+pair-Google-OpenAI,5,c10,all_comparative,Google,1,7.93,119,15,3,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c10,all_comparative,OpenAI,2,7.70,77,10,2,0,Google > OpenAI,4,16
+pair-Google-OpenAI,5,c11,primary,Google,1,7.43,743,100,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,primary,OpenAI,2,6.73,673,100,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,secondary,Google,1,7.75,31,4,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,secondary,OpenAI,2,6.85,137,20,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,combined,Google,1,7.56,3779,500,4,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,combined,OpenAI,2,6.78,3389,500,1,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,pooled_external,Google,1,7.59,759,100,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,pooled_external,OpenAI,2,6.79,679,100,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all,Google,1,7.91,791,100,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all,OpenAI,2,7.01,526,75,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,median,Google,1,7.80,39,5,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,median,OpenAI,2,7.02,351,50,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all_individual,Google,1,7.70,77,10,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all_individual,OpenAI,2,6.92,173,25,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all_comparative,Google,1,8.12,203,25,5,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c11,all_comparative,OpenAI,2,7.11,533,75,0,0,Google > OpenAI,5,
+pair-Google-OpenAI,5,c12,primary,Google,2,6.56,164,25,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,primary,OpenAI,1,7.89,789,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,secondary,Google,2,6.29,629,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,secondary,OpenAI,1,7.94,397,50,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,combined,Google,2,6.45,1613,250,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,combined,OpenAI,1,7.91,791,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,pooled_external,Google,2,6.43,257,40,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,pooled_external,OpenAI,1,7.92,1583,200,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all,Google,2,6.89,1033,150,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all,OpenAI,1,8.06,403,50,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,median,Google,2,7.07,707,100,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,median,OpenAI,1,8.11,811,100,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all_individual,Google,2,6.98,349,50,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all_individual,OpenAI,1,8.04,201,25,5,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all_comparative,Google,2,6.79,1019,150,0,0,OpenAI > Google,5,
+pair-Google-OpenAI,5,c12,all_comparative,OpenAI,1,8.08,202,25,5,0,OpenAI > Google,5,
+shared-5,5,overall,primary,Anthropic,3,7.00,70017,10000,2,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,overall,primary,Google,2,7.05,70543,10000,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,overall,primary,OpenAI,1,7.22,36119,5000,2,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,overall,secondary,Anthropic,1,7.44,74381,10000,2,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,overall,secondary,Google,3,7.21,9013,1250,0,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,overall,secondary,OpenAI,2,7.43,4644,625,3,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,overall,combined,Anthropic,2,7.18,358813,50000,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,combined,Google,3,7.12,355837,50000,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,combined,OpenAI,1,7.31,182661,25000,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,pooled_external,Anthropic,2,7.22,72199,10000,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,pooled_external,Google,3,7.13,142647,20000,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,pooled_external,OpenAI,1,7.33,73271,10000,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,overall,all,Anthropic,3,7.35,73511,10000,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,all,Google,1,7.52,1881,250,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,all,OpenAI,2,7.38,4612,625,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,median,Anthropic,3,7.30,72953,10000,1,0,Google > OpenAI > Anthropic,4,09
+shared-5,5,overall,median,Google,1,7.47,74683,10000,2,0,Google > OpenAI > Anthropic,4,09
+shared-5,5,overall,median,OpenAI,2,7.39,36951,5000,2,0,Google > OpenAI > Anthropic,4,09
+shared-5,5,overall,all_individual,Anthropic,3,7.11,35569,5000,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,all_individual,Google,1,7.38,18451,2500,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,all_individual,OpenAI,2,7.26,10889,1500,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,overall,all_comparative,Anthropic,2,7.59,18971,2500,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,overall,all_comparative,Google,1,7.67,19169,2500,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,overall,all_comparative,OpenAI,3,7.50,56243,7500,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,reliability,primary,Anthropic,3,6.43,1607,250,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,primary,Google,2,6.48,6483,1000,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,primary,OpenAI,1,7.09,7091,1000,3,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,secondary,Anthropic,2,6.87,27481,4000,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,secondary,Google,3,6.54,6541,1000,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,secondary,OpenAI,1,7.48,29933,4000,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,combined,Anthropic,2,6.60,66049,10000,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,combined,Google,3,6.51,32531,5000,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,combined,OpenAI,1,7.25,72479,10000,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,pooled_external,Anthropic,2,6.65,53193,8000,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,pooled_external,Google,3,6.51,814,125,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,pooled_external,OpenAI,1,7.29,58297,8000,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,all,Anthropic,3,6.85,82249,12000,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all,Google,2,6.94,27743,4000,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all,OpenAI,1,7.33,1173,160,3,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,median,Anthropic,3,6.80,1359,200,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,median,Google,2,6.96,3479,500,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,median,OpenAI,1,7.38,29511,4000,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all_individual,Anthropic,3,6.63,13253,2000,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all_individual,Google,2,6.84,8203,1200,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all_individual,OpenAI,1,7.13,10691,1500,3,0,OpenAI > Google > Anthropic,5,
+shared-5,5,reliability,all_comparative,Anthropic,2,7.08,4249,600,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,all_comparative,Google,3,7.04,21107,3000,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,reliability,all_comparative,OpenAI,1,7.54,45211,6000,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,no_citation,primary,Anthropic,3,7.19,12511,1740,3,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,no_citation,primary,Google,2,7.19,62587,8700,0,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,no_citation,primary,OpenAI,1,7.27,31621,4350,2,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,no_citation,secondary,Anthropic,1,7.61,22081,2900,4,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,no_citation,secondary,Google,3,7.38,32113,4350,0,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,no_citation,secondary,OpenAI,2,7.44,64723,8700,1,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,no_citation,combined,Anthropic,1,7.36,106717,14500,3,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,no_citation,combined,Google,3,7.27,316213,43500,0,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,no_citation,combined,OpenAI,2,7.34,79793,10875,2,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,no_citation,pooled_external,Anthropic,1,7.40,64399,8700,3,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,no_citation,pooled_external,Google,3,7.29,42271,5800,0,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,no_citation,pooled_external,OpenAI,2,7.35,8531,1160,2,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,no_citation,all,Anthropic,2,7.51,195989,26100,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,all,Google,1,7.69,50177,6525,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,all,OpenAI,3,7.40,48272,6525,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,median,Anthropic,2,7.50,16303,2175,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,median,Google,1,7.59,65999,8700,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,median,OpenAI,3,7.37,16033,2175,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,all_individual,Anthropic,3,7.28,47471,6525,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,no_citation,all_individual,Google,1,7.52,49087,6525,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,no_citation,all_individual,OpenAI,2,7.30,15869,2175,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,no_citation,all_comparative,Anthropic,2,7.74,101047,13050,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,all_comparative,Google,1,7.86,17089,2175,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,no_citation,all_comparative,OpenAI,3,7.50,48937,6525,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,primary,Anthropic,3,7.14,357,50,2,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,equal,primary,Google,2,7.16,859,120,1,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,equal,primary,OpenAI,1,7.20,4321,600,2,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,equal,secondary,Anthropic,1,7.57,3029,400,4,0,Anthropic > OpenAI > Google,5,
+shared-5,5,equal,secondary,Google,3,7.35,8821,1200,0,0,Anthropic > OpenAI > Google,5,
+shared-5,5,equal,secondary,OpenAI,2,7.36,8833,1200,1,0,Anthropic > OpenAI > Google,5,
+shared-5,5,equal,combined,Anthropic,1,7.31,7313,1000,3,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,equal,combined,Google,3,7.24,10853,1500,0,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,equal,combined,OpenAI,2,7.27,5449,750,2,0,Anthropic > OpenAI > Google,2,09 13 16
+shared-5,5,equal,pooled_external,Anthropic,1,7.36,1177,160,3,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,equal,pooled_external,Google,3,7.25,17411,2400,0,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,equal,pooled_external,OpenAI,2,7.28,233,32,2,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,equal,all,Anthropic,2,7.45,3353,450,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,all,Google,1,7.64,2291,300,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,all,OpenAI,3,7.36,1471,200,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,median,Anthropic,2,7.40,2219,300,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,median,Google,1,7.50,1801,240,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,median,OpenAI,3,7.34,4403,600,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,all_individual,Anthropic,3,7.21,6487,900,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,equal,all_individual,Google,1,7.48,6733,900,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,equal,all_individual,OpenAI,2,7.26,13063,1800,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,equal,all_comparative,Anthropic,2,7.69,277,36,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,all_comparative,Google,1,7.79,7013,900,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,equal,all_comparative,OpenAI,3,7.45,2683,360,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,practical,primary,Anthropic,2,7.57,757,100,2,1,OpenAI > Anthropic > Google,4,08
+shared-5,5,practical,primary,Google,3,7.35,147,20,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,practical,primary,OpenAI,1,7.84,196,25,2,1,OpenAI > Anthropic > Google,4,08
+shared-5,5,practical,secondary,Anthropic,1,7.89,789,100,4,0,Anthropic > Google > OpenAI,5,
+shared-5,5,practical,secondary,Google,2,7.48,187,25,0,0,Anthropic > Google > OpenAI,5,
+shared-5,5,practical,secondary,OpenAI,3,7.41,741,100,1,0,Anthropic > Google > OpenAI,5,
+shared-5,5,practical,combined,Anthropic,1,7.70,3849,500,3,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,combined,Google,3,7.40,3701,500,0,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,combined,OpenAI,2,7.67,1917,250,2,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,pooled_external,Anthropic,1,7.73,773,100,3,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,pooled_external,Google,3,7.42,1483,200,0,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,pooled_external,OpenAI,2,7.63,61,8,2,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,practical,all,Anthropic,2,7.84,2353,300,1,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,practical,all,Google,1,7.86,393,50,2,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,practical,all,OpenAI,3,7.68,461,60,2,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,practical,median,Anthropic,1,7.84,196,25,1,1,Anthropic > Google > OpenAI,4,16
+shared-5,5,practical,median,Google,2,7.72,193,25,1,1,Anthropic > Google > OpenAI,4,16
+shared-5,5,practical,median,OpenAI,3,7.69,769,100,2,0,Anthropic > Google > OpenAI,4,16
+shared-5,5,practical,all_individual,Anthropic,3,7.60,38,5,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,practical,all_individual,Google,2,7.71,1157,150,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,practical,all_individual,OpenAI,1,7.87,1181,150,3,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,practical,all_comparative,Anthropic,1,8.09,1213,150,3,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,practical,all_comparative,Google,2,8.01,1201,150,2,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,practical,all_comparative,OpenAI,3,7.49,562,75,0,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,citation,primary,Anthropic,3,5.74,287,50,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,primary,Google,2,6.12,153,25,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,primary,OpenAI,1,6.92,173,25,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,secondary,Anthropic,2,6.26,313,50,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,citation,secondary,Google,3,6.06,303,50,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,citation,secondary,OpenAI,1,7.37,737,100,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,citation,combined,Anthropic,3,5.95,1487,250,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,combined,Google,2,6.10,762,125,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,combined,OpenAI,1,7.10,71,10,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,pooled_external,Anthropic,3,6.00,6,1,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,pooled_external,Google,2,6.09,609,100,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,pooled_external,OpenAI,1,7.15,1429,200,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all,Anthropic,3,6.29,472,75,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all,Google,2,6.41,481,75,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all,OpenAI,1,7.25,544,75,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,median,Anthropic,3,6.25,25,4,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,median,Google,2,6.49,649,100,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,median,OpenAI,1,7.32,183,25,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all_individual,Anthropic,3,6.03,181,30,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all_individual,Google,2,6.43,482,75,2,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all_individual,OpenAI,1,7.01,526,75,3,0,OpenAI > Google > Anthropic,5,
+shared-5,5,citation,all_comparative,Anthropic,2,6.55,983,150,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,citation,all_comparative,Google,3,6.40,32,5,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,citation,all_comparative,OpenAI,1,7.49,562,75,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,science_emphasis,primary,Anthropic,3,6.84,95729,14000,2,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,science_emphasis,primary,Google,2,6.89,3859,560,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,science_emphasis,primary,OpenAI,1,7.19,50301,7000,2,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,science_emphasis,secondary,Anthropic,2,7.28,50931,7000,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,science_emphasis,secondary,Google,3,7.02,24567,3500,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,science_emphasis,secondary,OpenAI,1,7.45,14891,2000,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,science_emphasis,combined,Anthropic,2,7.01,490911,70000,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,combined,Google,3,6.94,69423,10000,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,combined,OpenAI,1,7.29,12757,1750,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,pooled_external,Anthropic,2,7.06,197591,28000,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,pooled_external,Google,3,6.96,194743,28000,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,pooled_external,OpenAI,1,7.32,204839,28000,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,science_emphasis,all,Anthropic,3,7.21,151391,21000,1,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,science_emphasis,all,Google,2,7.36,102983,14000,1,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,science_emphasis,all,OpenAI,1,7.37,14731,2000,3,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,science_emphasis,median,Anthropic,3,7.15,100041,14000,1,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,science_emphasis,median,Google,2,7.33,51291,7000,1,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,science_emphasis,median,OpenAI,1,7.39,103517,14000,3,0,OpenAI > Google > Anthropic,3,06 08
+shared-5,5,science_emphasis,all_individual,Anthropic,3,6.97,24411,3500,1,0,Google > OpenAI > Anthropic,2,09 13 16
+shared-5,5,science_emphasis,all_individual,Google,1,7.22,151721,21000,2,0,Google > OpenAI > Anthropic,2,09 13 16
+shared-5,5,science_emphasis,all_individual,OpenAI,2,7.22,75827,10500,2,0,Google > OpenAI > Anthropic,2,09 13 16
+shared-5,5,science_emphasis,all_comparative,Anthropic,3,7.44,39079,5250,1,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,science_emphasis,all_comparative,Google,2,7.49,39307,5250,1,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,science_emphasis,all_comparative,OpenAI,1,7.51,157697,21000,3,0,OpenAI > Google > Anthropic,2,06 08 13
+shared-5,5,application_emphasis,primary,Anthropic,3,7.05,39827,5650,3,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,application_emphasis,primary,Google,2,7.07,39959,5650,0,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,application_emphasis,primary,OpenAI,1,7.27,8219,1130,2,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,application_emphasis,secondary,Anthropic,1,7.48,21137,2825,2,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,application_emphasis,secondary,Google,3,7.24,20442,2825,0,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,application_emphasis,secondary,OpenAI,2,7.44,84057,11300,3,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,application_emphasis,combined,Anthropic,2,7.22,204029,28250,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,combined,Google,3,7.14,40329,5650,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,combined,OpenAI,1,7.34,103671,14125,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,pooled_external,Anthropic,2,7.27,82101,11300,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,pooled_external,Google,3,7.15,80843,11300,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,pooled_external,OpenAI,1,7.36,166247,22600,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,application_emphasis,all,Anthropic,3,7.40,5015,678,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,all,Google,1,7.55,8537,1130,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,all,OpenAI,2,7.41,251119,33900,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,median,Anthropic,3,7.36,20782,2825,1,0,Google > OpenAI > Anthropic,3,09 16
+shared-5,5,application_emphasis,median,Google,1,7.50,84701,11300,2,0,Google > OpenAI > Anthropic,3,09 16
+shared-5,5,application_emphasis,median,OpenAI,2,7.41,83729,11300,2,0,Google > OpenAI > Anthropic,3,09 16
+shared-5,5,application_emphasis,all_individual,Anthropic,3,7.16,40427,5650,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,all_individual,Google,1,7.41,125549,16950,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,all_individual,OpenAI,2,7.31,24767,3390,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,application_emphasis,all_comparative,Anthropic,2,7.64,129469,16950,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,application_emphasis,all_comparative,Google,1,7.70,130561,16950,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,application_emphasis,all_comparative,OpenAI,3,7.51,21214,2825,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c1,primary,Anthropic,2,6.80,34,5,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,primary,Google,3,6.38,319,50,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,primary,OpenAI,1,7.44,186,25,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,secondary,Anthropic,2,7.19,719,100,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,secondary,Google,3,6.28,157,25,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,secondary,OpenAI,1,7.86,393,50,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,combined,Anthropic,2,6.96,1739,250,2,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,combined,Google,3,6.34,317,50,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,combined,OpenAI,1,7.61,951,125,3,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,pooled_external,Anthropic,2,7.00,1399,200,2,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,pooled_external,Google,3,6.33,633,100,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,pooled_external,OpenAI,1,7.65,153,20,3,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all,Anthropic,2,7.22,433,60,2,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all,Google,3,6.87,687,100,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all,OpenAI,1,7.64,2291,300,3,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,median,Anthropic,2,7.29,729,100,2,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,median,Google,3,6.86,343,50,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,median,OpenAI,1,7.62,381,50,3,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_individual,Anthropic,2,7.01,526,75,1,1,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_individual,Google,3,6.79,1019,150,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_individual,OpenAI,1,7.43,557,75,3,1,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_comparative,Anthropic,2,7.42,371,50,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_comparative,Google,3,6.95,521,75,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c1,all_comparative,OpenAI,1,7.85,1177,150,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,primary,Anthropic,3,5.74,287,50,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,primary,Google,2,6.12,153,25,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,primary,OpenAI,1,6.92,173,25,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,secondary,Anthropic,2,6.26,313,50,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,secondary,Google,3,6.06,303,50,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,secondary,OpenAI,1,7.37,737,100,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,combined,Anthropic,3,5.95,1487,250,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,combined,Google,2,6.10,762,125,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,combined,OpenAI,1,7.10,71,10,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,pooled_external,Anthropic,3,6.00,6,1,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,pooled_external,Google,2,6.09,609,100,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,pooled_external,OpenAI,1,7.15,1429,200,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all,Anthropic,3,6.29,472,75,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all,Google,2,6.41,481,75,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all,OpenAI,1,7.25,544,75,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,median,Anthropic,3,6.25,25,4,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,median,Google,2,6.49,649,100,1,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,median,OpenAI,1,7.32,183,25,4,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all_individual,Anthropic,3,6.03,181,30,0,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all_individual,Google,2,6.43,482,75,2,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all_individual,OpenAI,1,7.01,526,75,3,0,OpenAI > Google > Anthropic,5,
+shared-5,5,c2,all_comparative,Anthropic,2,6.55,983,150,1,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,all_comparative,Google,3,6.40,32,5,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c2,all_comparative,OpenAI,1,7.49,562,75,4,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c3,primary,Anthropic,3,6.69,669,100,0,1,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,primary,Google,1,7.13,713,100,3,1,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,primary,OpenAI,2,6.72,168,25,1,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,secondary,Anthropic,2,7.12,178,25,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,secondary,Google,1,7.61,761,100,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,secondary,OpenAI,3,6.99,699,100,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,combined,Anthropic,2,6.86,3431,500,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,combined,Google,1,7.32,3661,500,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,combined,OpenAI,3,6.83,1707,250,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,pooled_external,Anthropic,2,6.91,1381,200,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,pooled_external,Google,1,7.37,737,100,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,pooled_external,OpenAI,3,6.86,1371,200,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,all,Anthropic,2,6.97,209,30,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,all,Google,1,7.73,1159,150,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,all,OpenAI,3,6.91,1037,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,median,Anthropic,3,6.89,689,100,0,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,median,Google,1,7.64,191,25,5,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,median,OpenAI,2,6.95,139,20,0,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,all_individual,Anthropic,3,6.74,337,50,0,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,all_individual,Google,1,7.44,186,25,5,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,all_individual,OpenAI,2,6.77,203,30,0,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c3,all_comparative,Anthropic,2,7.19,1079,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,all_comparative,Google,1,8.01,601,75,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c3,all_comparative,OpenAI,3,7.06,353,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,primary,Anthropic,2,7.66,383,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,primary,Google,1,8.24,206,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,primary,OpenAI,3,7.35,147,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,secondary,Anthropic,2,8.13,813,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,secondary,Google,1,8.61,861,100,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,secondary,OpenAI,3,7.40,37,5,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,combined,Anthropic,2,7.85,981,125,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,combined,Google,1,8.39,2097,250,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,combined,OpenAI,3,7.37,737,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,pooled_external,Anthropic,2,7.90,1579,200,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,pooled_external,Google,1,8.43,337,40,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,pooled_external,OpenAI,3,7.38,59,8,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all,Anthropic,2,8.02,2407,300,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all,Google,1,8.60,2579,300,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all,OpenAI,3,7.35,551,75,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,median,Anthropic,2,8.05,161,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,median,Google,1,8.56,214,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,median,OpenAI,3,7.31,731,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_individual,Anthropic,2,7.81,1171,150,0,1,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_individual,Google,1,8.37,251,30,4,1,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_individual,OpenAI,3,7.31,1097,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_comparative,Anthropic,2,8.24,206,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_comparative,Google,1,8.83,662,75,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c4,all_comparative,OpenAI,3,7.38,369,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,primary,Anthropic,2,7.11,711,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,primary,Google,1,7.70,77,10,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,primary,OpenAI,3,7.03,703,100,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,secondary,Anthropic,2,7.62,381,50,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,secondary,Google,1,7.90,79,10,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,secondary,OpenAI,3,7.18,359,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,combined,Anthropic,2,7.31,3657,500,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,combined,Google,1,7.78,389,50,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,combined,OpenAI,3,7.09,709,100,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,pooled_external,Anthropic,2,7.37,1473,200,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,pooled_external,Google,1,7.80,39,5,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,pooled_external,OpenAI,3,7.11,1421,200,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all,Anthropic,2,7.44,2233,300,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all,Google,1,8.09,1213,150,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all,OpenAI,3,7.18,359,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,median,Anthropic,2,7.47,747,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,median,Google,1,8.08,202,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,median,OpenAI,3,7.13,713,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_individual,Anthropic,2,7.21,1081,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_individual,Google,1,7.89,592,75,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_individual,OpenAI,3,7.07,1061,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_comparative,Anthropic,2,7.68,192,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_comparative,Google,1,8.28,207,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c5,all_comparative,OpenAI,3,7.29,1093,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c6,primary,Anthropic,2,7.61,761,100,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,primary,Google,3,6.79,679,100,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,primary,OpenAI,1,7.93,793,100,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,secondary,Anthropic,2,7.97,797,100,1,1,OpenAI > Anthropic > Google,5,
+shared-5,5,c6,secondary,Google,3,6.69,669,100,0,0,OpenAI > Anthropic > Google,5,
+shared-5,5,c6,secondary,OpenAI,1,8.23,823,100,3,1,OpenAI > Anthropic > Google,5,
+shared-5,5,c6,combined,Anthropic,2,7.75,3877,500,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,combined,Google,3,6.75,27,4,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,combined,OpenAI,1,8.05,161,20,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,pooled_external,Anthropic,2,7.79,779,100,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,pooled_external,Google,3,6.74,337,50,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,pooled_external,OpenAI,1,8.08,202,25,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c6,all,Anthropic,2,7.92,198,25,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,all,Google,3,7.30,2191,300,0,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,all,OpenAI,1,8.01,1201,150,3,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,median,Anthropic,1,8.03,803,100,3,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,c6,median,Google,3,7.20,36,5,0,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,c6,median,OpenAI,2,8.00,8,1,2,0,Anthropic > OpenAI > Google,3,09 16
+shared-5,5,c6,all_individual,Anthropic,2,7.70,77,10,3,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,all_individual,Google,3,7.28,182,25,0,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,all_individual,OpenAI,1,7.84,196,25,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c6,all_comparative,Anthropic,2,8.14,407,50,2,0,OpenAI > Anthropic > Google,2,06 08 13
+shared-5,5,c6,all_comparative,Google,3,7.33,1099,150,0,0,OpenAI > Anthropic > Google,2,06 08 13
+shared-5,5,c6,all_comparative,OpenAI,1,8.17,613,75,3,0,OpenAI > Anthropic > Google,2,06 08 13
+shared-5,5,c7,primary,Anthropic,2,7.26,363,50,1,2,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,primary,Google,3,7.20,36,5,0,2,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,primary,OpenAI,1,7.42,371,50,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,secondary,Anthropic,1,7.53,753,100,2,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c7,secondary,Google,3,7.34,367,50,1,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c7,secondary,OpenAI,2,7.41,741,100,2,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c7,combined,Anthropic,2,7.37,921,125,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,combined,Google,3,7.26,907,125,1,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,combined,OpenAI,1,7.42,927,125,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,pooled_external,Anthropic,2,7.40,1479,200,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,pooled_external,Google,3,7.27,727,100,1,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,pooled_external,OpenAI,1,7.42,1483,200,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c7,all,Anthropic,3,7.49,1123,150,0,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c7,all,Google,1,7.76,2329,300,3,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c7,all,OpenAI,2,7.56,2267,300,2,0,Google > OpenAI > Anthropic,5,
+shared-5,5,c7,median,Anthropic,2,7.54,377,50,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c7,median,Google,1,7.73,773,100,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c7,median,OpenAI,3,7.52,188,25,2,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c7,all_individual,Anthropic,3,7.31,1097,150,1,0,Google > OpenAI > Anthropic,4,16
+shared-5,5,c7,all_individual,Google,1,7.63,572,75,2,0,Google > OpenAI > Anthropic,4,16
+shared-5,5,c7,all_individual,OpenAI,2,7.53,1129,150,2,0,Google > OpenAI > Anthropic,4,16
+shared-5,5,c7,all_comparative,Anthropic,2,7.66,383,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c7,all_comparative,Google,1,7.90,79,10,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c7,all_comparative,OpenAI,3,7.59,569,75,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,primary,Anthropic,2,6.72,168,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,primary,Google,1,7.95,159,20,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,primary,OpenAI,3,5.71,571,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,secondary,Anthropic,2,7.58,379,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,secondary,Google,1,8.82,441,50,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,secondary,OpenAI,3,6.08,152,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,combined,Anthropic,2,7.06,883,125,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,combined,Google,1,8.30,4149,500,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,combined,OpenAI,3,5.86,2929,500,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,pooled_external,Anthropic,2,7.15,143,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,pooled_external,Google,1,8.39,1677,200,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,pooled_external,OpenAI,3,5.90,1179,200,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all,Anthropic,2,7.10,2129,300,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all,Google,1,8.51,851,100,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all,OpenAI,3,6.05,121,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,median,Anthropic,2,7.15,143,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,median,Google,1,8.46,423,50,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,median,OpenAI,3,6.06,303,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_individual,Anthropic,2,6.64,166,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_individual,Google,1,8.06,403,50,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_individual,OpenAI,3,5.87,881,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_comparative,Anthropic,2,7.55,1133,150,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_comparative,Google,1,8.96,224,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c8,all_comparative,OpenAI,3,6.23,467,75,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c9,primary,Anthropic,2,7.57,757,100,2,1,OpenAI > Anthropic > Google,4,08
+shared-5,5,c9,primary,Google,3,7.35,147,20,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c9,primary,OpenAI,1,7.84,196,25,2,1,OpenAI > Anthropic > Google,4,08
+shared-5,5,c9,secondary,Anthropic,1,7.89,789,100,4,0,Anthropic > Google > OpenAI,5,
+shared-5,5,c9,secondary,Google,2,7.48,187,25,0,0,Anthropic > Google > OpenAI,5,
+shared-5,5,c9,secondary,OpenAI,3,7.41,741,100,1,0,Anthropic > Google > OpenAI,5,
+shared-5,5,c9,combined,Anthropic,1,7.70,3849,500,3,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,combined,Google,3,7.40,3701,500,0,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,combined,OpenAI,2,7.67,1917,250,2,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,pooled_external,Anthropic,1,7.73,773,100,3,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,pooled_external,Google,3,7.42,1483,200,0,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,pooled_external,OpenAI,2,7.63,61,8,2,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c9,all,Anthropic,2,7.84,2353,300,1,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,c9,all,Google,1,7.86,393,50,2,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,c9,all,OpenAI,3,7.68,461,60,2,0,Google > Anthropic > OpenAI,3,09 16
+shared-5,5,c9,median,Anthropic,1,7.84,196,25,1,1,Anthropic > Google > OpenAI,4,16
+shared-5,5,c9,median,Google,2,7.72,193,25,1,1,Anthropic > Google > OpenAI,4,16
+shared-5,5,c9,median,OpenAI,3,7.69,769,100,2,0,Anthropic > Google > OpenAI,4,16
+shared-5,5,c9,all_individual,Anthropic,3,7.60,38,5,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,c9,all_individual,Google,2,7.71,1157,150,1,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,c9,all_individual,OpenAI,1,7.87,1181,150,3,0,OpenAI > Google > Anthropic,4,08
+shared-5,5,c9,all_comparative,Anthropic,1,8.09,1213,150,3,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,c9,all_comparative,Google,2,8.01,1201,150,2,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,c9,all_comparative,OpenAI,3,7.49,562,75,0,0,Anthropic > Google > OpenAI,4,13
+shared-5,5,c10,primary,Anthropic,2,7.23,723,100,2,1,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,primary,Google,3,7.05,141,20,0,1,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,primary,OpenAI,1,7.44,186,25,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,secondary,Anthropic,1,7.74,387,50,2,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c10,secondary,Google,3,7.38,369,50,1,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c10,secondary,OpenAI,2,7.61,761,100,2,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c10,combined,Anthropic,2,7.43,3717,500,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,combined,Google,3,7.18,3591,500,1,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,combined,OpenAI,1,7.51,1877,250,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,pooled_external,Anthropic,2,7.49,1497,200,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,pooled_external,Google,3,7.22,1443,200,1,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,pooled_external,OpenAI,1,7.53,301,40,2,0,OpenAI > Anthropic > Google,3,06 08
+shared-5,5,c10,all,Anthropic,2,7.64,2291,300,1,0,Google > Anthropic > OpenAI,4,16
+shared-5,5,c10,all,Google,1,7.71,1157,150,2,0,Google > Anthropic > OpenAI,4,16
+shared-5,5,c10,all,OpenAI,3,7.56,189,25,2,0,Google > Anthropic > OpenAI,4,16
+shared-5,5,c10,median,Anthropic,1,7.76,194,25,1,1,Anthropic > Google > OpenAI,5,
+shared-5,5,c10,median,Google,2,7.69,769,100,1,1,Anthropic > Google > OpenAI,5,
+shared-5,5,c10,median,OpenAI,3,7.55,151,20,2,0,Anthropic > Google > OpenAI,5,
+shared-5,5,c10,all_individual,Anthropic,3,7.33,1099,150,1,0,Google > OpenAI > Anthropic,3,13 16
+shared-5,5,c10,all_individual,Google,1,7.49,562,75,2,0,Google > OpenAI > Anthropic,3,13 16
+shared-5,5,c10,all_individual,OpenAI,2,7.42,371,50,2,0,Google > OpenAI > Anthropic,3,13 16
+shared-5,5,c10,all_comparative,Anthropic,1,7.95,596,75,2,0,Anthropic > Google > OpenAI,3,09 13
+shared-5,5,c10,all_comparative,Google,2,7.93,119,15,1,0,Anthropic > Google > OpenAI,3,09 13
+shared-5,5,c10,all_comparative,OpenAI,3,7.70,77,10,2,0,Anthropic > Google > OpenAI,3,09 13
+shared-5,5,c11,primary,Anthropic,2,7.31,731,100,3,0,Google > Anthropic > OpenAI,4,08
+shared-5,5,c11,primary,Google,1,7.43,743,100,1,0,Google > Anthropic > OpenAI,4,08
+shared-5,5,c11,primary,OpenAI,3,6.73,673,100,1,0,Google > Anthropic > OpenAI,4,08
+shared-5,5,c11,secondary,Anthropic,2,7.59,759,100,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,secondary,Google,1,7.75,31,4,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,secondary,OpenAI,3,6.85,137,20,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,combined,Anthropic,2,7.42,3711,500,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,combined,Google,1,7.56,3779,500,3,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,combined,OpenAI,3,6.78,3389,500,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,pooled_external,Anthropic,2,7.45,149,20,1,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,pooled_external,Google,1,7.59,759,100,4,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,pooled_external,OpenAI,3,6.79,679,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all,Anthropic,2,7.37,737,100,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all,Google,1,7.91,791,100,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all,OpenAI,3,7.01,526,75,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,median,Anthropic,2,7.41,741,100,0,1,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,median,Google,1,7.80,39,5,4,1,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,median,OpenAI,3,7.02,351,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_individual,Anthropic,2,7.20,36,5,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_individual,Google,1,7.70,77,10,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_individual,OpenAI,3,6.92,173,25,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_comparative,Anthropic,2,7.54,377,50,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_comparative,Google,1,8.12,203,25,5,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c11,all_comparative,OpenAI,3,7.11,533,75,0,0,Google > Anthropic > OpenAI,5,
+shared-5,5,c12,primary,Anthropic,1,7.98,399,50,3,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c12,primary,Google,3,6.56,164,25,0,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c12,primary,OpenAI,2,7.89,789,100,2,0,Anthropic > OpenAI > Google,3,13 16
+shared-5,5,c12,secondary,Anthropic,1,8.25,33,4,4,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,secondary,Google,3,6.29,629,100,0,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,secondary,OpenAI,2,7.94,397,50,1,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,combined,Anthropic,1,8.09,1011,125,4,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,combined,Google,3,6.45,1613,250,0,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,combined,OpenAI,2,7.91,791,100,1,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,pooled_external,Anthropic,1,8.12,1623,200,4,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,pooled_external,Google,3,6.43,257,40,0,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,pooled_external,OpenAI,2,7.92,1583,200,1,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,all,Anthropic,1,8.12,487,60,3,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c12,all,Google,3,6.89,1033,150,0,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c12,all,OpenAI,2,8.06,403,50,2,0,Anthropic > OpenAI > Google,4,16
+shared-5,5,c12,median,Anthropic,1,8.11,811,100,3,0,Anthropic = OpenAI > Google,0,06 08 09 13 16
+shared-5,5,c12,median,Google,3,7.07,707,100,0,0,Anthropic = OpenAI > Google,0,06 08 09 13 16
+shared-5,5,c12,median,OpenAI,1,8.11,811,100,2,0,Anthropic = OpenAI > Google,0,06 08 09 13 16
+shared-5,5,c12,all_individual,Anthropic,2,7.91,1187,150,2,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c12,all_individual,Google,3,6.98,349,50,0,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c12,all_individual,OpenAI,1,8.04,201,25,3,0,OpenAI > Anthropic > Google,4,08
+shared-5,5,c12,all_comparative,Anthropic,1,8.32,208,25,4,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,all_comparative,Google,3,6.79,1019,150,0,0,Anthropic > OpenAI > Google,5,
+shared-5,5,c12,all_comparative,OpenAI,2,8.08,202,25,1,0,Anthropic > OpenAI > Google,5,
